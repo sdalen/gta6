@@ -257,7 +257,7 @@ export const robberyCategories: CollectibleCategory[] = [
       r('Nova Auto Junkyard (M7)', 'Hamlet, Vice City. Safekode 7777 ifølge meowdb.', undefined, [-2501, -3434]),
       r('Kamar Devon Community Center', 'Hamlet / Southside, Vice City.'),
       r('Southside Trap House', 'Southside, Vice City.'),
-      r('La Polilla Negra Safehouse', 'Watson Bay, Mariana County.', undefined, [-4589, -2956]),
+      r('La Polilla Negra Safehouse', 'Watson Bay, Mariana County. Safen under mikrobølgeovnen på kjøkkenet ovenpå har kode 1819 (se Safer og koder). Canis Black Moth Kamacho står på vestsiden av huset. Ikke bekreftet: over $30 000 i kontanter og over $100 000 totalt med byttet.', undefined, [-4589, -2956]),
       r('Mill Station Radar Base', 'Grassrivers, Mariana County.', undefined, [-4973, -2573]),
       r('Palmer Fishing Warehouse', 'Watson Bay, Mariana County.'),
       r('Fiskebuer i Wetman Bay', 'Wetman Bay ved Watson Bay, Mariana County.'),

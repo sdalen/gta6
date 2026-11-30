@@ -46,6 +46,39 @@
   "id": "stash-bag-duplication"
  },
  {
+  "name": "Fence Bag Glitch (bagene blir liggende ute)",
+  "status": "usikkert",
+  "patchNote": "Ikke bekreftet. Sett i én video, og ingen guide eller Reddit-tråd beskriver den per 30. november.",
+  "platforms": "Ukjent.",
+  "unlock": "Krever at du har låst opp en Fence, for eksempel Yasmani.",
+  "payout": "Ukjent. Fungerer den, får du betalt for de samme bagene flere ganger.",
+  "perHour": "Ukjent.",
+  "requirements": [
+   "Stash bags med bytte.",
+   "En Fence. I videoen var det trolig Yasmani (Tropik Haze Smoke Shop, Little Cuba), som kjøper smykker og marked bills."
+  ],
+  "location": {
+   "place": "Utenfor en Fence",
+   "area": "Trolig Tropik Haze Smoke Shop, Little Cuba",
+   "detail": "Bagene legges på bakken utenfor."
+  },
+  "steps": [
+   "Lag en lagring først.",
+   "Slipp bagene på bakken utenfor fencen.",
+   "Gå inn og selg.",
+   "Gå ut. Ifølge videoen ligger bagene der fortsatt, så du kan plukke dem opp og selge igjen."
+  ],
+  "risks": [
+   "Ikke bekreftet. Kan være feil eller allerede fjernet.",
+   "Salg over BuckMe-grensen blir stående som ventende. Før kapittel 4: hold hvert salg under $100 000."
+  ],
+  "tips": [
+   "Har du prøvd den, si fra om den virker, så oppdaterer vi statusen."
+  ],
+  "sources": [],
+  "id": "fence-bag-glitch"
+ },
+ {
   "name": "Apollo Aggregates Save-and-Reload Glitch (Red Barn Glitch / Warehouse Loot Loop)",
   "status": "virker",
   "patchNote": "Ikke patchet per 30. november 2026. Første oppdatering, 01.002.002 (PS5) / 1.0.2.2 (Xbox Series X|S), kom 23. november 2026. Patch-notatene nevner ikke glitchen, og flere nettsteder melder at den fortsatt virker etterpå. Rockstar har ikke kommentert den. meowdb skriver at ingen oppdatering er sluppet ennå, men det er utdatert. 26. november skrev én kommentator hos Insider Gaming at bare litt kokain dukket opp igjen. Det er ubekreftet og kan være tilfeldig, men følg med. Games.gg, Rankedboost og LeoniHub skriver at ingen money glitch er bekreftet av uavhengige kilder. Games.gg, IBTimes og Notebookcheck meldte 26.–28. november at den fortsatt virker etter 01.002.002. Ingen nyere oppdatering er sluppet. 01.002.003 er omtalt, men har ingen dato.",

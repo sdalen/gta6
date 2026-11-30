@@ -35,6 +35,19 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-11-30',
+    title: 'Ubekreftet fence-glitch',
+    summary: 'Ny glitch fra én video: bagene du legger utenfor fencen ligger der fortsatt etter at du har solgt. Ikke bekreftet.',
+    glitches: { ny: ['fence-bag-glitch'] },
+  },
+  {
+    date: '2026-11-30',
+    title: 'La Polilla Negra i Watson Bay',
+    summary: 'Safehuset, safen med kode 1819 og Canis Black Moth Kamacho henviser nå til hverandre. Lagt inn ubekreftet sum: over $30 000 i kontanter og over $100 000 totalt.',
+    cars: { oppdatert: ['canis-black-moth-kamacho'] },
+    updatedItems: { 'ran-gjeng': [6], safer: [44] },
+  },
+  {
+    date: '2026-11-30',
     title: 'Shayna-oppdraget',
     summary: 'Valgene i This Is a Free Call From... er rettet, og det er lagt inn et tips om å ikke gå fra Shayna mens hun krangler med Raph. Oppdraget er flyttet til kapittel 3, der det kan dukke opp.',
     optional: { oppdatert: ['This Is a Free Call From...'] },

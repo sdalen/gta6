@@ -6487,7 +6487,7 @@
 },
 "samle:safer:44": {
 "area": "Watson Bay, Mariana County",
-"landmark": "Watson Bay Safehouse",
+"landmark": "La Polilla Negra Safehouse (Watson Bay Safehouse)",
 "route": [
 "Gå opp på kjøkkenet.",
 "Les siste linje i e-posten på PC-en.",
@@ -6499,10 +6499,10 @@
 "https://gta6info.com/wiki/Safe_Codes",
 "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
 ],
-"codeHint": "Siste linje i en e-post på kjøkken-PC-en. GTABoom sier at koden kan variere. Koden varierer fra spill til spill.",
+"codeHint": "Siste linje i en e-post på kjøkken-PC-en. GTABoom sier at koden kan variere. Koden varierer fra spill til spill. Huset er gjengoperasjonen La Polilla Negra, og Canis Black Moth Kamacho står på vestsiden.",
 "name": "Watson Bay Safehouse",
 "code": "1819",
-"loot": "Kontanter."
+"loot": "Kontanter. Ikke bekreftet: over $30 000 i kontanter og over $100 000 totalt med resten av byttet i huset."
 },
 "samle:safer:45": {
 "area": "Øst for Ambrosia, Leonard County",
