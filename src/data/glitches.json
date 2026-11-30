@@ -2,7 +2,7 @@
  {
   "name": "Stash Bag Duplication (huk, slipp, plukk opp)",
   "status": "virker",
-  "patchNote": "Kjent fra 27. november 2026, etter oppdatering 01.002.002. Ikke patchet per 30. november. Rockstar har ikke kommentert den. Insider Gaming gjettet at den ville bli fjernet «i løpet av timer», men det har ikke skjedd.",
+  "patchNote": "Oppdatering 01.003.000 (PS5) / 1.0.3.0 (Xbox) kom 30. november 2026. Patch-notatene nevner ingen glitch eller duplisering. GamesRadar, Insider Gaming og The Nerd Stash testet den selv etter oppdateringen, og den virker fortsatt. Merk: tar du opp den samme bagen for mange ganger (ca. 8–12), faller verdien tilbake til et lavere tall. Det kan se ut som en patch, men er det ikke. Start med en ny bag.",
   "platforms": "PS5 og Xbox Series X|S. Vist på video på begge.",
   "unlock": "Ikke knyttet til kapittel eller person. Du trenger bare en stash bag med bytte.",
   "payout": "Kildene er uenige. GameRant og Insider Gaming: hver gang du plukker opp bagen, øker verdien med bagens opprinnelige verdi ($10 000 → $20 000 → $30 000), opptil ca. 8–12 ganger. PC Gamer: verdien dobles hver gang, og marked bills stopper på ca. $320 000. Én video: $3 320 → $6 640 → $13 280 → $26 560 → $53 120, stoppet på $82 170 og solgt for $85 490. gta6info solgte én bag for $396 000.",
@@ -80,8 +80,8 @@
  },
  {
   "name": "Apollo Aggregates Save-and-Reload Glitch (Red Barn Glitch / Warehouse Loot Loop)",
-  "status": "virker",
-  "patchNote": "Ikke patchet per 30. november 2026. Første oppdatering, 01.002.002 (PS5) / 1.0.2.2 (Xbox Series X|S), kom 23. november 2026. Patch-notatene nevner ikke glitchen, og flere nettsteder melder at den fortsatt virker etterpå. Rockstar har ikke kommentert den. meowdb skriver at ingen oppdatering er sluppet ennå, men det er utdatert. 26. november skrev én kommentator hos Insider Gaming at bare litt kokain dukket opp igjen. Det er ubekreftet og kan være tilfeldig, men følg med. Games.gg, Rankedboost og LeoniHub skriver at ingen money glitch er bekreftet av uavhengige kilder. Games.gg, IBTimes og Notebookcheck meldte 26.–28. november at den fortsatt virker etter 01.002.002. Ingen nyere oppdatering er sluppet. 01.002.003 er omtalt, men har ingen dato.",
+  "status": "usikkert",
+  "patchNote": "Oppdatering 01.003.000 (PS5) / 1.0.3.0 (Xbox) kom 30. november 2026. Patch-notatene nevner ingen glitch eller duplisering. Ingen kilde har testet denne etter 30. november, og vi har fått melding om at den ikke virker lenger. Den kan være fjernet uten at det står i notatene. Før oppdateringen sluttet varebilene også å fylles for noen. Det som oftest hjalp da, var å dra hjem, sove og ta et oppdrag. Tidligere status: Ikke patchet per 30. november 2026. Første oppdatering, 01.002.002 (PS5) / 1.0.2.2 (Xbox Series X|S), kom 23. november 2026. Patch-notatene nevner ikke glitchen, og flere nettsteder melder at den fortsatt virker etterpå. Rockstar har ikke kommentert den. meowdb skriver at ingen oppdatering er sluppet ennå, men det er utdatert. 26. november skrev én kommentator hos Insider Gaming at bare litt kokain dukket opp igjen. Det er ubekreftet og kan være tilfeldig, men følg med. Games.gg, Rankedboost og LeoniHub skriver at ingen money glitch er bekreftet av uavhengige kilder. Games.gg, IBTimes og Notebookcheck meldte 26.–28. november at den fortsatt virker etter 01.002.002. Ingen nyere oppdatering er sluppet. 01.002.003 er omtalt, men har ingen dato.",
   "platforms": "PS5 og Xbox Series X|S (spillet finnes bare på disse).",
   "unlock": "Virker fra kapittel 1, men bare Jason beholder BuckMe-saldoen inn i kapittel 2, og bare opp til $10 000. Lucia starter på $0. Vent derfor til kapittel 2.",
   "payout": "Første runde: ca. $11 280 i byttets verdi. Hver ny runde: ca. $8 640 (to fulle stash bags). Kildene sier $7 000–$11 000 per runde. LibertyCity fikk $14 400 hos Donnie for en last Brian vurderte til $12 720.",
@@ -155,8 +155,8 @@
  },
  {
   "name": "Apollo Aggregates Character Swap Glitch (Jason/Lucia-bytte)",
-  "status": "virker",
-  "patchNote": "Ikke nevnt i oppdatering 01.002.002 (23. november 2026). Ingen kilde melder at den er patchet. Kildene er uenige: RetroBroker sier at byttet fyller varebilene igjen, mens Gamingpromax sier at byttet fjerner bytte i nærheten og flytter lagrede biler. RetroBroker beskriver også en variant med to varebiler: fyll to registrerte 10-baggers varebiler, send partneren til Tyrone med den ene og bytt person. Det skal gi ca. $88 000–100 000 på under 10 minutter, men det kommer fra én affiliate-side uten bevis.",
+  "status": "usikkert",
+  "patchNote": "Oppdatering 01.003.000 (PS5) / 1.0.3.0 (Xbox) kom 30. november 2026. Patch-notatene nevner ingen glitch eller duplisering. Ingen kilde har testet denne etter 30. november, og vi har fått melding om at den ikke virker lenger. Den kan være fjernet uten at det står i notatene. Før oppdateringen sluttet varebilene også å fylles for noen. Det som oftest hjalp da, var å dra hjem, sove og ta et oppdrag. Tidligere status: Ikke nevnt i oppdatering 01.002.002 (23. november 2026). Ingen kilde melder at den er patchet. Kildene er uenige: RetroBroker sier at byttet fyller varebilene igjen, mens Gamingpromax sier at byttet fjerner bytte i nærheten og flytter lagrede biler. RetroBroker beskriver også en variant med to varebiler: fyll to registrerte 10-baggers varebiler, send partneren til Tyrone med den ene og bytt person. Det skal gi ca. $88 000–100 000 på under 10 minutter, men det kommer fra én affiliate-side uten bevis.",
   "platforms": "PS5 og Xbox Series X|S.",
   "unlock": "Kapittel 2 eller senere. Du må kunne bytte mellom Jason og Lucia. For 10-baggers varebil må du ha registrert kjøretøy (hos Moses eller Pay 'n' Spray, låses opp i kapittel 2).",
   "payout": "Ca. $7 200 per full bag (én kildes tall). Vice skriver at første runde kan gi «rundt $40 000» i bytte. MMOExp anslår ca. $165 600 for 22 bagger, men det er en butikk som selger GTA-penger, så tallet er usikkert.",
@@ -208,8 +208,8 @@
  },
  {
   "name": "Apollo Aggregates Drive-Away Reset (Van Method / Bridge Loop)",
-  "status": "virker",
-  "patchNote": "Ikke nevnt i oppdatering 01.002.002 (23. november 2026). Ingen kilde melder at den er patchet. Avstanden som trengs, varierer mellom kildene.",
+  "status": "usikkert",
+  "patchNote": "Oppdatering 01.003.000 (PS5) / 1.0.3.0 (Xbox) kom 30. november 2026. Patch-notatene nevner ingen glitch eller duplisering. Ingen kilde har testet denne etter 30. november, og vi har fått melding om at den ikke virker lenger. Den kan være fjernet uten at det står i notatene. Før oppdateringen sluttet varebilene også å fylles for noen. Det som oftest hjalp da, var å dra hjem, sove og ta et oppdrag. Tidligere status: Ikke nevnt i oppdatering 01.002.002 (23. november 2026). Ingen kilde melder at den er patchet. Avstanden som trengs, varierer mellom kildene.",
   "platforms": "PS5 og Xbox Series X|S.",
   "unlock": "Virker med både Jason og Lucia. Beste tidspunkt er kapittel 2, når du kan registrere en varebil.",
   "payout": "Samme bytte som de andre Apollo-metodene. Prodigy Gamers sier ca. $12 000–$15 000 per salg hos Dunk. Første runde gir mer enn senere runder.",
