@@ -385,6 +385,654 @@
    {
     "name": "Jack of Hearts Dancers: Brianna Blue (Red)",
     "where": "Hylle i det nordlige firkantede bygget på en liten øy med flere bygninger, vestkanten av Gullet Marsh/Pelican Valley."
+   },
+   {
+    "name": "Vice City Flamingos: Bill Norton (Standard)",
+    "where": "Balkongen i 2. etasje på E-Z Kwik i Southside, på murbuen."
+   },
+   {
+    "name": "Vice City Flamingos: Thunder Lee (Standard)",
+    "where": "Benken i spillerbåsen på baseballbanen i Belville."
+   },
+   {
+    "name": "Vice City Flamingos: Julian Hall (Standard)",
+    "where": "Pauserommet på bensinstasjonen i Balsero, oppå mikrobølgeovnen."
+   },
+   {
+    "name": "Vice City Flamingos: Angel Cienfuegos (Pink)",
+    "where": "Gjerdestolpe på treterrassen bak strandhusene på Abismo Key."
+   },
+   {
+    "name": "Vice City Flamingos: Angel Cienfuegos (Blue)",
+    "where": "Personalrommet på bensinstasjonen i Buckskin Swamp, oppå mikrobølgeovnen. Du må bryte deg inn."
+   },
+   {
+    "name": "Vice City Flamingos: Elias Delgado (Pink)",
+    "where": "Under en sofa i bakgården til en gul leilighetsblokk i Ocean Beach."
+   },
+   {
+    "name": "Vice City Flamingos: Elias Delgado (Blue)",
+    "where": "Rekkverket på den lille hytta som stikker ut over elven i Emerald Springs."
+   },
+   {
+    "name": "Vice City Flamingos: Harold Toye (Silver)",
+    "where": "Under en gyngestol under et amerikansk flagg på siden av et trehus i Grayson."
+   },
+   {
+    "name": "Vice City Flamingos: Harold Toye (Blue)",
+    "where": "Under en klappstol ved en garasje med «Keep Clear» på veggen, Peacock Bay."
+   },
+   {
+    "name": "Vice City Flamingos: Julian Cruz (Silver)",
+    "where": "Balkongen bak bygget med noen butikker i Watson Bay. Gå opp stillastrappen og videre opp på balkongen."
+   },
+   {
+    "name": "Vice City Flamingos: Mateo Caballero (Bronze)",
+    "where": "Slagbur nr. 2 ved Dino Golf i Frogswater, Kelly County."
+   },
+   {
+    "name": "Vice City Flamingos: Mateo Caballero (Gold)",
+    "where": "Ørneredet på toppen av vanntårnet i Watson Bay. Klatre den lange stigen og så en kortere."
+   },
+   {
+    "name": "Vice City Flamingos: Ulysses Whitlock (Gold)",
+    "where": "Toppen av radiotårnet med utsikt over baseballbanen i Ambrosia."
+   },
+   {
+    "name": "Vice City Narcos: Branco Roncevic (Standard)",
+    "where": "Rekkverket på verandaen foran et hus i La Perle."
+   },
+   {
+    "name": "Vice City Narcos: Andre Stevenson (Standard)",
+    "where": "Baksiden av statuen som står på basketballer utenfor Baller World, Waning Sands."
+   },
+   {
+    "name": "Vice City Narcos: Antoine Bello (Standard)",
+    "where": "Ved en hvit bag under en grønn benk ved de to basketballbanene under motorveibroen i Tequesta."
+   },
+   {
+    "name": "Vice City Narcos: Christoph Schulz (Standard)",
+    "where": "Kontoret i klesbutikken Eris i Downtown. Gå gjennom døra bak prøverommene i 2. etasje."
+   },
+   {
+    "name": "Vice City Narcos: Beck R. Heffer (Teal)",
+    "where": "Seteraden oppe på togstasjonen i Downtown."
+   },
+   {
+    "name": "Vice City Narcos: Otis Adams (Silver)",
+    "where": "Et skap i lagerrommet på sørsiden av byggeplassen CBA Independent, Downtown."
+   },
+   {
+    "name": "Vice City Narcos: Otis Adams (Teal)",
+    "where": "En svart stol inntil veggen i hovedterminalen på VCIA."
+   },
+   {
+    "name": "Vice City Narcos: Otis Adams (Orange)",
+    "where": "Balkongen i 2. etasje på et leilighetsbygg i Washington Beach."
+   },
+   {
+    "name": "Vice City Narcos: Dylan Ezequiel Mack Jr. (Bronze)",
+    "where": "Sokkelen til den store basketballkurv-skulpturen midt i Sahara Arena, Downtown."
+   },
+   {
+    "name": "Vice City Narcos: Dylan Ezequiel Mack Jr. (Gold)",
+    "where": "Det høyeste taket på Amphitrite-bygget i Washington Beach. Ta spiraltrappen på sørvestsiden, mange trapper opp og så et par stiger."
+   },
+   {
+    "name": "Vice City Narcos: Nicky Mcvee (Bronze)",
+    "where": "Under en hvit klappstol på taket av The Ortega Rooms i Peacock Bay. Gå opp stigen."
+   },
+   {
+    "name": "Vice City Narcos: Nicky Mcvee (Gold)",
+    "where": "Ved en rød bag på basketballbanen på taket av Beach Rose Apartments, Ocean Beach."
+   },
+   {
+    "name": "Vice City Narcos: Leroy Rook (Bronze)",
+    "where": "Safen på kontoret i 2. etasje på Royal Bay Marina, Watson Bay. Kode 0135, eller bruk en sticky bomb."
+   },
+   {
+    "name": "Vice City Manatees: Jacob Schneeman (Standard)",
+    "where": "Sørvesthjørnet av taket på parkeringshuset ved Flecca Field, Rockridge."
+   },
+   {
+    "name": "Vice City Manatees: Manniken Stills (Standard)",
+    "where": "Oppslagstavla på kjøkkenet i resepsjonsbrakka på byggeplassen i West Vice-Dale County."
+   },
+   {
+    "name": "Vice City Manatees: Ali Zeidan (Standard)",
+    "where": "Veggen i stua ved en klokke og en kalender, i et hus i La Perle. Du må bryte deg inn."
+   },
+   {
+    "name": "Vice City Manatees: Tusi Taufua (Green)",
+    "where": "Hylle i garasjen til et hus i Grayson."
+   },
+   {
+    "name": "Vice City Manatees: Tusi Taufua (Pink)",
+    "where": "Kjøkkenkroken på samme etasje som treningssalen i Grand Majestic Gym, Tequesta. Fargen er utledet, guiden oppgir den ikke. Fargen eller stedet er ikke helt bekreftet."
+   },
+   {
+    "name": "Vice City Manatees: John Morgan (Silver)",
+    "where": "Uteplassen på nordsiden av det tredje huset nedenfra i rekkehusrekken i Waning Sands."
+   },
+   {
+    "name": "Vice City Manatees: John Morgan (Pink)",
+    "where": "Innrammet drakt i garasjen til villaen på Casanova Island. Samme sted som John Morgan (Green)."
+   },
+   {
+    "name": "Vice City Manatees: Anthony Ross (Silver)",
+    "where": "Kjøleskapet i leilighet 108 i 2. etasje i et leilighetskompleks i Crosstown. Du må bryte deg inn."
+   },
+   {
+    "name": "Vice City Manatees: Anthony Ross (Green)",
+    "where": "En liten fiskebu av tre ute i myra i Pelican Valley."
+   },
+   {
+    "name": "Vice City Manatees: Georgie Macklerath (Bronze)",
+    "where": "Øvre dekk på den store trekonstruksjonen ute i bukta ved Corsair Key, under noen stoler på nordvestsiden."
+   },
+   {
+    "name": "Vice City Manatees: Georgie Macklerath (Gold)",
+    "where": "Veggen i en garasje i Ambrosia, ved en kalender."
+   },
+   {
+    "name": "Vice City Manatees: Dominic Brizzolato (Silver)",
+    "where": "Pulten i en av brakkene på byggeplassen i North Mariana County."
+   },
+   {
+    "name": "Vice City Manatees: Maleek Rivers (Bronze)",
+    "where": "Hylle på bakrommet i et hus fullt av amerikansk fotball-effekter i Ambrosia."
+   },
+   {
+    "name": "Vice City Manatees: Maleek Rivers (Silver)",
+    "where": "Et elektrisk skap på toppen av radiotårnet i Ambrosia."
+   },
+   {
+    "name": "The Legends of Ratface: Captain Kreuks (Purple)",
+    "where": "Trappetrinnet ved bakdøra til et hus med bordtennisbord i La Perle."
+   },
+   {
+    "name": "The Legends of Ratface: Ratface (Blue)",
+    "where": "Foran et av dyreanleggene i Marshland Animal Park, Gullet Marsh vest for Hamlet."
+   },
+   {
+    "name": "The Legends of Ratface: Ratface (Purple)",
+    "where": "Et kattetre bak et hus med mange katter ved Lake Tallaloko."
+   },
+   {
+    "name": "The Legends of Ratface: Wokester (Maroon)",
+    "where": "Åpent arkivskap i personalområdet på Randy's Big Gas Mart, Watson Bay. Bryt deg inn."
+   },
+   {
+    "name": "The Legends of Ratface: Wokester (Purple)",
+    "where": "På noen paller under en lagerhylle i bakrommet på Ruth & Tamar's Market, La Perle."
+   },
+   {
+    "name": "The Legends of Ratface: Silver Age Betrayal (Maroon)",
+    "where": "Oppå toalettet på dametoalettet ved stranden nord i Bobcat Bight."
+   },
+   {
+    "name": "The Legends of Ratface: Silver Age Betrayal (Blue)",
+    "where": "Mikrobølgeovnen på pauserommet bakerst i LTD Food Mart, Ocean Beach."
+   },
+   {
+    "name": "The Legends of Ratface: Diddler (Maroon)",
+    "where": "Veggen i vakttårnet i kornåkeren rett nord for Nehrling River."
+   },
+   {
+    "name": "The Legends of Ratface: Diddler (Blue)",
+    "where": "Under den forfalne tribunen ved vannet på Gloriana Key, i et lagerrom med åpen port."
+   },
+   {
+    "name": "The Legends of Ratface: Diddler (Purple)",
+    "where": "Gangbrua på en reklameplakat bak Cell Phone Zone i Crosstown. Klatre opp stigen."
+   },
+   {
+    "name": "The Legends of Ratface: Disastrous Duo (Purple)",
+    "where": "Balkongen bak Cabin 2 på campingplassen nord for Nehrling River."
+   },
+   {
+    "name": "The Legends of Ratface: Disastrous Duo (Blue)",
+    "where": "Oppå månelanderen på Spaceship House i Ambrosia. Du må klatre opp."
+   },
+   {
+    "name": "The Legends of Ratface: Disastrous Duo (Maroon)",
+    "where": "Ved en sofa på stranden nord for Capri (Capri Sound)."
+   },
+   {
+    "name": "The Legends of Ratface: iFred (Maroon)",
+    "where": "Vinduet i et lekeslott bak et hus nord i Watson Bay."
+   },
+   {
+    "name": "The Legends of Ratface: iFred (Blue)",
+    "where": "Taket på en liten bygning ved pariserhjulet på Vice Dock, Downtown. Stigen står på baksiden."
+   },
+   {
+    "name": "The Legends of Ratface: iFred (Purple)",
+    "where": "Hylle ved fotenden av sengen i en tilhenger i Balsero."
+   },
+   {
+    "name": "The Legends of Ratface: Illuminaughty (Maroon)",
+    "where": "Lener mot en vegg på taket av bygget ved Dr Froogal, Stockyard. Stigen står i smuget ved siden av."
+   },
+   {
+    "name": "The Legends of Ratface: Death of Swallow (Maroon)",
+    "where": "Et skap rett foran deg når du går inn bakdøra til et grønt hus med alarm i Southside."
+   },
+   {
+    "name": "The Legends of Ratface: Death of Swallow (Purple)",
+    "where": "En kommode i 3. etasje i en tre-etasjers bygning rett nord for motorveien i Crosstown."
+   },
+   {
+    "name": "The Legends of Ratface: Swallow (Blue)",
+    "where": "Grillområdet ved Juliet Terrance Apartments sør i Salton."
+   },
+   {
+    "name": "The Legends of Ratface: Swallow (Maroon)",
+    "where": "Brannalarmen ved heisen oppe på metrostasjonen i Salton."
+   },
+   {
+    "name": "The Legends of Ratface: The Ratster (Maroon)",
+    "where": "På bakken i 2. etasje i bygget ved avløpet litt øst for Lake Tallaloko."
+   },
+   {
+    "name": "The Legends of Ratface: Todd Lang (Blue)",
+    "where": "En krok bakerst til venstre bak personaldøra i Xero Gas Food Mart, Tequesta."
+   },
+   {
+    "name": "The Legends of Ratface: Todd Lang (Maroon)",
+    "where": "Gulvet ved en sofa i bassengrommet til et hus i Waning Sands."
+   },
+   {
+    "name": "The Legends of Ratface: Todd Lang (Purple)",
+    "where": "Ved en benk på toppen av utkikkstårnet sør på stranden i Richard Barebone State Park."
+   },
+   {
+    "name": "Right Wing: America's Hero: Immigrantasma (White)",
+    "where": "Kjøleskapsdøra i et hus med alarm midt i La Perle."
+   },
+   {
+    "name": "Right Wing: America's Hero: Immigrantasma (Blue)",
+    "where": "Toppen av det store vanntårnet i Ambrosia, ved et snikskyttergevær. Flere stiger opp. Fargen er utledet, guiden oppgir den ikke. Fargen eller stedet er ikke helt bekreftet."
+   },
+   {
+    "name": "Right Wing: America's Hero: Right Wing (Blue)",
+    "where": "Taket på vanntårnet vest for Leonida State Prison, ved et snikskyttergevær. Ta spiraltrappen opp."
+   },
+   {
+    "name": "Right Wing: America's Hero: Right Wing (White)",
+    "where": "Oppslagstavla utenfor Redshaw's Gas & General Store, Dawson Dam."
+   },
+   {
+    "name": "Right Wing: America's Hero: Flamer (Blue)",
+    "where": "Gjerdet på brygga nord på Catalan Key."
+   },
+   {
+    "name": "Right Wing: America's Hero: They (White)",
+    "where": "Kjøleskapet i leilighet 006 i Aralia Apartments, Peacock Bay."
+   },
+   {
+    "name": "Right Wing: America's Hero: They (Blue)",
+    "where": "Kjøleskapsdøra på pauserommet i Ron Stop'n'Snack, Little Cuba."
+   },
+   {
+    "name": "Right Wing: America's Hero: They (Red)",
+    "where": "Ved en stol på toppen av reklameplakaten ved Fresh Mexican Food, Balsero."
+   },
+   {
+    "name": "Right Wing: America's Hero: The Educated Woman (Blue)",
+    "where": "Pulten på kontoret bak personaldøra i Globe Oil Food Center, Crosstown."
+   },
+   {
+    "name": "Right Wing: America's Hero: The Educated Woman (Red)",
+    "where": "Den lave muren ved en solstol på taket av bygget ved Chido!, Stockyard. Stigen står i smuget."
+   },
+   {
+    "name": "Right Wing: America's Hero: Great Uncle Sam (Red)",
+    "where": "Personaltoalettet bak personaldøra i Ron Stop'n'Snack, Washington Beach."
+   },
+   {
+    "name": "Right Wing: America's Hero: Great Uncle Sam (Blue)",
+    "where": "Bord ved en flott rød bil i en garasje nord for Lake Leonida."
+   },
+   {
+    "name": "Right Wing: America's Hero: Great Uncle Sam (White)",
+    "where": "Den lave muren ved inngangen til tikibaren Anakala Sam's, sørvest ved Lake Leonida (Ambrosia)."
+   },
+   {
+    "name": "Right Wing: America's Hero: Great Uncle Sam and President Blunt (Blue)",
+    "where": "Taket på lageret Domestic Timbers i Balsero. Stigen står i smuget."
+   },
+   {
+    "name": "Right Wing: America's Hero: Great Uncle Sam and President Blunt (Red)",
+    "where": "Gulvet på herretoalettet bak Emerald Springs Country Store."
+   },
+   {
+    "name": "Right Wing: America's Hero: President Quinn (White)",
+    "where": "Pulten i en rangerhytte i Mount Kalaga National Park."
+   },
+   {
+    "name": "Right Wing: America's Hero: President Quinn (Blue)",
+    "where": "Toppen av en reklameplakat nord for Tallaloko, rett der du kommer opp stigen."
+   },
+   {
+    "name": "Right Wing: America's Hero: Right Wing's Truck (White)",
+    "where": "Den blå sofaen foran et hus nord i Bluegrass."
+   },
+   {
+    "name": "Right Wing: America's Hero: Right Wing's Truck (Blue)",
+    "where": "Lagerhylle i et inngjerdet lager under tribunen på Ambrosia Raceway Park."
+   },
+   {
+    "name": "Right Wing: America's Hero: Right Wing's Truck (Red)",
+    "where": "Toppen av utsiktstårnet ved Thrillbilly Mud Club, Frogswater."
+   },
+   {
+    "name": "Right Wing: America's Hero: Right Wing vs Left Wing (Blue)",
+    "where": "Oppå en tønne bak Beachie's Bar, Watson Bay."
+   },
+   {
+    "name": "Right Wing: America's Hero: Right Wing vs Left Wing (White)",
+    "where": "Toalettet ved Rushwood Logging sør for Lake Tallaloko (Millport)."
+   },
+   {
+    "name": "Right Wing: America's Hero: Flamer & Right Wing (White)",
+    "where": "Høy hylle ved en dør i en garasje sør i Waning Sands."
+   },
+   {
+    "name": "Right Wing: America's Hero: Flamer & Right Wing (Blue)",
+    "where": "Bordet på pauserommet i Xero Gas Food Mart, Ambrosia."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Kadisha (Deep Red)",
+    "where": "Inne i en togvogn sør i Breakwater Quarry."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Kadisha (Purple)",
+    "where": "Vinduskarmen i en liten garasje vest for Starlet Motel, Gellhorn."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Kelly (Pink)",
+    "where": "Ved toalettet på personaltoalettet i Xero Gas-stasjonen i Belville. Spark opp personaldøra."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Christel (Pink)",
+    "where": "Oppå toalettet på personaltoalettet i Ron Stop'n'Snack, Salton. Bryt opp personaldøra."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Christel (Purple)",
+    "where": "På bakken på taket av Ocean Beach Sixth & Harper Food Court. Ta heisen til Parking Level 4 og gå opp trappen rett ved."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Brianna Blue (Pink)",
+    "where": "Inne i Outlaw's Hut nord for Moreau. Gå inn via kjelleren og klatre opp stigen."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Malena (Purple)",
+    "where": "Toppen av radiotårnet øst i Buckskin Swamp. Gå opp spiraltrappen."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Jemila (Pink)",
+    "where": "Ved en solstol på taket av en tre-etasjers leilighetsblokk i Peacock Bay. Stigen står på motsatt hjørne, eller land med helikopter."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Jemila (Deep Red)",
+    "where": "Taket på Lisette's Food Store i Rockridge. Gå opp trappen bak og klatre over gjerdet."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Jemila (Purple)",
+    "where": "Bakrommet oppe i Fairbanks Pharmacy, Ocean Beach. Gå opp den utvendige trappen."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Zaria \"Ri Ri\" Luckett (Bronze)",
+    "where": "Toppen av en reklameplakat i Balsero. To stiger opp."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Lexi Campbell (Bronze)",
+    "where": "Madrass inne i en bunker ved en trehytte i kanten av North Leonard County."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Lexi Campbell (Silver)",
+    "where": "Pulten på kontoret bak disken i den forlatte Cougar's Cave Adult Store, Buckskin Swamp."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Vanessa (Bronze)",
+    "where": "Hylle i et utedo i North Leonard County."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Vanessa (Silver)",
+    "where": "Ved en solstol på taket av en høy leilighetsblokk vest for Tequesta (Salton). Ta heisen fra 1. etasje, eller land med helikopter."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Vanessa (Gold)",
+    "where": "Safen på bakkontoret i Uncle Jack's Liquor, Bayside. Kode 7869. Bakdøra kan brytes opp hvis du vil unngå de ansatte."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Monali$a (Bronze)",
+    "where": "Oppå toalettet på herretoalettet i et offentlig toalett langs veien, South Kelly County."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Pricilla Pace (Bronze)",
+    "where": "Den bakre verandaen på et hus nord for Dawson Dam."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Jada Watts (Silver)",
+    "where": "Foran en hagenisse på stranden sør på Bobcat Key."
+   },
+   {
+    "name": "Jack of Hearts Dancers: Jada Watts (Gold)",
+    "where": "I hjørnet på toppen av det store radiotårnet sør for Starlet Motel. Klatre alle stigene."
+   },
+   {
+    "name": "Los Santos Pounders: Sione Apa (Deep Red)",
+    "where": "Benken ved skapene i den sørlige garderoben i treningssenteret i Vice Seven Condominiums, Tequesta."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Anne Florence (Teal)",
+    "where": "Benken til venstre i damegarderoben på Zenith gym, Downtown."
+   },
+   {
+    "name": "Liberty City Wrath: Armando Ibarra Jr.",
+    "where": "Pulten ved en laptop i livredderstasjonen sør på Gloriana Key. Et kort med samme navn er også meldt i en gul telefonboks ved et snikskyttergevær på Key Lento."
+   },
+   {
+    "name": "Nine1Nine Dancers: Julia (Bronze)",
+    "where": "Gulvet ved en klappstol i den lille hytta ved utkikkstårnet på Wild Hog Airfield, Wild Hog Point. Fargen er utledet fra kartdata. Fargen eller stedet er ikke helt bekreftet."
+   },
+   {
+    "name": "Nine1Nine Dancers: Jesenia",
+    "where": "Bordet med rosa parasoll blant festbåtene like nord for Permit Keys. Ta en vannscooter. Fargevariant ikke bekreftet. Fargen eller stedet er ikke helt bekreftet. Kan være samme kort som «Jesina (Gold)»."
+   },
+   {
+    "name": "Delights Dancers: Officer XXX (Standard)",
+    "where": "Ved vasken på toalettet ved baren i Delights, Port Gellhorn. Kan først hentes når klubben åpner igjen i kapittel 3."
+   },
+   {
+    "name": "Backyard Wrestling: Axel Hughes (Standard)",
+    "where": "Svart sofa foran en grønn og hvit tilhenger i tilhengerparken vest i Ambrosia, sørøst for Biff's Gun Supply."
+   },
+   {
+    "name": "Backyard Wrestling: Cherry O' Glade (Standard)",
+    "where": "Gulvet i en forlatt gul togvogn ved Seabell Ave, North Mariana County."
+   },
+   {
+    "name": "Backyard Wrestling: Katie K (Standard)",
+    "where": "Taket på Harper Simmons Legal Services i Rockridge, ved Fleeca Field. Ta heisen til høyre for inngangen opp. Kortet henger på veggen bak døra, ved stoler og en radio."
+   },
+   {
+    "name": "Backyard Wrestling: Chrissy DeAngelo (Standard)",
+    "where": "Gulvet ved en ryggsekk på verandaen til Boulder Cabin øst i Mount Kalaga National Park."
+   },
+   {
+    "name": "Backyard Wrestling: Luke X (Standard)",
+    "where": "Nattbordet på soverommet i en tilhenger i South West Lummox County."
+   },
+   {
+    "name": "Backyard Wrestling: L.Heavy (Standard)",
+    "where": "Kanten oppe på kranen nord i Watson Bay ved vannet, ved et askebeger og tomme bokser. Klatre stigen."
+   },
+   {
+    "name": "Backyard Wrestling: Danny McLean (Standard)",
+    "where": "Under en boksesekk i treningsområdet bak det store røde huset vest i Watson Bay."
+   },
+   {
+    "name": "ED Comics Universe: The Fornicator",
+    "where": "Grå søppelkasse til venstre for tyggegummiautomaten ved inngangen til en bensinstasjon på landet. Også meldt ved en sofa og i tårnet ved hull 17 (slangegropen) på en golfbane. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Panic: Carl Camp",
+    "where": "Gul boks på taket av Red Snapper-bygget, Key Lento. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "America's Next Top Hooker: Bambi",
+    "where": "Kassen ved den låste døra bakerst i den eneste åpne lagerboden i Hamlet. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Pounders: Benjamin Quintana",
+    "where": "Gjemmested oppe på noen steiner på landet. Hopp fra en tømmerstokk over til en annen stein. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Corkers: Miguel Ayala",
+    "where": "Gul boks på bordet ved grillen, Key Lento. Også meldt på toppen av et tårn på Key Lento og i en låve på landet. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "America's Next Top Hooker: Skyla",
+    "where": "Gul boks på taket av en bygning på Key Lento. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Pounders: Tyson Brooks",
+    "where": "Telefonboks ved et snikskyttergevær helt på toppen av et tårn på Key Lento. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Penetrators: Lamont Berry",
+    "where": "Gul verktøykasse på toppen av en antenne. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Sue Prettyman",
+    "where": "Gul låseboks på taket av klinikken på Key Lento. Også meldt ved inngangsdøra ved en stabel blader i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Swingers: Ricardo Zamudio",
+    "where": "Boks på det høyeste taket på Key Lento. Også meldt på pulten ved radioen ved inngangen til et marked i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Panic: Lloyd Robinson",
+    "where": "Gul boks foran til venstre på en bygning i Hamlet. Også meldt i en boks på toppen av en mobilmast i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Delights Dancers: Perla (Standard)",
+    "where": "Gul låseboks inne i en bygning i Port Gellhorn. Også meldt i en låseboks ved en uteligger på en veranda. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Emma Croydon",
+    "where": "Bakerst i treningssenteret i Vice Beach. Også meldt i en garasje i Waning Sands. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Penetrators: Dimitri Petrov",
+    "where": "Gul boks på venstre side av et hus på Key Lento. Også meldt på et tak ved matvognene i Vice City og på tribunen ved en basketballbane. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "America's Next Top Hooker: Sapphire",
+    "where": "Ved sengen i kjelleren i et hus i Ambrosia. Også meldt i bagasjerommet på en rød bil knust av steiner. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "America's Next Top Hooker: Sapphire (Gold)",
+    "where": "Toppen av et tårn på landet. Stå på et kjøretøy for å nå den ødelagte stigen. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Ellie Burke",
+    "where": "Inne i det amerikansk-inspirerte huset i Ambrosia. Også meldt på kjøleskapet i en ulåst leilighet på øvre terrasse i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Gerry Northgate (Standard)",
+    "where": "Det turkise livreddertårnet på en strand. Også meldt oppå en pipe. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Penetrators: Wenyen Deng",
+    "where": "Gul boks ved en vraket hvit pickup i Port Gellhorn. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Penetrators: Taylor Blanc (Standard)",
+    "where": "Gul koffert bak bilen i en låst garasje. Garasjekoden står på skilt inne i huset ved siden av. Også meldt i en gul boks på Key Lento og på kontoret i en bensinstasjon i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Corkers: Si-Woo Choo",
+    "where": "Gul koffert i en garasje i Capri. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Wrath: Atonga Alaalatoa (Standard)",
+    "where": "Øverste rad på en tribune, ved en ryggsekk. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "ED Comics Universe: Mr. I",
+    "where": "Toppen av et stillas av tre i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "ED Comics Universe: Capsule",
+    "where": "Oppå toalettsisternen i et toalett i Ambrosia. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "ED Comics Universe: Capsule (Light Blue)",
+    "where": "Sjakkbordet mellom to bygninger i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Swingers: Christian Delgado",
+    "where": "Oppå de grønne skapene i en garderobe på Key Lento. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Pounders: Zander Paton",
+    "where": "Oppå kjøleskapet i en bungalow på Key Lento. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Swingers: Steven Kendricks",
+    "where": "Gul boks på en terrasse på Key Lento. Også meldt nesten på toppen av et tårn i Hamlet. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Corkers: Anthony Herndon",
+    "where": "Bakerst i en garasje i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Panic: Oluwa Mohammed",
+    "where": "Gul boks på siden av en bro. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Renata Vasquez (Dusty Pink)",
+    "where": "På et tak i Vice City, ved et fotballmål og en ball. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Renata Vasquez (Silver)",
+    "where": "På en grav med en fotball, Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Panic: Quinton Allen",
+    "where": "Safen i en campingvogn. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "ED Comics Universe: Diagnosis (Orange)",
+    "where": "Et fuglerede på et tak på Key Lento. Bruk helikopter, eller klatre opp via tre tønner. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Panic: Jakob Markic (Yellow)",
+    "where": "Foten av en basketballkurv på landet. Pass deg for rottweileren. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Swingers: Mario Rugama",
+    "where": "Nordsiden av en bensinstasjon på landet. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Wrath: James Bowery (Silver)",
+    "where": "Ved en glassdør noen trapper opp, Vice Beach. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Los Santos Corkers: Samuel Buono",
+    "where": "Toppen av det høye radiotårnet i Watson Bay. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Wrath: B'ryan Barnett (Gold)",
+    "where": "Oppå Alpha Sports-skiltet i Vice City. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Liberty City Wrath: Robbie Stine",
+    "where": "Safe i huset med hunden i Vice City (kode 6961). Fargevariant ikke oppgitt. Usikkert: bare fra et fellesskapskart (gta.wiki)."
    }
   ],
   "meteoritter": [
@@ -1717,6 +2365,296 @@
     "name": "Kraken (ikke bekreftet)",
     "where": "Rykte. Ingen sted er oppgitt."
    }
+  ],
+  "basket": [
+   {
+    "name": "Balsero, betonggård",
+    "where": "Hus med betonggård i Balsero. Kurven står i kanten av gården."
+   },
+   {
+    "name": "Balsero, takterrasse",
+    "where": "Takterrasse med mur. Gå opp den utvendige trappen."
+   },
+   {
+    "name": "Catalan Island",
+    "where": "Oppkjørselen til en villa, mellom hekkene."
+   },
+   {
+    "name": "Catalan Key",
+    "where": "Inngjerdet område bak en hvit bygning."
+   },
+   {
+    "name": "Downtown, motell",
+    "where": "Midt i gården på et motell i Downtown."
+   },
+   {
+    "name": "Downtown, kjøpesenter",
+    "where": "Liten bane i atriet på et kjøpesenter, inne i Eris-butikken."
+   },
+   {
+    "name": "Gloriana Key",
+    "where": "Gul bygning ved vannet. Kurven sitter på veggen, ved en kajakk."
+   },
+   {
+    "name": "Little Cuba/Rockridge, under motorveien (4 stk.)",
+    "where": "Grønn og rød bane under motorveien mellom Little Cuba og Rockridge. To baner med to kurver hver."
+   },
+   {
+    "name": "Little Cuba, ved kanalen",
+    "where": "Grusgård ved en grønn boligblokk ved kanalen."
+   },
+   {
+    "name": "Little Cuba, oker blokk",
+    "where": "Oker boligblokk. Kurven henger over en container."
+   },
+   {
+    "name": "Ocean Beach, parken",
+    "where": "Park under store banyantrær. Kurven står i kanten av asfalten."
+   },
+   {
+    "name": "Ocean Beach, takbane (3 stk.)",
+    "where": "Grønn bane på et tak. Gå opp trappen på siden eller bruk helikopter."
+   },
+   {
+    "name": "Peacock Bay",
+    "where": "Parkeringsplass bak en beige bygning. Kurven sitter på veggen."
+   },
+   {
+    "name": "Peacock Estates, villa med buer",
+    "where": "Hagen til en villa med buer."
+   },
+   {
+    "name": "Peacock Estates, garasje",
+    "where": "Villagård. Kurven henger over en garasjeport i tre."
+   },
+   {
+    "name": "Peacock Estates, grønn bane",
+    "where": "Inngjerdet grønn bane i en villahage."
+   },
+   {
+    "name": "Port VC, brannstasjonen",
+    "where": "Brannstasjonen. Kurven henger ved siden av garasjen til brannbilene."
+   },
+   {
+    "name": "Port VC, parken (2 stk.)",
+    "where": "Bane i en park med palmer. To kurver mot hverandre."
+   },
+   {
+    "name": "Rockridge, brun blokk",
+    "where": "Bak en brun boligblokk. Kurven står under et tre."
+   },
+   {
+    "name": "Salton, bilverksted",
+    "where": "Overdekket bilverksted (fiendeskjulested). Kurven henger under taket."
+   },
+   {
+    "name": "Salton, blågrønt hus",
+    "where": "Blågrønt hus med buer. Kurven henger over inngangen."
+   },
+   {
+    "name": "Salton, gult hus",
+    "where": "Hagen til et lysegult hus, ved enden av stien."
+   },
+   {
+    "name": "Salton, under motorveien (4 stk.)",
+    "where": "Inngjerdet bane under motorveien i Salton."
+   },
+   {
+    "name": "Southside",
+    "where": "Nabolagsbane full av graffiti."
+   },
+   {
+    "name": "Starfish Island, sør",
+    "where": "Villa i middelhavsstil sør på øya. Kurven står under en palme i gården."
+   },
+   {
+    "name": "Starfish Island, fontene",
+    "where": "Villa med fontene og rød garasjeport. Kurven står foran palmene."
+   },
+   {
+    "name": "Vespucci Island, garasje",
+    "where": "Oppkjørsel med sykler. Kurven henger over garasjen."
+   },
+   {
+    "name": "Vespucci Island, basseng",
+    "where": "Villa ved et opplyst basseng."
+   },
+   {
+    "name": "Washington Beach, hagesti",
+    "where": "Hagesti med lyktestolper."
+   },
+   {
+    "name": "Washington Beach, hotelltak (2 stk.)",
+    "where": "Bane på taket av et stort hotell. Bruk helikopter."
+   },
+   {
+    "name": "Key Lento, bak The Red Lotus",
+    "where": "Bakgate med blå container bak The Red Lotus på Surfside Drive. Kurven henger over et skur."
+   },
+   {
+    "name": "Key Lento, blå bane under palme",
+    "where": "Liten offentlig blå bane med piknikbord. Kurven står under en palme."
+   },
+   {
+    "name": "Key Lento, hvitt trehus",
+    "where": "Hvitt trehus sør for Jasons hus. Kurven henger over den grå garasjeporten."
+   },
+   {
+    "name": "Key Lento, hvit villa",
+    "where": "Hvit villa med oppkjørsel i murstein. Kurven henger over garasjen."
+   },
+   {
+    "name": "Key Lento, beige hus",
+    "where": "Lite beige hus. Ballen ligger i den åpne garasjen."
+   },
+   {
+    "name": "Key Lento, Surfside Drive",
+    "where": "Inngjerdet blå bane ved vannet, vest for bassengbaren til Crastenburg Hotel."
+   },
+   {
+    "name": "Key Lento, Jasons hus",
+    "where": "Under Jasons hus på påler, nederst i trappen."
+   },
+   {
+    "name": "Southwind, blått hus",
+    "where": "Blått hus på påler ved vannet. Kurven står i sandhagen."
+   },
+   {
+    "name": "Southwind, gult hus",
+    "where": "Mellom palmene ved et gult hus."
+   },
+   {
+    "name": "Capri, løpebanen",
+    "where": "Ved den røde løpebanen (Jackal's Track and Football Field). Kurven står på en betongplate."
+   },
+   {
+    "name": "Capri, gult hus",
+    "where": "Oppkjørselen til et gult hus ved gaten."
+   },
+   {
+    "name": "Capri, grå villa",
+    "where": "Grå villa. Kurven står ved garasjen foran bambusen."
+   },
+   {
+    "name": "Capri, villa med hekk",
+    "where": "Villa med lys oppkjørsel. Kurven står foran hekken."
+   },
+   {
+    "name": "Fengselet i Hamlet (4 stk.)",
+    "where": "To gårder i fengselet: to kurver i bur og en bane med tribune. Enklest med helikopter."
+   },
+   {
+    "name": "Hamlet, betongplass",
+    "where": "Sprukket betongplass under palmer i Hamlet."
+   },
+   {
+    "name": "Watson Bay, blått hus",
+    "where": "Blått hus. Kurven henger over garasjen."
+   },
+   {
+    "name": "Watson Bay, grå garasje",
+    "where": "Grå garasje i tre. Kurven sitter på gavlen."
+   },
+   {
+    "name": "Watson Bay, grønt trehus",
+    "where": "Grønt trehus. Kurven står under takutstikket."
+   },
+   {
+    "name": "Leonida State Prison",
+    "where": "Fengselsgården ved et vakttårn."
+   },
+   {
+    "name": "North Kelly County, flyplassen",
+    "where": "Hvit hangar ved Avery Allen & Co. Aviation Services, øst for Manifest Canyon."
+   },
+   {
+    "name": "Port Gellhorn, blått hus",
+    "where": "Ytterst på terrassen til et blått hus."
+   },
+   {
+    "name": "Port Gellhorn, campingvognpark",
+    "where": "Jordgård mellom skurene i campingvognparken, like nord for Sarena's Bargain Store."
+   },
+   {
+    "name": "Port Gellhorn, asfaltbane (4 stk.)",
+    "where": "Slitt asfaltbane med to baner og fire kurver."
+   },
+   {
+    "name": "Ambrosia, grønne hus",
+    "where": "Gate med grønne hus. Kurven står i kanten av fortauet."
+   },
+   {
+    "name": "Ambrosia, kremfarget bungalow",
+    "where": "Kremfarget bungalow. Kurven står foran garasjen."
+   },
+   {
+    "name": "Ambrosia, åpen garasje",
+    "where": "Kremfarget hus med åpen garasje. Kurven sitter på gavlen."
+   },
+   {
+    "name": "Ambrosia, bane med tribune (2 stk.)",
+    "where": "Inngjerdet blå og rød bane med tribune."
+   },
+   {
+    "name": "Ambrosia, smug",
+    "where": "Smug ved en beige bungalow. Kurven henger i enden."
+   },
+   {
+    "name": "Belville, parken (4 stk.)",
+    "where": "Park med en liten innsjø og to blå baner."
+   },
+   {
+    "name": "Belville, grågrønn bungalow",
+    "where": "Grågrønn bungalow. Kurven står i kanten av oppkjørselen."
+   },
+   {
+    "name": "Belville, lysegrønn bungalow",
+    "where": "Lysegrønn bungalow. Kurven henger over garasjen."
+   },
+   {
+    "name": "Belville, golfbil",
+    "where": "Kremfarget villa med golfbil. Kurven står i kanten av oppkjørselen."
+   },
+   {
+    "name": "Millport",
+    "where": "Sandgård foran et grått hus med rustent nettinggjerde og hvit varebil. Teller for Lummox County."
+   },
+   {
+    "name": "Vinewood Beach",
+    "where": "Rosa og rød bane i en hage med blå murer, foran en villa med port."
+   },
+   {
+    "name": "Waning Sands, to hvite hus",
+    "where": "To hvite hus mot hverandre. Kurven står midt i den brede oppkjørselen."
+   },
+   {
+    "name": "Waning Sands, Baller World",
+    "where": "Foran butikken Baller World, under arkaden."
+   },
+   {
+    "name": "Waning Sands, hus med søyler",
+    "where": "Hvitt hus med søyler. Kurven står i kanten av oppkjørselen."
+   },
+   {
+    "name": "Waning Sands, palmer",
+    "where": "Hvite hus med palmer. Kurven står i kanten av oppkjørselen mot gaten."
+   },
+   {
+    "name": "Waning Sands, oker villa",
+    "where": "Oker villa med dobbel garasje. Kurven står foran hekken."
+   },
+   {
+    "name": "East Lummox County, hundehagen",
+    "where": "Rotete hage med blått basseng, oppblåsbar krokodille og hunder. Kurven står foran huset."
+   },
+   {
+    "name": "Kalaga National Park, sagbruket",
+    "where": "Sagbruket. Kurven sitter på veggen til et grått metallskur."
+   },
+   {
+    "name": "Kalaga National Park, rød låve",
+    "where": "Inne i en åpen rød låve ved veien. Kurven sitter på veggen til venstre."
+   }
   ]
  },
  "totals": {
@@ -1728,6 +2666,8 @@
   "kjoretoy": "5 bilder til Wyman (Classic Car Collection, bare Ultimate Edition): 15 skrapdeler å skanne. Total for spesielle kjøretøy er ikke verifisert.",
   "stiler": "79 stiler: 13 bladstiler for Jason, 15 for Lucia, 17 tatoveringsblader og 34 luksusklokker. 70 trengs for 100 %. Bladene skannes med WAiNK, klokkene plukkes opp. 10 klokker gir juksekoden Move Time Forward, og 20 gir Pause Time of Day.",
   "meditasjon": "18 meditasjoner på 10 steder. 15 trengs for 100 %. Alle 18 gir troféet Positive Mental Attitude.",
-  "waink": "108 totalt: 31 landemerker, 35 kuriositeter, 23 skulpturer, 4 Peewees-reklameskilt og 15 No Flusher-merker. Troféet «You WAiNKer!» og 100 % krever 100 av dem (PowerPyx). Skanningene som bare har «Område», er fra listene til PowerPyx uten nøyaktig sted."
+  "waink": "108 totalt: 31 landemerker, 35 kuriositeter, 23 skulpturer, 4 Peewees-reklameskilt og 15 No Flusher-merker. Troféet «You WAiNKer!» og 100 % krever 100 av dem (PowerPyx). Skanningene som bare har «Område», er fra listene til PowerPyx uten nøyaktig sted.",
+  "basket": "100 kurver. 90 trengs for 100 %. Alle 100 står i appen, men de fleste beskrivelsene kommer bare fra warppipes og er ikke bekreftet i spillet. PowerPyx har samme antall per county.",
+  "kort": "18 sett og 480 unike kort er riktig (PowerPyx, gta.wiki, games.gg). Hver fargevariant teller som eget kort. 3 sett gir «Don't Touch My Deck». 15 sett (minst 372 kort) kreves for 100 % og «A Long Road». Kortene låses opp etter «Gone Fishing» i kapittel 1. Duplikater finnes flere steder, men teller bare én gang."
  }
 }

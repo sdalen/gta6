@@ -1702,8 +1702,9 @@
 "https://game-checklists.com/gta6/card-sets-checklist/"
 ],
 "name": "Vice City Manatees: Maleek Rivers (Gold)",
-"where": "Safe i den sørligste lagerboden ved stranda på sørspissen av Ocean Beach. Pallene foran må dyttes vekk med bil.",
-"before": null
+"where": "Safe oppå et arkivskap i en garasje i Ocean Beach. Kode 02605, så du trenger ikke sprenge den. Flytt pallene foran garasjeporten med gaffeltrucken på nordvestsiden av bygget, eller dytt dem med bil.",
+"before": null,
+"code": "02605"
 },
 "samle:kort:86": {
 "area": "Abismo Key, Mariana County",
@@ -1722,7 +1723,7 @@
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
 "https://game-checklists.com/gta6/card-sets-checklist/"
 ],
-"name": "Right Wing: America's Hero: Immigrintasma (Red)",
+"name": "Right Wing: America's Hero: Immigrantasma (Red)",
 "where": "Toalettbygget under broen i Abismo Key State Park, vestsiden av Abismo Key. Kildene er uenige om dame- eller herresiden.",
 "before": null
 },
@@ -2142,7 +2143,9 @@
 "confidence": "middels",
 "sources": [
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations"
-]
+],
+"where": "Taket på 247 Gas med den store slush-koppen på Key Lento. Klatre stigen på siden og hopp over til koppen. Kortet ligger på noen planker ved koppen.",
+"name": "ED Comics Universe: Right Wing"
 },
 "samle:kort:115": {
 "area": "Key Lento, Mariana County",
@@ -2417,7 +2420,8 @@
 "confidence": "høy",
 "sources": [
 "https://www.gtaboom.com/gta-6-collectible-card-locations-bbf1"
-]
+],
+"where": "Safe på kontoret på Apollo Aggregates-lageret i South Vice-Dale County, øst for Hamlet."
 },
 "samle:kort:135": {
 "area": "Hamlet, Vice-Dale County",
@@ -2544,7 +2548,9 @@
 "confidence": "middels",
 "sources": [
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations"
-]
+],
+"where": "Taket over hovedinngangen på Hamlet Town Hall, bak halvveggen. Trolig et ED Comics-kort, ikke Ratface.",
+"name": "ED Comics Universe: Ratface (Silver)"
 },
 "samle:kort:144": {
 "area": "Hamlet (øst), Vice-Dale County",
@@ -2660,7 +2666,9 @@
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
 "https://game-checklists.com/gta6/card-sets-checklist/",
 "https://gta.wiki/w/Collectible_Card_Sets"
-]
+],
+"where": "Safen i bakrommet i 247-butikken i Ocean Beach. Kode 1739. Bryt opp bakdøra, eller ran butikken og få koden fra eieren.",
+"code": "1739"
 },
 "samle:kort:152": {
 "area": "Peacock Bay, Vice City",
@@ -4422,22 +4430,23 @@
 "landmark": "Vice Beach",
 "route": [
 "Kjør til sørspissen av Vice Beach.",
-"Finn garasjen.",
-"Legg en Sticky Bomb eller annet sprengstoff på safen.",
-"Ta kortet når safen er sprengt."
+"Finn garasjen. Flytt trepallene foran porten med gaffeltrucken på nordvestsiden av bygget, eller dytt dem med en bil.",
+"Tast 02605 på safen oppå arkivskapet.",
+"Ta kortet."
 ],
-"spot": "Inne i garasjen. Inni: Makeek River (Gold).",
-"access": "Trenger sprengstoff.",
+"spot": "Inne i garasjen, oppå et arkivskap. Inni: Maleek Rivers (Gold).",
+"access": "Kode 02605 (PowerPyx). Sprengstoff virker også.",
 "confidence": "middels",
 "sources": [
 "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations"
+"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
+"https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/"
 ],
-"where": "Safen i en garasje på sørspissen av hovedøya i Vice Beach.",
+"where": "Safen i en garasje på sørspissen av hovedøya i Vice Beach. PowerPyx oppgir koden 02605, så du trenger ikke sprenge den. Inni ligger Maleek Rivers (Gold)-kortet.",
 "name": "Garasje på sørspissen av Vice Beach",
-"code": "Sprenges",
+"code": "02605",
 "loot": "Samlekortet Vice City Manatees: Maleek Rivers (Gold).",
-"codeHint": "Ingen kilde oppgir kode. Garasjen (Fextralife: den sørligste storage-enheten ved strandkanten, sørspissen av Ocean Beach) er sperret av trepaller. Dytt dem unna med et kjøretøy og åpne porten. Safen står oppå et arkivskap. Uten kode: Sprengs med eksplosiver, for eksempel Sticky Bomb (The Big Lead). Fextralife skriver «crack or blast open», så en liten safe kan kanskje også dirkes."
+"codeHint": "PowerPyx oppgir koden 02605. Tidligere guider sa at safen måtte sprenges, og det virker fortsatt."
 },
 "samle:safer:5": {
 "area": "Port Gellhorn, Kelly County",

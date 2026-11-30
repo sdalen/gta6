@@ -566,7 +566,7 @@ const baseCollectibles: CollectibleCategory[] = [
       i('Kode 62412', 'Safen på veggen i det forlatte vaskeriet nordvest i Belville (Delord Nathan Alford-kortet).'),
       i('Kode 44017', 'Safen i tilhengeren på øya sør for Cottonmouth Lake. Koden står på veggen ved postkortene (Laki Maivia Bronze-kortet).'),
       i('Safe uten kjent kode', 'Soverommet i huset sørøst for Celerica-campus, Belville (Leroy Rook Gold-kortet).'),
-      i('Safe som må sprenges', 'Garasjen på sørspissen av Vice Beach (Makeek River Gold-kortet).'),
+      i('Safe med kode 02605', 'Garasjen på sørspissen av Vice Beach (Maleek Rivers Gold-kortet). PowerPyx oppgir koden 02605, så du trenger ikke sprenge den.'),
       i('Låst boks', 'Lagerrommet oppe i den sperrede bygningen ved Gellhorn Speedway (Charlie Spears-kortet).'),
     ],
   },

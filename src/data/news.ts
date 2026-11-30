@@ -35,6 +35,18 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-11-30',
+    title: 'Basketkurver og samlekort',
+    summary: 'Alle 100 basketkurver og 162 nye samlekort, pluss rettelser av navn og safekoder på kort som allerede fantes.',
+    newItems: { basket: [7, 78], kort: [186, 347] },
+    updatedItems: { kort: [85, 86, 114, 143, 151], safer: [4] },
+    other: [
+      { text: 'Samlekort: totalen er bekreftet som 18 sett og 480 kort. 15 sett kreves for 100 %.', to: href('samle', 'kort') },
+      { text: 'Safen med Maleek Rivers-kortet i Vice Beach har kode 02605, så du trenger ikke sprenge den.', to: href('samle', 'safer', '4') },
+      { text: 'De fleste basketkurvene og 40 av kortene kommer bare fra én kilde og er merket som usikre.' },
+    ],
+  },
+  {
+    date: '2026-11-30',
     title: 'Oppdatering 26.–30. november',
     summary: 'Ny pengeglitch, oppdrag som manglet, rettet rekkefølge, treningssentre, påskeegg, mange nye samleobjekter og biler.',
     missions: {

@@ -13,7 +13,7 @@ export function NewsPage() {
 
       <div className="space-y-16">
         {updates.map((u) => (
-          <section key={u.date}>
+          <section key={u.title}>
             <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">{dateText(u.date)}</p>
             <h2 className="font-serif text-3xl font-semibold text-ink">{u.title}</h2>
             <p className="mt-3 max-w-2xl text-[17px] leading-relaxed text-ink-soft">{u.summary}</p>
