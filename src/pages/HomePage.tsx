@@ -7,6 +7,9 @@ import { Icon, type IconName } from '../components/Icon'
 import { InstallButton } from '../components/InstallButton'
 import { Checkbox, ProgressBar, SearchInput } from '../components/ui'
 import { nextDeadline } from '../data/reminders'
+import { countNew, latestUpdate } from '../data/news'
+
+const latestCount = countNew(latestUpdate)
 
 const OPEN_KEY = 'gta6-gjennomgang-frist-apen'
 
@@ -72,6 +75,17 @@ export function HomePage({ done, spoilers, onToggle }: Props) {
           Gjennomgang av hele historien, samleobjekter og tips. Huk av underveis, så husker appen hvor du er.
         </p>
         <InstallButton />
+        <a
+          href={href('nytt')}
+          className="group mt-6 inline-flex items-center gap-3 rounded-full bg-surface py-2 pl-2 pr-4 ring-1 ring-line transition hover:ring-accent"
+        >
+          <span className="rounded-full bg-accent px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-on-accent">Nytt</span>
+          <span className="text-[15px] font-medium text-ink">
+            {latestUpdate.title}
+            <span className="font-normal text-muted"> · {latestCount} nye ting</span>
+          </span>
+          <Icon name="right" className="size-4 text-accent transition group-hover:translate-x-0.5" />
+        </a>
       </header>
 
       <div className="mb-12 flex">

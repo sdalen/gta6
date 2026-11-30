@@ -4,7 +4,8 @@ import { href } from '../hooks/useRoute'
 import { Icon } from '../components/Icon'
 import { MapCrop } from '../components/MapCrop'
 import { LandmarkPhoto } from '../components/LandmarkPhoto'
-import { Article, Callout, H2, MoreLinks, PageHeader } from '../components/ui'
+import { Article, Callout, H2, MoreLinks, NewsBadge, PageHeader } from '../components/ui'
+import { newsMark } from '../data/news'
 import { Bullets, Facts, Sources, Steps } from '../components/article'
 import { NotFound } from './NotFound'
 
@@ -51,6 +52,7 @@ export function GlitchesPage() {
                   <span className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                       <span className="font-serif text-xl text-ink transition group-hover:text-accent">{g.name}</span>
+                      <NewsBadge kind={newsMark(`glitch:${g.id}`)} />
                       <StatusBadge g={g} />
                     </span>
                     <span className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted">
@@ -87,7 +89,7 @@ export function GlitchPage({ id }: { id: string }) {
 
   return (
     <div>
-      <PageHeader back={{ href: href('glitcher'), label: 'Pengeglitcher' }} eyebrow={g.myth ? 'Myte' : `Pengeglitch · ${statusText[g.status]}`} title={g.name}>
+      <PageHeader back={{ href: href('glitcher'), label: 'Pengeglitcher' }} badge={newsMark(`glitch:${g.id}`) && <NewsBadge kind={newsMark(`glitch:${g.id}`)} />} eyebrow={g.myth ? 'Myte' : `Pengeglitch · ${statusText[g.status]}`} title={g.name}>
         {g.location.detail}
       </PageHeader>
 

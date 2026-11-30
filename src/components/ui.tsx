@@ -5,11 +5,14 @@ export function PageHeader({
   back,
   eyebrow,
   title,
+  badge,
   children,
 }: {
   back?: { href: string; label: string }
   eyebrow?: string
   title: string
+  /** Vises over tittelen, f.eks. «Nytt». */
+  badge?: ReactNode
   children?: ReactNode
 }) {
   return (
@@ -24,6 +27,7 @@ export function PageHeader({
           <span className="hidden truncate text-ink sm:inline">{title}</span>
         </nav>
       )}
+      {badge && <div className="mb-3">{badge}</div>}
       {eyebrow && <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent">{eyebrow}</p>}
       <h1 className="font-serif text-[2.25rem] font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl">{title}</h1>
       {children && <div className="mt-5 max-w-2xl text-[17px] leading-relaxed text-muted">{children}</div>}
@@ -133,5 +137,15 @@ export function CodeBadge({ code }: { code: string }) {
     >
       {code}
     </span>
+  )
+}
+
+/** «Nytt» eller «Oppdatert» etter en oppdatering. Viser ingenting når merket er utløpt. */
+export function NewsBadge({ kind }: { kind?: 'ny' | 'oppdatert' }) {
+  if (!kind) return null
+  return kind === 'ny' ? (
+    <span className="rounded-full bg-accent px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-on-accent">Nytt</span>
+  ) : (
+    <span className="rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-accent ring-1 ring-accent/50">Oppdatert</span>
   )
 }

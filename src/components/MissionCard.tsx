@@ -1,5 +1,6 @@
 import type { Character, Mission } from '../data/types'
-import { Callout, Checkbox } from './ui'
+import { Callout, Checkbox, NewsBadge } from './ui'
+import { newsMark } from '../data/news'
 import { chainFor, chainName } from '../data/chains'
 import { duringFor, remindersFor, unlockedBy, type Reminder } from '../data/reminders'
 import { Icon } from './Icon'
@@ -99,6 +100,7 @@ export function MissionCard({ mission, index, done, spoilers, onToggle, progress
           <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
             <span className="text-[17px] font-medium text-ink">{mission.name}</span>
             <span className="text-xs tabular-nums text-faint">#{index}</span>
+            <NewsBadge kind={newsMark(`oppdrag:${mission.id}`)} />
           </span>
           <span className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
             {mission.character && (

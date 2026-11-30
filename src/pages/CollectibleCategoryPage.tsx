@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { collectibles, itemId } from '../data/collectibles'
 import { href } from '../hooks/useRoute'
 import { Icon } from '../components/Icon'
-import { CodeBadge, Callout, Checkbox, PageHeader, ProgressBar, SearchInput, SectionLabel } from '../components/ui'
+import { CodeBadge, Callout, Checkbox, NewsBadge, PageHeader, ProgressBar, SearchInput, SectionLabel } from '../components/ui'
+import { newsMark } from '../data/news'
 import { SafeGuide } from '../components/SafeGuide'
 import { getDetail } from '../data/collectibleDetails'
 import { NotFound } from './NotFound'
@@ -123,6 +124,7 @@ export function CollectibleCategoryPage({ id, done, onToggle }: Props) {
                 <span className="min-w-0 flex-1">
                   <span className="flex flex-wrap items-baseline gap-x-2">
                     <span className={`text-[15px] font-medium ${isDone ? 'text-muted line-through decoration-ok/60' : 'text-ink'}`}>{item.name}</span>
+                    <NewsBadge kind={newsMark(`samle:${cat.id}:${idx}`)} />
                     {getDetail(key)?.code && <CodeBadge code={getDetail(key)!.code!} />}
                     {isDone && <span className="text-xs font-semibold text-ok">Funnet</span>}
                     {item.before && !isDone && <span className="text-xs font-medium text-warn">Har frist</span>}

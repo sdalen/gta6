@@ -1,7 +1,8 @@
 import { collectibles, collectibleSources, itemId, robberySources, type CollectibleCategory } from '../data/collectibles'
 import { href } from '../hooks/useRoute'
 import { Icon } from '../components/Icon'
-import { PageHeader, ProgressBar } from '../components/ui'
+import { NewsBadge, PageHeader, ProgressBar } from '../components/ui'
+import { newInCategory, newsMark } from '../data/news'
 import { SafeGuide } from '../components/SafeGuide'
 
 export function CollectiblesPage({ done }: { done: Set<string> }) {
@@ -77,7 +78,14 @@ function CategoryList({ categories, done }: { categories: CollectibleCategory[];
                   <Icon name={c.icon} />
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-[15px] font-medium text-ink">{c.name}</span>
+                  <span className="flex flex-wrap items-center gap-2 text-[15px] font-medium text-ink">
+                    {c.name}
+                    {newsMark(`samlekat:${c.id}`) ? (
+                      <NewsBadge kind="ny" />
+                    ) : newInCategory(c.id, c.items.length) > 0 ? (
+                      <span className="text-xs font-semibold text-accent">{newInCategory(c.id, c.items.length)} nye</span>
+                    ) : null}
+                  </span>
                   <span className="mt-1.5 flex items-center gap-3">
                     <ProgressBar value={found} total={c.items.length} className="max-w-40 flex-1" />
                     <span className="text-xs tabular-nums text-muted">

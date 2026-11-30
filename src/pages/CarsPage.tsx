@@ -5,7 +5,8 @@ import { href } from '../hooks/useRoute'
 import { Icon } from '../components/Icon'
 import { MapCrop } from '../components/MapCrop'
 import { LandmarkPhoto } from '../components/LandmarkPhoto'
-import { Article, Callout, H2, MoreLinks, PageHeader } from '../components/ui'
+import { Article, Callout, H2, MoreLinks, NewsBadge, PageHeader } from '../components/ui'
+import { newsMark } from '../data/news'
 import { Bullets, Facts, Sources, Steps } from '../components/article'
 import { NotFound } from './NotFound'
 
@@ -16,6 +17,7 @@ function CarRow({ c }: { c: Car }) {
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span className="font-serif text-xl text-ink transition group-hover:text-accent">{c.name}</span>
+            <NewsBadge kind={newsMark(`bil:${c.id}`)} />
             {c.missable && <span className="rounded-full px-2.5 py-0.5 text-xs font-semibold text-warn ring-1 ring-warn/40">Går tapt</span>}
             <span className="rounded-full px-2.5 py-0.5 text-xs font-medium text-muted ring-1 ring-line">{respawnText[c.respawn]}</span>
           </span>
@@ -151,7 +153,7 @@ export function CarPage({ id }: { id: string }) {
 
   return (
     <div>
-      <PageHeader back={{ href: href('biler'), label: 'Eksklusive biler' }} eyebrow={`${rarityText[c.rarity]} · ${c.class}`} title={c.name}>
+      <PageHeader back={{ href: href('biler'), label: 'Eksklusive biler' }} badge={newsMark(`bil:${c.id}`) && <NewsBadge kind={newsMark(`bil:${c.id}`)} />} eyebrow={`${rarityText[c.rarity]} · ${c.class}`} title={c.name}>
         {c.location.detail}
       </PageHeader>
 

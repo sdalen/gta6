@@ -6,7 +6,8 @@ import { Icon } from '../components/Icon'
 import { MapCrop } from '../components/MapCrop'
 import { LandmarkPhoto } from '../components/LandmarkPhoto'
 import { getLocation } from '../data/mapLocations'
-import { Article, Callout, Checkbox, H2, MoreLinks, PageHeader } from '../components/ui'
+import { Article, Callout, Checkbox, H2, MoreLinks, NewsBadge, PageHeader } from '../components/ui'
+import { newsMark } from '../data/news'
 import { Sources, Steps } from '../components/article'
 import { NotFound } from './NotFound'
 
@@ -57,7 +58,7 @@ export function CollectibleItemPage({ catId, idx, done, onToggle }: Props) {
 
   return (
     <div>
-      <PageHeader back={{ href: href('samle', cat.id), label: cat.name }} eyebrow={`${cat.name} · ${idx + 1} av ${cat.items.length}`} title={item.name}>
+      <PageHeader back={{ href: href('samle', cat.id), label: cat.name }} badge={newsMark(`samle:${cat.id}:${idx}`) && <NewsBadge kind={newsMark(`samle:${cat.id}:${idx}`)} />} eyebrow={`${cat.name} · ${idx + 1} av ${cat.items.length}`} title={item.name}>
         {item.where}
       </PageHeader>
 

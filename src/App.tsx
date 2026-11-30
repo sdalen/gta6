@@ -17,6 +17,7 @@ import { MoneySection } from './components/MoneySection'
 import { GlitchesPage, GlitchPage } from './pages/GlitchesPage'
 import { CarPage, CarsPage } from './pages/CarsPage'
 import { CarToolsPage } from './pages/CarToolsPage'
+import { NewsPage } from './pages/NewsPage'
 
 const tabs: { section: string; label: string; icon: IconName; match: string[] }[] = [
   { section: '', label: 'Hjem', icon: 'home', match: [''] },
@@ -111,6 +112,9 @@ export default function App() {
       break
     case 'bilverktoy':
       page = <CarToolsPage />
+      break
+    case 'nytt':
+      page = <NewsPage />
       break
     case 'tips':
       page = <TipsSection />

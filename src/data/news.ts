@@ -1,0 +1,181 @@
+import { href } from '../hooks/useRoute'
+import { chapters } from './chapters'
+import { optionalMissions, optionalSlug } from './extras'
+import { collectibles } from './collectibles'
+import { cars } from './cars'
+import { glitches } from './glitches'
+
+/**
+ * Hva som er nytt eller endret i appen. Merkene «Nytt» og «Oppdatert» vises i listene i NEW_DAYS dager etter datoen.
+ * Ny oppdatering: legg til en ny blokk øverst i `updates`. Samleobjekter angis som indeksområder ([fra, til], begge med),
+ * fordi nye ting alltid legges bakerst.
+ */
+export type NewsKind = 'ny' | 'oppdatert'
+
+interface Update {
+  date: string
+  title: string
+  summary: string
+  missions?: { ny?: string[]; oppdatert?: string[] }
+  optional?: { ny?: string[]; oppdatert?: string[] }
+  cars?: { ny?: string[]; oppdatert?: string[] }
+  glitches?: { ny?: string[]; oppdatert?: string[] }
+  /** Kategorier som er helt nye. */
+  newCategories?: string[]
+  /** Nye samleobjekter per kategori: [første indeks, siste indeks]. */
+  newItems?: Record<string, [number, number]>
+  /** Endrede samleobjekter per kategori. */
+  updatedItems?: Record<string, number[]>
+  /** Andre endringer som ikke hører til én ting. */
+  other?: { text: string; to?: string }[]
+}
+
+export const NEW_DAYS = 21
+
+export const updates: Update[] = [
+  {
+    date: '2026-11-30',
+    title: 'Oppdatering 26.–30. november',
+    summary: 'Ny pengeglitch, oppdrag som manglet, rettet rekkefølge, treningssentre, påskeegg, mange nye samleobjekter og biler.',
+    missions: {
+      ny: [
+        'deposit-cash-into-buckme', 'save-for-the-future', 'building-a-life', 'play-nurse', 'new-look', 'how-do-i-look', 'got-pills',
+        'prepare-for-vice-city', 'send-money-to-lorena', 'send-more-money-to-lorena', 'yasmanis-jewelry-jobs', 'heist-planning',
+        'blood-sweat-and-gear',
+      ],
+    },
+    optional: {
+      ny: [
+        'Check in with Kenton', 'Maritime Dispute', '¡Dale Mamba!', 'Mansion Thrax', 'Delivery Day', 'Collect the Tempesta',
+        'Steal the Gold Blammer', "Yasmani's Bank Jobs", 'Find Cars for Wyman', 'Scarlet Sun (Return to Scarlet)',
+        "No Flusher (Andrew Node's Thrax)",
+      ],
+      oppdatert: ['The Final Flush', 'Search the Dive Sites', "Bret's Hunting Decks", "Randy's Wish List", "That's Where the Money Is..."],
+    },
+    cars: {
+      ny: [
+        'progen-honeycomb-emerus', 'progen-black-widow-emerus', 'progen-seaspray-emerus', 'grotti-status-rsx', 'grotti-dolce-vita-rsx',
+        'piccia-dragon-gate-furia', 'pegassi-gold-rope-infernus', 'bravado-copperheads-gauntlet', '1010-cheetah', 'cuban-hermes',
+        'driveshaft-gauntlet', 'firebug-dominator', 'drifter-elegy', 'love-fist-youga', 'bourbon-windsor', 'charred-toros',
+        'doms-chevelle', 'vanessas-growler', 'vapid-brimstone-golfer',
+      ],
+      oppdatert: ['truffade-thrax', 'truffade-thrax-boone', 'pegassi-infernus', 'bravado-gauntlet-hellfire', 'pegassi-tempesta', 'declasse-mamba-gt'],
+    },
+    glitches: {
+      ny: ['stash-bag-duplication'],
+      oppdatert: ['apollo-aggregates-save-and-reload-glitch', 'apollo-aggregates-character-swap-glitch', 'stash-bag-overfill'],
+    },
+    newCategories: ['paaskeegg', 'trening'],
+    newItems: {
+      stiler: [22, 40],
+      waink: [28, 100],
+      flamingoer: [12, 19],
+      meteoritter: [28, 44],
+      paaskeegg: [0, 26],
+      trening: [0, 8],
+    },
+    updatedItems: { stiler: [25], waink: [2, 15], annet: [1] },
+    other: [
+      { text: 'Rekkefølgen på hovedoppdragene er rettet i alle fem kapitler.', to: href('oppdrag') },
+      { text: 'Strangers & Freaks: nøyaktig 8 teller for troféet. Bret, Randy og Dunk teller ikke.', to: href('valgfritt') },
+      { text: 'WAiNK: totalen er rettet til 108, og 100 trengs.', to: href('samle', 'waink') },
+      { text: 'Alle biler viser nå om de respawner eller om det bare finnes én.', to: href('biler') },
+      { text: 'Bilsiden viser hvor mange biler du kan ha (ca. 20), og har to nye garasjer.', to: href('biler') },
+    ],
+  },
+]
+
+const daysSince = (date: string) => (Date.now() - new Date(`${date}T00:00:00`).getTime()) / 86_400_000
+
+/** Nøkler: oppdrag:<id>, valgfritt:<navn>, bil:<id>, glitch:<id>, samlekat:<kat>, samle:<kat>:<idx>. */
+const marks = new Map<string, NewsKind>()
+for (const u of [...updates].reverse()) {
+  if (daysSince(u.date) > NEW_DAYS) continue
+  const add = (prefix: string, g?: { ny?: string[]; oppdatert?: string[] }) => {
+    g?.oppdatert?.forEach((k) => marks.set(`${prefix}:${k}`, 'oppdatert'))
+    g?.ny?.forEach((k) => marks.set(`${prefix}:${k}`, 'ny'))
+  }
+  add('oppdrag', u.missions)
+  add('valgfritt', u.optional)
+  add('bil', u.cars)
+  add('glitch', u.glitches)
+  u.newCategories?.forEach((c) => marks.set(`samlekat:${c}`, 'ny'))
+  Object.entries(u.updatedItems ?? {}).forEach(([c, idxs]) => idxs.forEach((i) => marks.set(`samle:${c}:${i}`, 'oppdatert')))
+  Object.entries(u.newItems ?? {}).forEach(([c, [a, b]]) => {
+    for (let i = a; i <= b; i++) marks.set(`samle:${c}:${i}`, 'ny')
+  })
+}
+
+export const newsMark = (key: string): NewsKind | undefined => marks.get(key)
+
+/** Antall nye ting i en samlekategori (for listen over kategorier). */
+export const newInCategory = (catId: string, count: number) => {
+  let n = 0
+  for (let i = 0; i < count; i++) if (marks.get(`samle:${catId}:${i}`) === 'ny') n++
+  return n
+}
+
+export const hasRecentNews = updates.some((u) => daysSince(u.date) <= NEW_DAYS)
+
+export interface NewsLink {
+  label: string
+  sub?: string
+  to: string
+  kind: NewsKind
+}
+
+/** Alt i én oppdatering, gruppert og med lenker, til «Nytt»-siden. */
+export function newsGroups(u: Update): { title: string; links: NewsLink[] }[] {
+  const groups: { title: string; links: NewsLink[] }[] = []
+  const both = <T,>(g: { ny?: T[]; oppdatert?: T[] } | undefined, f: (k: T, kind: NewsKind) => NewsLink | undefined) =>
+    [...(g?.ny ?? []).map((k) => f(k, 'ny')), ...(g?.oppdatert ?? []).map((k) => f(k, 'oppdatert'))].filter((x): x is NewsLink => !!x)
+
+  const missionLinks = both(u.missions, (id, kind) => {
+    const ch = chapters.find((c) => c.missions.some((m) => m.id === id))
+    const m = ch?.missions.find((x) => x.id === id)
+    return ch && m ? { label: m.name, sub: `Kapittel ${ch.number}`, to: href('kapittel', ch.number, id), kind } : undefined
+  })
+  if (missionLinks.length) groups.push({ title: 'Hovedoppdrag', links: missionLinks })
+
+  const optLinks = both(u.optional, (name, kind) => {
+    const o = optionalMissions.find((x) => x.name === name)
+    return o ? { label: o.name, sub: `Kapittel ${o.chapter}`, to: href('valgfritt', optionalSlug(o.name)), kind } : undefined
+  })
+  if (optLinks.length) groups.push({ title: 'Valgfrie oppdrag', links: optLinks })
+
+  const glitchLinks = both(u.glitches, (id, kind) => {
+    const g = glitches.find((x) => x.id === id)
+    return g ? { label: g.name, to: href('glitcher', id), kind } : undefined
+  })
+  if (glitchLinks.length) groups.push({ title: 'Pengeglitcher', links: glitchLinks })
+
+  const carLinks = both(u.cars, (id, kind) => {
+    const c = cars.find((x) => x.id === id)
+    return c ? { label: c.name, sub: c.location.place, to: href('biler', id), kind } : undefined
+  })
+  if (carLinks.length) groups.push({ title: 'Biler', links: carLinks })
+
+  const catLinks: NewsLink[] = []
+  for (const c of collectibles) {
+    const range = u.newItems?.[c.id]
+    const upd = u.updatedItems?.[c.id] ?? []
+    const isNewCat = u.newCategories?.includes(c.id)
+    if (!range && !upd.length && !isNewCat) continue
+    const n = range ? range[1] - range[0] + 1 : 0
+    const parts = [isNewCat ? 'Ny kategori' : n ? `${n} nye` : '', upd.length ? `${upd.length} oppdatert` : ''].filter(Boolean)
+    catLinks.push({ label: c.name, sub: parts.join(' · '), to: href('samle', c.id), kind: isNewCat || n ? 'ny' : 'oppdatert' })
+  }
+  if (catLinks.length) groups.push({ title: 'Samleobjekter', links: catLinks })
+
+  return groups
+}
+
+/** Antall nye ting (ikke oppdaterte) i en oppdatering. */
+export const countNew = (u: Update) =>
+  (u.missions?.ny?.length ?? 0) +
+  (u.optional?.ny?.length ?? 0) +
+  (u.cars?.ny?.length ?? 0) +
+  (u.glitches?.ny?.length ?? 0) +
+  Object.values(u.newItems ?? {}).reduce((n, [a, b]) => n + b - a + 1, 0)
+
+export const latestUpdate = updates[0]

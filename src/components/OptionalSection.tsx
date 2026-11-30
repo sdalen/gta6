@@ -5,7 +5,8 @@ import { Icon } from './Icon'
 import { MapCrop } from './MapCrop'
 import { StopsGuide } from './StopsGuide'
 import { ChoiceBox } from './ChoiceBox'
-import { Checkbox, PageHeader, SectionLabel } from './ui'
+import { Checkbox, NewsBadge, PageHeader, SectionLabel } from './ui'
+import { newsMark } from '../data/news'
 
 const CHAPTERS = [...new Set(optionalMissions.map((o) => o.chapter))]
 
@@ -166,6 +167,7 @@ export function OptionalSection({
                 <span className="w-10 shrink-0 text-xs uppercase tracking-wider text-faint">Kap. {o.chapter}</span>
                 <span className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-3 gap-y-0.5">
                   <span className={`font-serif text-xl ${checked ? 'text-muted line-through decoration-faint' : 'text-ink'}`}>{o.name}</span>
+                  <NewsBadge kind={newsMark(`valgfritt:${o.name}`)} />
                   {badges}
                 </span>
                 <Icon name="right" className={`size-4 shrink-0 text-faint transition-transform ${isOpen ? 'rotate-90' : ''}`} />
