@@ -415,6 +415,74 @@
    {
     "name": "Sørkysten av Leonida Keys (ubekreftet)",
     "where": "Rapportert under et veltet drivtømmertre på den steinete sørkysten mot Leonida Straits."
+   },
+   {
+    "name": "Dudz Island",
+    "where": "Under de midtre metallstøttene på Dudz Island. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "SOS-øya, Western Keys",
+    "where": "Midt i «O»-en i SOS-bokstavene i sanden. Kan være den samme som ved SOS-skiltet sør for Bobcat Key. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Mile Zero Air Station, jolla",
+    "where": "Ved en veltet jolle i kanalen ved Mile Zero Air Station. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Undervannsstasjonen, Western Keys",
+    "where": "Under bøya ved undervannsstasjonen utenfor kysten. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Sunket fartøy nordvest for Key Lento",
+    "where": "Ved et sunket fartøy nordvest for Key Lento. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Deserted Home",
+    "where": "Inne i Deserted Home, Emerald River. Gå inn gjennom taket. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Grayson Cairns",
+    "where": "Steinen til høyre for WAiNK-skannepunktet. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Mount Kalaga, utkikksstolen",
+    "where": "Ved den røde utkikksstolen. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Mount Kalaga, BASE-hoppet",
+    "where": "Ved startstedet for BASE-hoppet. Kan være den samme som ved Killtelligence-tårnet. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Mount Kalaga, jernbanebrua",
+    "where": "Ved jernbanebrua. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Mount Kalaga, elvebrua",
+    "where": "Ved steinblokkene ved elvebrua. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "C0-B8-vraket",
+    "where": "I gropa ved C0-B8-vraket. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Waning Sands, svømmebassenget",
+    "where": "I det bakre svømmebassenget. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Waning Sands, ruinøya (2 stk.)",
+    "where": "Én på hver bredd av ruinøya. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Millport, røret",
+    "where": "Ved et halvt nedgravd rør. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Millport, undervannskløfta",
+    "where": "I en kløft under vann. Bare én kilde (gtadb)."
+   },
+   {
+    "name": "Capri, steingrøfta under vann",
+    "where": "I en steingrøft under vann. Bare én kilde (gtadb)."
    }
   ],
   "vrak": [
@@ -941,7 +1009,67 @@
    },
    {
     "name": "Novak Laurent Haute Grandeur (klokke)",
-    "where": "Belønning fra Gene hvis du dekker for ham i møtet med ham. Bare én kilde."
+    "where": "Belønning fra Gene hvis du dekker for ham i møtet med ham. Bare én kilde. To andre guider plasserer klokken på sofaen på taket i sørvesthjørnet av en bygning i Vice Beach. Kildene er uenige."
+   },
+   {
+    "name": "B&G Ark Royal Ashore (klokke, Southside)",
+    "where": "Klokken ligger på kjøkkenet på høyre side i Southside Trap House. Bare én kilde."
+   },
+   {
+    "name": "B&G Ark Royal Quantum (klokke, Lucia)",
+    "where": "Huset nordvest for Manatee's Rest, der en fremmed spiller VR. Klokken ligger i safen på hylla foran badet. Ikke den samme som i Watson Bay Safehouse."
+   },
+   {
+    "name": "B&G Ark Royal Ashore Black Ceramic (klokke)",
+    "where": "Hittegodsrommet på den offentlige siden av terminalen på VCIA. Ikke gå gjennom sikkerhetskontrollen. Bare én kilde."
+   },
+   {
+    "name": "B&G Ark Royal Quantum (klokke, Leaf Links)",
+    "where": "Garasjen ved Vapid Brimstone Golfer i Leaf Links. Bare én kilde."
+   },
+   {
+    "name": "Klokke uten navn (sunket yacht)",
+    "where": "Safen i en sunket yacht i Capri Sound ved Belpoint Lighthouse. Ledetråden ligger bak et maleri. Bare én kilde."
+   },
+   {
+    "name": "Klokke uten navn (hunden på Vice Beach)",
+    "where": "Følg en hund du møter på stranden i Vice Beach om morgenen. Bare én kilde."
+   },
+   {
+    "name": "B&G Ark Royal Ashore Chrono (klokke, Capri)",
+    "where": "Safen mellom to soverom i et hus i Capri. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "B&G Ark Royal Ashore Chrono (klokke, Vice Beach)",
+    "where": "Et bord i øverste etasje i en bolig i Vice Beach. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "B&G Ark Royal Ashore (klokke, Waning Sands)",
+    "where": "Kommoden overfor senga i en bolig i Waning Sands. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "Novak Laurent Argonaut (klokke, Capri)",
+    "where": "Ved senga på hovedsoverommet oppe i en bolig i Capri. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "Novak Laurent Argonaut (klokke, Catalan Key)",
+    "where": "Villa ved vannet på Catalan Key. Klokken ligger i en åpen boks på den blå sofaen på terrassen over bassenget. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "Crowex Submerge 'Ratface' (klokke)",
+    "where": "Et penthouse i Vice Beach, til høyre i penthouse-etasjen. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "Crowex Ambassador (klokke, Rialto Islands)",
+    "where": "Bordet på soverommet oppe i et hus på Rialto Islands. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "Crowex Ambassador (klokke, Capri)",
+    "where": "TV-benken oppe i et hus i Capri. Bare én kilde, ikke bekreftet."
+   },
+   {
+    "name": "B&G Ark Royal (klokke, Ambrosia)",
+    "where": "Safen i huset i Ambrosia der en mann bruker VR-briller. Bare én kilde, ikke bekreftet."
    }
   ],
   "meditasjon": [
@@ -1167,16 +1295,439 @@
     "name": "Macalister Gold Mine",
     "where": "Et spor oppover øst for gruven, ved Rockledge Rd, med hoppet på venstre side."
    }
+  ],
+  "waink": [
+   {
+    "name": "No Flusher-merke: Maritime Court",
+    "where": "Blått toalettsymbol på fortauet ved Maritime Court, Harborside Ave, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Tootsie Katz",
+    "where": "Blått toalettsymbol på fortauet ved Tootsie Katz, Cabega St, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Sea Scoop Cafe",
+    "where": "Blått toalettsymbol på fortauet ved Sea Scoop Cafe, Barlow St, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Fuji Kitchen",
+    "where": "Blått toalettsymbol på fortauet ved Fuji Kitchen, hjørnet av D St og Atlantic Ave, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Jollies",
+    "where": "Blått toalettsymbol på fortauet ved Jollies, Grape St, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: The Banana Hole",
+    "where": "Blått toalettsymbol på fortauet ved The Banana Hole, hjørnet av Shore Dr og Huevo St, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Bean Machine",
+    "where": "Blått toalettsymbol på fortauet ved Bean Machine, Huevo St, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Luxx Artemis Heights",
+    "where": "Blått toalettsymbol på fortauet ved Luxx Artemis Heights, hjørnet av Koko Blvd og Admiral Causeway, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Hathaway Apartments",
+    "where": "Blått toalettsymbol på fortauet ved Hathaway Apartments, hjørnet av Seaview Blvd og Shore Dr, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "No Flusher-merke: Positano Towers",
+    "where": "Blått toalettsymbol på fortauet ved Positano Towers, sørenden av Shore Dr, Vice Beach. Heter «Utility Markings» i WAiNK. Fra kapittel 3. Rute fra nord til sør ifølge GTA Boss."
+   },
+   {
+    "name": "Old Goliath (landemerke)",
+    "where": "Område: Ambrosia. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Vice City Sign (landemerke)",
+    "where": "Område: Three Toe Lake. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Bonanza Giant (landemerke)",
+    "where": "Område: Bonanza. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Farmer Scrumpy's Apple Orchard (landemerke)",
+    "where": "Område: Manifest Canyon. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "IAA's Friends of Freedom (landemerke)",
+    "where": "Område: Downtown. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Thicc Herbie (landemerke)",
+    "where": "Område: Abismo Key. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Downtown Periscope (landemerke)",
+    "where": "Område: Downtown. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Pelican Valley Observation Tower (landemerke)",
+    "where": "Område: Grassrivers. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Outlaw's Cabin (landemerke)",
+    "where": "Område: Moreau. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Belpoint Lighthouse (landemerke)",
+    "where": "Område: Belpoint. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Grayson Cairns (landemerke)",
+    "where": "Område: Mount Kalaga National Park. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Dock Ring (landemerke)",
+    "where": "Område: Downtown. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Grayson Assembly (landemerke)",
+    "where": "Område: Grayson. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Wild Hog Point Radar Base (landemerke)",
+    "where": "Område: Wild Hog Point. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Howe Dairy Farm's Big Udder (landemerke)",
+    "where": "Område: Emerald Springs. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Badger R&D Tower (landemerke)",
+    "where": "Område: Key Lento. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Tucker's Citrus Farms Water Tower (landemerke)",
+    "where": "Område: Emerald Springs. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Sahara Arena (landemerke)",
+    "where": "Område: Downtown. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Fleeca Field (landemerke)",
+    "where": "Område: Rockridge. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Tallaloko Amphitheater (landemerke)",
+    "where": "Område: Lake Tallaloko. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Courtland Park Stadium (landemerke)",
+    "where": "Område: Catalan Key. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Anti Sugar Residence (kuriositet)",
+    "where": "Område: Ambrosia. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Camp Moonflower (kuriositet)",
+    "where": "Område: Emerald River. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Dead Sharks (kuriositet)",
+    "where": "Område: Wetman Bay. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Fairy Lane (kuriositet)",
+    "where": "Område: sørvestre Lummox County. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Mermaid Display (kuriositet)",
+    "where": "Område: Catalan Key. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Intriguing Substance (kuriositet)",
+    "where": "Område: Lake Tallaloko. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Dino Golf (kuriositet)",
+    "where": "Område: Frogswater. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Deserted Home (kuriositet)",
+    "where": "Område: Emerald River. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Lovers Lookout (kuriositet)",
+    "where": "Område: Mount Kalaga National Park. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Pet Cemetery (kuriositet)",
+    "where": "Område: Grayson. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Desert Island Piano (kuriositet)",
+    "where": "Område: Shoeless Keys. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Promotional Sand Vehicles (kuriositet)",
+    "where": "Område: Ocean Beach. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Abismo Key Carcass (kuriositet)",
+    "where": "Område: Abismo Key. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Wetman Bay Carcass (kuriositet)",
+    "where": "Område: Wetman Bay. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Goose Key Carcass (kuriositet)",
+    "where": "Område: Mile Zero Air Station. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "C0-B8 Engine (kuriositet)",
+    "where": "Område: MacAlister Gold Mine. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "C0-B8 Debris (kuriositet)",
+    "where": "Område: Featherstone Islands. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "C0-B8 Fairing (kuriositet)",
+    "where": "Område: Featherstone Islands. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Big Entrance (kuriositet)",
+    "where": "Område: Dalton Island. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Spaceship House (kuriositet)",
+    "where": "Område: Ambrosia. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Vibrant Pond (kuriositet)",
+    "where": "Område: Cottonmouth Lake. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Unidentified Animal Pen «UAP» (kuriositet)",
+    "where": "Område: Watson Bay. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Plunge Masters Deep Sea Chalet (kuriositet)",
+    "where": "Område: Key Lento. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Leonida Snow (skulptur)",
+    "where": "Område: Downtown. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Gimme All Your Oil (skulptur)",
+    "where": "Område: Decor District. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Flam Gummies (skulptur)",
+    "where": "Område: Panos Plaza. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Junkyard T-Rex (skulptur)",
+    "where": "Område: Tallaloko. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Chariot to Valhalla (skulptur)",
+    "where": "Område: sørvestre Lummox County. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Monument of Leonida (skulptur)",
+    "where": "Område: Port Gellhorn. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Mother Rushwood (skulptur)",
+    "where": "Område: Millport. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Large Lure (skulptur)",
+    "where": "Område: Ocean Beach. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Catalan Blvd Garden (skulptur)",
+    "where": "Område: Bayside. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Colossus (skulptur)",
+    "where": "Område: Peacock Bay. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Buckskin Swamp Totem (skulptur)",
+    "where": "Område: Buckskin Swamp. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Pixel Fountain (skulptur)",
+    "where": "Område: Tequesta. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Thrillbilly Mascot (skulptur)",
+    "where": "Område: Frogswater. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "The Grand Turkey of Capri (skulptur)",
+    "where": "Område: Capri. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Neptune Rises (skulptur)",
+    "where": "Område: Washington Beach. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Vice Museum of Art Sculpture (skulptur)",
+    "where": "Område: Washington Beach. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "The Wonder Whale (skulptur)",
+    "where": "Område: Key Lento. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Princes Robot Bubblegum Statue (skulptur)",
+    "where": "Område: Washington Beach. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   },
+   {
+    "name": "Monument of Leonidan Supremacy (skulptur)",
+    "where": "Område: Manifest Canyon. Nøyaktig sted er ikke oppgitt (PowerPyx)."
+   }
+  ],
+  "flamingoer": [
+   {
+    "name": "Belpoint, bryggene",
+    "where": "På bryggene sørøst på Belpoint."
+   },
+   {
+    "name": "Belpoint, det store hvite huset",
+    "where": "Foran det store hvite huset der flamingoer brennes, sørøst på Belpoint."
+   },
+   {
+    "name": "Belpoint, det lille hvite huset",
+    "where": "På hjørnet av det lille hvite huset, sørøst på Belpoint."
+   },
+   {
+    "name": "Belpoint, strandcontaineren",
+    "where": "Inne i den brennende containeren på stranden, sørøst på Belpoint."
+   },
+   {
+    "name": "Belpoint, ved bålet",
+    "where": "På bakken ved bålet, ved et lik og en veltet stol, sørøst på Belpoint."
+   },
+   {
+    "name": "Belpoint, den gule containeren",
+    "where": "På den gule containeren i vannet, sørøst på Belpoint."
+   },
+   {
+    "name": "Watson Bay, motellet",
+    "where": "Sørvesthjørnet av motellbygningen på østkanten av Watson Bay, omgitt av søppel."
+   },
+   {
+    "name": "La Perle",
+    "where": "Nordvest for leiligheten til Tyrone, på bakkenivå midt i den C-formede bygningen."
+   }
+  ],
+  "paaskeegg": [
+   {
+    "name": "UFO-hendelsen",
+    "where": "Grusveiene øst for Port Gellhorn. Vær alene etter kl. 02. Finn den forlatte bilen med blinkende lys og følg sporet. Gir troféet «The Truth Is Out There»."
+   },
+   {
+    "name": "Arthur Morgans hatt",
+    "where": "Loppemarkedet sør i Port Gellhorn. Kjøp den som Lucia i kapittel 2, ca. $35."
+   },
+   {
+    "name": "Lille Arthur på en chihuahua",
+    "where": "Frontier Adventure Golf, Waning Sands. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Dexters leilighet",
+    "where": "Trinity Apartments, Washington Island."
+   },
+   {
+    "name": "Ghostbusters-vognen",
+    "where": "Fortuna St, Capri. Trolig den samme bilen som Declasse Ghosts Exposed Parkland. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Demon-ritual med pentagram",
+    "where": "En forlatt bygning ved Lake Tortoise, Capri. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Satan-bosskamp",
+    "where": "Huset «Circles of Hell» nord i Port Gellhorn, mellom midnatt og kl. 04. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Jurassic Park Explorer",
+    "where": "Står utenfor et hus i Millport, med skiltet RAWWRR. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Slangen Dolores",
+    "where": "Under trappa i det nedbrente huset på Key Lento, etter kapittel 1. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Nancys garasje",
+    "where": "Ved mobilmasten i Manifest Canyon. Kode 6156. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Frampton-bunkeren",
+    "where": "Østlige Frampton Island. Kode 3612. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Vice City-portalen",
+    "where": "Kraftverket øst for Hamlet. Slå på i riktig rekkefølge i transformatorstasjonen, og gå inn mellom kl. 19 og 06. Knyttet til Badger R&D-tårnet. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Undervannslaben",
+    "where": "Øst for Little Hardin Island, under en gul bøye. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "De fire ryttere-rommet",
+    "where": "Vestbredden av Lake Tallaloko. Kode 7304. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Max Manhours",
+    "where": "Nordspissen av Belpoint. Se gjennom vinduet på hytta. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Backrooms",
+    "where": "En container ved Lake Tallaloko. Bruk «???»-gjenstanden som Jason. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Cool Dog / Dog Island",
+    "where": "Gambit Bay. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Capri Cops",
+    "where": "Bli arrestert på plassen i Capri, og bryt deg ut. Bare én kilde (gtascoop)."
+   },
+   {
+    "name": "Christine-bilen (ikke bekreftet)",
+    "where": "Rykte. Skal være i North Leonard County."
+   },
+   {
+    "name": "Wilson-graven (ikke bekreftet)",
+    "where": "Rykte. Ingen sted er oppgitt."
+   },
+   {
+    "name": "PAYNE-graven (ikke bekreftet)",
+    "where": "Rykte. Ingen sted er oppgitt."
+   },
+   {
+    "name": "Looney Tunes-tunnelen (ikke bekreftet)",
+    "where": "Rykte. Skal være i Decor District."
+   },
+   {
+    "name": "Kraken (ikke bekreftet)",
+    "where": "Rykte. Ingen sted er oppgitt."
+   }
   ]
  },
  "totals": {
-  "meteoritter": "Ikke bekreftet. Guidene har 26–31 bekreftede steder. Power Up Gaming sier over 70, og kartet til gtabase viser 71 punkter.",
+  "meteoritter": "Ikke bekreftet. Guidene har 26–31 bekreftede steder. Power Up Gaming sier over 70. Kartet til GTABase viser nå 144 punkter (var 71). En kommentator sier 108 eller 130.",
   "vrak": "7 skattesett (41 skatter) pluss Nuestra Señora del Ocio med 10 dubloner. 33 undervannsfunn trengs for 100 %, og 5 av 7 sett.",
   "vapen": "127 unike våpenvarianter, pluss 2 fra Ultimate Edition (ifølge Detonated, ikke bekreftet). Mange kjøpes i Ammu-Nation-butikker eller fås i Illegal Ops.",
   "safer": "59 safer og dører med kode. Faste koder finnes i oppdrag, gjengsteder og hemmeligheter. Vanlige ran har tilfeldig kode.",
   "blader": "27 blader, bøker og tegneserier ifølge PowerPyx, pluss 7 bokbytter. 30 trengs for 100 %. Screenhype har funnet 26 av 27 titler.",
   "kjoretoy": "5 bilder til Wyman (Classic Car Collection, bare Ultimate Edition): 15 skrapdeler å skanne. Total for spesielle kjøretøy er ikke verifisert.",
-  "stiler": "79 stiler: 13 bladstiler for Jason, 15 for Lucia, 17 tatoveringsblader og 34 luksusklokker. 70 trengs for 100 %. Bladene skannes med WAiNK, klokkene plukkes opp.",
-  "meditasjon": "18 meditasjoner på 10 steder. 15 trengs for 100 %. Alle 18 gir troféet Positive Mental Attitude."
+  "stiler": "79 stiler: 13 bladstiler for Jason, 15 for Lucia, 17 tatoveringsblader og 34 luksusklokker. 70 trengs for 100 %. Bladene skannes med WAiNK, klokkene plukkes opp. 10 klokker gir juksekoden Move Time Forward, og 20 gir Pause Time of Day.",
+  "meditasjon": "18 meditasjoner på 10 steder. 15 trengs for 100 %. Alle 18 gir troféet Positive Mental Attitude.",
+  "waink": "108 totalt: 31 landemerker, 35 kuriositeter, 23 skulpturer, 4 Peewees-reklameskilt og 15 No Flusher-merker. Troféet «You WAiNKer!» og 100 % krever 100 av dem (PowerPyx). Skanningene som bare har «Område», er fra listene til PowerPyx uten nøyaktig sted."
  }
 }

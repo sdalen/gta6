@@ -46,7 +46,7 @@
   },
   {
    "title": "Unike biler respawner ofte",
-   "body": "Standout-biler kjører aldri i trafikken. De står på faste steder og kommer tilbake etter en stund. Randy-biler som parkeres tilfeldig kan du ofte få frem igjen ved å lagre og laste inn på nytt. Det finnes 280 eller 281 standout-biler, avhengig av kilde."
+   "body": "Standout-biler kjører aldri i trafikken. De står på faste steder og kommer tilbake etter en stund. Randy-biler som parkeres tilfeldig kan du ofte få frem igjen ved å lagre og laste inn på nytt. Det finnes 280 eller 281 standout-biler, avhengig av kilde. KeenGamer (bare én kilde) sier at standout-biler på faste steder kommer tilbake etter 1–2 dager i spillet, og at du kan sove for å hoppe over ventetiden. Biler i gjengskjulesteder kommer tilbake når stedet nullstilles hvis de ble ødelagt, men ikke hvis du solgte dem. Gavebiler og registrerte biler kommer aldri tilbake."
   },
   {
    "title": "Kjør pent og raskt hjem",
@@ -137,8 +137,8 @@
   {
    "name": "Store n' Bolt",
    "character": "Begge",
-   "unlock": "Kjøpes i kapittel 2. Pris og plassering er ikke bekreftet.",
-   "capacity": "1 (ikke bekreftet)",
+   "unlock": "Kjøpes etter Dubious Provenance. Ca. $16 800 (PowerPyx); gta6.house sier $21 000.",
+   "capacity": "1",
    "place": "Ukjent",
    "area": "Ukjent"
   },
@@ -201,10 +201,26 @@
   {
    "name": "Domestic Timbers garage",
    "character": "Begge",
-   "unlock": "Belønning for å fullføre Randy's Wish List. Bare én kilde (Push Square) nevner den.",
-   "capacity": "Ikke bekreftet",
+   "unlock": "Belønning for sideoppdraget Collect the Tempesta, siste del av Randys oppdrag (etter Delivery Day). Bekreftet av PowerPyx og Push Square.",
+   "capacity": "1",
    "place": "Ukjent",
    "area": "Ukjent"
+  },
+  {
+   "name": "NE 15th Street Garage",
+   "character": "Begge",
+   "unlock": "Gratis etter Operation Savage Glory i kapittel 5.",
+   "capacity": "2",
+   "place": "Stockyard",
+   "area": "Vice City"
+  },
+  {
+   "name": "Southside Storage",
+   "character": "Begge",
+   "unlock": "Belønning for å fotografere alle fem «1010»-veggmaleriene. Koden er 1010. Inneholder 1010 Cheetah.",
+   "capacity": "1",
+   "place": "Salton",
+   "area": "Vice City"
   }
  ],
  "cars": [
@@ -212,34 +228,39 @@
    "name": "Truffade Thrax (Andrew Node's Thrax)",
    "class": "Hyperbil",
    "rarity": "unik",
-   "value": "Ikke bekreftet. Randy betaler rundt 18 000 dollar for sin Thrax.",
+   "value": "Koster $70 000 å registrere. Randy betaler $31 510 for sin Thrax (Mansion Thrax), men denne kan du beholde.",
    "location": {
     "place": "Starfish Island",
     "area": "Rialto Islands, Vice City",
     "detail": "Garasjen til et stort herskapshus ved Sabal Circle, på sørsiden av Starfish Island."
    },
-   "spawn": "Står fast i garasjen. Kapittel er ikke oppgitt. Bilen er ulåst og alarmen er av.",
+   "spawn": "Belønningen i sideoppdraget No Flusher, fra kapittel 3. Garasjen åpnes når du har skannet 10 av 15 No Flusher-merker i Vice Beach.",
    "missable": false,
    "deadline": null,
-   "when": "Hent den når du har en ledig garasjeplass, gjerne i kapittel 3 eller senere. Den har ikke tracker, så Moses kan registrere den fra kapittel 2.",
+   "when": "Kapittel 3 eller senere, når du har ledig garasjeplass. Den har ikke tracker, så du trenger ikke Key Cloner.",
    "steps": [
-    "Kjøp eller frigjør en garasjeplass først.",
-    "Kjør til Sabal Circle på sørsiden av Starfish Island.",
-    "Gå inn i garasjen og sett deg i Thraxen. Du trenger ikke Key Cloner.",
-    "Kjør rolig ut fra øya og registrer bilen."
+    "Skann 10 av de 15 blå No Flusher-merkene i Vice Beach med WAiNK. Svar «ja» når gruppechatten spør om dere er kloner.",
+    "Følg den lilla markøren til den låste garasjen ved Mariposa Avenue. Koden er 8554013, og den står på lappen ved tastaturet.",
+    "Kartet inne viser villaen: sørsiden av Starfish Island, andre hus på høyre side.",
+    "Kom inn med båt eller bakfra, ta deg av vaktene og kjør Thraxen ut av den åpne garasjen.",
+    "Registrer den hos Pay 'n' Spray for $70 000."
    ],
    "tips": [
     "Bare noen få guider nevner denne bilen. Plasseringen er ikke bekreftet i alle kilder.",
     "Nærmeste garasjer er Atlantic Court Garage og Thompson Court Garage i Ocean Beach.",
     "Den er nok det beste Thrax-alternativet å beholde, fordi Randys Thrax skal leveres.",
     "Raskest i spillet ifølge GTABase: fart 9,2/10 (akselerasjon 8,9).",
-    "GTABase sier at den er belønningen i konspirasjonsoppdraget No Flusher i Vice Beach. Skann 10 blå toalettmerker med WAiNK. Gruppechatten viser til en låst garasje sør for det siste merket på Mariposa Avenue. Koden står på en lapp ved tastaturet. Inne henger et kart som viser villaen. GTABase kaller gaten Savile Circle, ikke Sabal Circle.",
-    "Den koster $70 000 å registrere hos Pay 'n' Spray og kommer ferdig oppgradert. Den selges ikke og dukker ikke opp i trafikken."
+    "Den koster $70 000 å registrere hos Pay 'n' Spray og kommer ferdig oppgradert. Den selges ikke og dukker ikke opp i trafikken.",
+    "Ikke modifiser den. Ifølge GTA Boss mister den da den unike varianten. Bare én kilde.",
+    "Se sideoppdraget No Flusher for hele ruten.",
+    "De fleste guider kaller gaten Sabal Circle, men GTABase skriver Savile Circle."
    ],
    "sources": [
     "https://thebestmods.com/gta-6/thrax-location/",
     "https://leonidahub.org/en/news/gta-6-unique-cars-the-best-standout-vehicles-where-to-find-them-and-how-to-keep-them",
-    "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax"
+    "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags",
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
    ],
    "id": "truffade-thrax",
    "respawn": "en"
@@ -488,7 +509,7 @@
    "location": {
     "place": "Crosstown Police Station",
     "area": "Crosstown, Vice City",
-    "detail": "Nivå 7 i parkeringshuset til politistasjonen på NW 9th Street (noen sier NE 9th Street), øst for Rockridge Hospital. Én kilde sier sidedøra ved vaktbua har kode 5270. HotCars sier i stedet en åpen garasje i Ambrosia."
+    "detail": "Nivå 7 (én guide sier 8) i parkeringshuset til politistasjonen på NW 9th Street (noen sier NE 9th Street), øst for Rockridge Hospital. Én kilde sier sidedøra ved vaktbua har kode 5270. HotCars sier i stedet en åpen garasje i Ambrosia."
    },
    "spawn": "Alltid der. Første bil på Randy's Wish List (kapittel 3). Har tracker.",
    "missable": false,
@@ -504,12 +525,14 @@
    ],
    "tips": [
     "Kildene er uenige om plassering. Crosstown Police Station er mest nevnt.",
-    "Hvis du leverer den til Randy, mister du den."
+    "Hvis du leverer den til Randy, mister du den.",
+    "Plasseringen ved Crosstown Police Station er bekreftet av gta.guide og Insider Gaming (26. nov.). Den har tracker."
    ],
    "sources": [
     "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations",
     "https://showgamer.com/en/guides/8036-samye-redkie-mashiny-v-gta-6-gde-nayti-i-kak-poluchit-unikalnye-avto",
-    "https://gta6.house/library/activities/randys-wish-list"
+    "https://gta6.house/library/activities/randys-wish-list",
+    "https://gta.guide/gta-6/guides/randy-wish-list-cars"
    ],
    "id": "pegassi-infernus",
    "respawn": "ukjent",
@@ -556,7 +579,7 @@
    "location": {
     "place": "Nova Auto Junkyard",
     "area": "Hamlet",
-    "detail": "M7-kontrollert skraphandel øst for Boone Speedway, ved Galerina Street. Bilen står bakerst. Nær Kurt's Barber Shop."
+    "detail": "M7-kontrollert skraphandel øst for Boone Speedway, ved Galerina Street. Bilen står bakerst. Nær Kurt's Barber Shop. Den står ved en blå container."
    },
    "spawn": "Alltid der. Fiendtlige gjengmedlemmer i området.",
    "missable": false,
@@ -570,11 +593,14 @@
     "Pay 'n' Spray i Hamlet ligger i nærheten."
    ],
    "tips": [
-    "Én kilde skriver Galena Street i stedet for Galerina Street."
+    "Én kilde skriver Galena Street i stedet for Galerina Street.",
+    "Ingen tracker ifølge Insider Gaming. Ring Randy før du tar den.",
+    "GTA Boss nevner også en vanlig Gauntlet Hellfire i depotet på Gellhorn International Raceway."
    ],
    "sources": [
     "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
-    "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
+    "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations",
+    "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
    ],
    "id": "bravado-gauntlet-hellfire",
    "respawn": "ukjent",
@@ -600,7 +626,8 @@
     "Rist av deg politiet og registrer bilen."
    ],
    "tips": [
-    "Den letteste måten å beholde en Tempesta på kan være belønningen fra Randy. Den står i en garasje i Balsero og er allerede registrert, ifølge Push Square."
+    "Den letteste måten å beholde en Tempesta på kan være belønningen fra Randy. Den står i en garasje i Balsero og er allerede registrert, ifølge Push Square.",
+    "PowerPyx: i sideoppdraget Collect the Tempesta (etter Delivery Day) får du Rauls Tempesta fra Meet the Heders. Selg den for ca. $27 150 eller registrer den for $11 600. Du får også Domestic Timbers-garasjen."
    ],
    "sources": [
     "https://macetesgta6.com.br/en/tip/gta-6-rare-car-locations-randy/",
@@ -632,7 +659,8 @@
    ],
    "tips": [
     "Etter denne leveransen låses registrering av biler med rød tracker opp.",
-    "I Delivery Day velger du mellom Mamba GT og Thrax."
+    "I Delivery Day velger du mellom Mamba GT og Thrax.",
+    "PowerPyx plasserer ¡Dale Mamba! i kapittel 3, etter ca. 5 biler fra Randys liste. Nøkkelen ligger i det røde brettet bak sofaen i villaen sørst i Leaf Links. Randy betaler $12 110."
    ],
    "sources": [
     "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations",
@@ -920,7 +948,8 @@
     "Registrer den hos en Pay 'n' Spray."
    ],
    "tips": [
-    "Fart 8,9/10 ifølge GTABase (nr. 4)."
+    "Fart 8,9/10 ifølge GTABase (nr. 4).",
+    "Avansert tracker ifølge GTABase."
    ],
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
@@ -1023,6 +1052,382 @@
    "id": "piccia-dragon-gate-furia",
    "respawn": "ukjent",
    "respawnNote": "GTABase kaller den unik, men sier ikke om den kommer tilbake."
+  },
+  {
+   "name": "Pegassi Gold Rope Infernus",
+   "class": "Superbil",
+   "rarity": "unik",
+   "value": "Registrering $34 750",
+   "location": {
+    "place": "Reservoir St",
+    "area": "Ambrosia",
+    "detail": "Under verandataket på et lite hus ved vannet i Reservoir St."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til Reservoir St i Ambrosia.",
+    "Bruk Key Cloner. Bilen har avansert (rød) tracker.",
+    "Registrer den hos Pay 'n' Spray når du kan ta biler med rød tracker."
+   ],
+   "tips": [
+    "Registrering koster $34 750."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list",
+    "https://allthings.how/gta-6-secret-easter-egg-cars/"
+   ],
+   "id": "pegassi-gold-rope-infernus",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Bravado Copperheads Gauntlet",
+   "class": "Muskelbil",
+   "rarity": "unik",
+   "value": "Registrering $28 400",
+   "location": {
+    "place": "Reservoir St",
+    "area": "Nordøstlige Ambrosia",
+    "detail": "I garasjen til et lite hus ved elva i Reservoir St («superfanens garasje»). Garasjen er låst."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til huset ved elva i Reservoir St.",
+    "Kom deg inn i den låste garasjen.",
+    "Kjør bilen ut og registrer den."
+   ],
+   "tips": [
+    "Registrering koster $28 400."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list",
+    "https://allthings.how/gta-6-secret-easter-egg-cars/"
+   ],
+   "id": "bravado-copperheads-gauntlet",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "1010 Cheetah ('95 Grotti)",
+   "class": "Superbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Southside Storage",
+    "area": "Salton",
+    "detail": "I Southside Storage-garasjen i Salton. Ikke det samme som Ultimate Edition-Cheetahen."
+   },
+   "spawn": "Låses opp med de fem 1010-veggmaleriene.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Finn og fotografer alle fem «1010»-veggmaleriene.",
+    "Dra til Southside Storage i Salton og tast koden 1010.",
+    "Bilen og garasjen er nå dine."
+   ],
+   "tips": [
+    "Du får garasjen også, så bilen har en plass med en gang."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list",
+    "https://allthings.how/gta-6-secret-easter-egg-cars/",
+    "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/"
+   ],
+   "id": "1010-cheetah",
+   "respawn": "en",
+   "respawnNote": "Gavebil. Kommer ikke tilbake."
+  },
+  {
+   "name": "Cuban Hermes",
+   "class": "Klassiker",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Draper Island Docks",
+    "area": "Port Gellhorn",
+    "detail": "I en container med hengelås på havna på Draper Island. En GTABase-kommentar sier «rad 25, nivå 1»."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til havna på Draper Island.",
+    "Finn containeren med hengelås og kutt opp låsen.",
+    "Kjør bilen ut og registrer den."
+   ],
+   "tips": [
+    "Rad og nivå er bare fra én kommentar."
+   ],
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/"
+   ],
+   "id": "cuban-hermes",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "DriveShaft Gauntlet",
+   "class": "Muskelbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Grayson",
+    "area": "Lummox County",
+    "detail": "I et åpent treskur bak huset til Sid Thompson ved motorveien. En hyllest til Doms Charger."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til Sid Thompsons hus ved motorveien i Grayson.",
+    "Gå til skuret bak huset og ta bilen.",
+    "Registrer den."
+   ],
+   "tips": [],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list",
+    "https://gtascoop.com/guides/gta-6-easter-eggs-and-secrets/"
+   ],
+   "id": "driveshaft-gauntlet",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Firebug Dominator",
+   "class": "Muskelbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "La Cascara Motel",
+    "area": "Port Gellhorn",
+    "detail": "Ved La Cascara Motel, i området til Kolt & Associates."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til La Cascara Motel.",
+    "Pass deg for Kolt & Associates.",
+    "Ta bilen og registrer den."
+   ],
+   "tips": [
+    "Bare én kilde."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+   ],
+   "id": "firebug-dominator",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Drifter Elegy",
+   "class": "Sportsbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Gellhorn International Raceway",
+    "area": "Kelly County",
+    "detail": "I garasjen med gule porter bak dragstripa på racerbanen."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Finn garasjen med gule porter bak dragstripa.",
+    "Ta bilen og registrer den."
+   ],
+   "tips": [
+    "Bare én kilde."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+   ],
+   "id": "drifter-elegy",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Love Fist Youga",
+   "class": "Varebil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "VCIA",
+    "area": "Hamlet",
+    "detail": "I en hangar på flyplassen VCIA."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kom deg inn i hangaren på VCIA.",
+    "Ta bilen og registrer den."
+   ],
+   "tips": [
+    "Bare én kilde.",
+    "En hyllest til bandet Love Fist fra Vice City."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+   ],
+   "id": "love-fist-youga",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Bourbon Windsor",
+   "class": "Luksusbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Sound4Sound",
+    "area": "Stockyard, Vice City",
+    "detail": "Ved Sound4Sound i Stockyard."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til Sound4Sound.",
+    "Ta bilen og registrer den."
+   ],
+   "tips": [
+    "Bare én kilde."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+   ],
+   "id": "bourbon-windsor",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Charred Toros",
+   "class": "SUV",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "La Perle",
+    "area": "Vice City",
+    "detail": "Ved et hus i La Perle."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Finn huset i La Perle.",
+    "Ta bilen og registrer den."
+   ],
+   "tips": [
+    "Bare én kilde."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+   ],
+   "id": "charred-toros",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Dom's Chevelle",
+   "class": "Muskelbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Vestlige Capri",
+    "area": "Mariana County",
+    "detail": "I en garasje i en blindvei vest i Capri."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Finn blindveien vest i Capri.",
+    "Ta bilen fra garasjen og registrer den."
+   ],
+   "tips": [
+    "Bare én kilde."
+   ],
+   "sources": [
+    "https://gtascoop.com/guides/gta-6-easter-eggs-and-secrets/"
+   ],
+   "id": "doms-chevelle",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
+  },
+  {
+   "name": "Vanessa's Growler (Pfister)",
+   "class": "Sportsbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Del Rio Boulevard Garage",
+    "area": "La Perle, Vice City",
+    "detail": "Vanessas rosa Growler i Del Rio Boulevard Garage. Koden er 92665. Garasjen blir din."
+   },
+   "spawn": "Bak en kodelås.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til Del Rio Boulevard Garage i La Perle.",
+    "Tast koden 92665.",
+    "Bilen og garasjen er nå dine."
+   ],
+   "tips": [
+    "Står også under Safer og koder."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+   ],
+   "id": "vanessas-growler",
+   "respawn": "en",
+   "respawnNote": "Belønning med egen garasje. Kommer ikke tilbake."
+  },
+  {
+   "name": "Vapid Brimstone Golfer",
+   "class": "Spesialbil",
+   "rarity": "unik",
+   "value": "Ikke oppgitt",
+   "location": {
+    "place": "Leaf Links",
+    "area": "Vice City",
+    "detail": "I garasjen i huset med to basketkurver i Leaf Links."
+   },
+   "spawn": "Fast sted.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har ledig garasjeplass.",
+   "steps": [
+    "Kjør til huset med to basketkurver i Leaf Links.",
+    "Ta bilen fra garasjen og registrer den."
+   ],
+   "tips": [
+    "Den er også belønningen for 10 utfordringer.",
+    "En luksusklokke (B&G Ark Royal Quantum) skal ligge i samme garasje."
+   ],
+   "sources": [
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+   ],
+   "id": "vapid-brimstone-golfer",
+   "respawn": "ukjent",
+   "respawnNote": "Ikke bekreftet. KeenGamer sier at biler på faste steder kommer tilbake etter 1–2 dager i spillet."
   }
  ]
 }

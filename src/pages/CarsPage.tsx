@@ -71,7 +71,8 @@ export function CarsPage() {
         <Facts
           rows={[
             ['Grense', 'Det er ingen egen grense for registreringer. Du trenger én ledig garasjeplass per bil.'],
-            ['Grunnspillet', 'Ca. 18 biler: 16 garasjeplasser pluss én personlig bil hver for Jason og Lucia (Metaforge). Listen under kommer til omtrent det samme.'],
+            ['Grunnspillet', 'Ca. 20 biler. PowerPyx teller 14 garasjer med 18 plasser: 8 du kjøper, 4 fra historien, Southside Storage og Domestic Timbers. I tillegg har Jason og Lucia én personlig bil hver.'],
+            ['Trofé', 'Kjøper du alle 8 garasjene som er til salgs (ca. $160 000 til sammen), får du troféet «Little Boxes».'],
             ['Ekstra', 'Ultimate Edition, Vintage Vice City Pack og GTA+ gir én ekstra garasje hver.'],
             ['I starten', 'Bare ca. 3 biler. Garasjer kan kjøpes etter Daily Driver i kapittel 2.'],
             ['Ukjent', 'Kapasiteten på Y Hotel rom 701 og Domestic Timbers-garasjen er ikke bekreftet.'],

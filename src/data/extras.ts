@@ -60,7 +60,7 @@ export const tips: Tip[] = [
   {
     category: 'Trofeer',
     title: 'Strangers & Freaks',
-    body: 'Troféet krever 8 historier, men bare noen av dem teller. Se oversikten under «Valgfrie oppdrag».',
+    body: 'Troféet krever 8 historier, og ifølge PowerPyx teller nøyaktig disse: Kirk, Kyle, Alvan West, Yago, Pilot Pete, Dr. Merle, Freddie og Papa Audacity. Se oversikten under «Valgfrie oppdrag».',
   },
 ]
 
@@ -482,7 +482,7 @@ const handwritten: OptionalMission[] = [
       }
     ],
     chapter: '3',
-    note: "Tre smykkeran for Yasmani etter Boobie Time. Til sammen ca. $20 000 og Snap Gun.",
+    note: "Tre smykkeran for Yasmani etter Boobie Time. Til sammen ca. $20 000 og Snap Gun. Dette er også et nummerert hovedoppdrag (nr. 56 hos GTABase) og står i kapittel 3 i hovedoppdragene. Detaljene står her.",
     stops: [
       {
         "title": "Yasmani",
@@ -724,13 +724,22 @@ const handwritten: OptionalMission[] = [
 export const optionalMissions: OptionalMission[] = [...handwritten, ...sideMissions].sort((a, b) => Number(a.chapter) - Number(b.chapter))
 
 export const questlines: Questline[] = [
+  // PowerPyx (trofé-guiden): nøyaktig disse 8 teller for Strangers & Freaks.
   { giver: 'Kirk', countsForTrophy: true },
   { giver: 'Kyle', countsForTrophy: true },
+  { giver: 'Alvan West', countsForTrophy: true, note: 'Savnede personer (seriemorderen)' },
   { giver: 'Yago', countsForTrophy: true },
   { giver: 'Pilot Pete', countsForTrophy: true },
-  { giver: 'Bret Vogel', countsForTrophy: null, note: 'Bret\'s Hunting Decks gir troféet «Fair Game»' },
-  { giver: 'Randy', countsForTrophy: null, note: 'Randy\'s Wish List gir troféet «Supply & Demand»' },
-  { giver: 'Dunk', countsForTrophy: null },
+  { giver: 'Dr. Merle', countsForTrophy: true, note: 'The Final Flush' },
+  { giver: 'Freddie', countsForTrophy: true, note: 'Retest Freddie\'s Defenses' },
+  { giver: 'Papa Audacity', countsForTrophy: true },
+  { giver: 'Bret Vogel', countsForTrophy: false, note: 'Bret\'s Hunting Decks gir troféet «Fair Game», men teller ikke for Strangers & Freaks' },
+  { giver: 'Randy', countsForTrophy: false, note: 'Delivery Day gir troféet «Supply & Demand»' },
+  { giver: 'Dunk', countsForTrophy: false },
+  { giver: 'Kenton', countsForTrophy: false, note: 'Maritime Dispute gir troféet «This Was No Boat Accident»' },
+  { giver: 'Scarlet', countsForTrophy: false },
+  { giver: 'Wyman', countsForTrophy: false },
+  { giver: 'Dodos Rising', countsForTrophy: false },
   { giver: 'Shirley', countsForTrophy: false },
   { giver: 'Cal', countsForTrophy: false },
   { giver: 'Moses', countsForTrophy: false },
@@ -745,7 +754,8 @@ export const questlineTrophies = [
   { questline: "Bret's Hunting Decks", trophy: 'Fair Game' },
   { questline: 'Hometown Heroes', trophy: 'The Lone Rider' },
   { questline: 'Puff Puff Pass', trophy: 'Road to Rehabilitation' },
-  { questline: "Randy's Wish List", trophy: 'Supply & Demand' },
+  { questline: 'Delivery Day', trophy: 'Supply & Demand' },
+  { questline: 'Maritime Dispute', trophy: 'This Was No Boat Accident' },
   { questline: 'Spin On This', trophy: 'Spin On This!' },
 ]
 

@@ -25,7 +25,7 @@ export const missionChains: MissionChain[] = [
     confidence: 'høy',
   },
   {
-    missions: ['clear-skies', 'Building a Life'],
+    missions: ['clear-skies', 'building-a-life'],
     note: 'Building a Life (glassplaten til bordet) starter med en gang Clear Skies er ferdig. Det er kort, så du mister bare noen minutter.',
     confidence: 'høy',
   },

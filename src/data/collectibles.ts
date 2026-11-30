@@ -410,7 +410,7 @@ const baseCollectibles: CollectibleCategory[] = [
     items: [
       i('Fatal Incursion Plaque', 'Ved sjøen på sørvestspissen av Key Lento.'),
       i('Christmas House / Festive Poodle', 'Rosa julehus med «Happy Holidays»-båt, nordre strandrekke på Key Lento.'),
-      i('Cartoon Labrador', 'Festhuset i sørøsthjørnet av Key Lento.'),
+      i('Cartoon Labrador', 'Festhuset i sørøsthjørnet av Key Lento. Finnes ikke i settene til PowerPyx. Kan være et av Peewees-reklameskiltene.'),
       i('Gellhorn Funfair', 'Det store pariserhjulet i Port Gellhorn.'),
       i('Halloween House', 'Midt i rutenettet av seks gater sør for Tortoise Lake, Capri.'),
       i('Belville Topiary', 'Hekkfigur i bakhagen sørøst for Celerica-campus, Belville.'),
@@ -423,7 +423,7 @@ const baseCollectibles: CollectibleCategory[] = [
       i('Lawton Co. Paper Mill', 'Ruinen rett nord for 247 Gas, West Kalaga.'),
       i('Noflusher Homestead', 'Den midterste øya i Wetman Bay, øst for Fishing Stacks.'),
       i('Bobcat Key Experimental Dome', 'I vannet rett sør for «B»-en i Bobcat Key på kartet.'),
-      i('Utility Markings', 'Kumlokk på fortauet utenfor nest-nordligste bygning med helikopterplass, Washington Beach.'),
+      i('Utility Markings', 'Kumlokk på fortauet utenfor nest-nordligste bygning med helikopterplass, Washington Beach. Trolig et av No Flusher-merkene (se nederst i lista).'),
       i('Grassrivers Visitor Center Statue', 'Utenfor Grassrivers Cafe & Deli, Shoeless Keys.'),
       i('Blanco Memorial', 'Salton Memorial Island, ovenfor Starfish Island.'),
       i('Triangular Sculpture (delfinstatue)', 'I vannet ved veien vestover ut av Corsair Key.'),
@@ -449,6 +449,7 @@ const baseCollectibles: CollectibleCategory[] = [
       'Finn den rosa plastflamingoen i hagen eller på stranden.',
       'Ødelegg eller plukk den opp, så teller den.',
     ],
+    tips: ['Bare flamingoer med svart-hvitt nebb teller. De med gult nebb teller ikke.'],
     items: [
       i('Key Lento', 'Hagen til det sære huset midt på Key Lento.'),
       i('Capri, Halloween-huset', 'Hagen til Halloween-huset sør for Tortoise Lake.'),
@@ -577,11 +578,11 @@ const baseCollectibles: CollectibleCategory[] = [
     about: 'Ting som teller, men som guidene ikke har kartlagt ennå.',
     howTo: [
       'Følg med på kartet for gullikon (klokker).',
-      'Treningsmedlemskap kjøpes på treningssentrene.',
+      'Treningsmedlemskap kjøpes på treningssentrene. Se kategorien Treningssentre.',
     ],
     items: [
       i('Luksusklokker (ca. 34)', 'Gullikon på kartet, som regel ved gjengoperasjoner.'),
-      i('Treningsmedlemskap (8)', 'Kjøpes på treningssentre. Ingen liste ennå.'),
+      i('Treningsmedlemskap (8)', 'Kjøpes på treningssentre. Se kategorien Treningssentre for alle stedene og prisene.'),
     ],
   },
   {
@@ -593,9 +594,33 @@ const baseCollectibles: CollectibleCategory[] = [
     howTo: ['Bare for moro skyld. Ingen belønning utover det du ser.'],
     items: [
       i('Konspirasjonsgarasjen', 'Bryt deg inn i garasjen til «konspirasjonsteoretikeren» i Belville. Notatene er skrevet av en mann som tror han lever i et dataspill. Han skriver om at han ikke kommer seg ut av Leonida, om like NPC-er og tomme interiører, og om at «J» og «L» ikke er bundet av verdens regler. Garasjen var med på et skjermbilde som lå skjult i San Andreas Definitive Edition i 2021. Kilde: Dexerto.'),
-      i('Det bokstavelige påskeegget (ikke bekreftet)', 'Klatre opp et kommunikasjonstårn, ca. 7 minutter. På toppen står en influencer, og der er et rede med fargede egg. Kast et egg ned, så kommer en mellomsekvens der egget treffer frontruta på en bil. Ingen vet hvilket tårn det er. Kilde: X-brukeren xGarbett (18. nov.), via IBTimes.'),
-      i('Bigfoot (ikke bekreftet)', 'Nevnt i en brasiliansk liste over «44 påskeegg». Ingen sted eller fremgangsmåte er oppgitt.'),
-      i('SpongeBob-huset (ikke bekreftet)', 'Nevnt i den samme brasilianske listen. Ingen sted er oppgitt.'),
+      i('Det bokstavelige påskeegget (delvis bekreftet)', 'Klatre opp det høyeste TV- og radiotårnet i (South) Vice-Dale County. Stigene opp tar ca. 6–7 minutter. På veien opp ligger Backyard Wrestling-kortet «Danny McLean». Ta et egg fra redet og kast det ned, så kommer en mellomsekvens der egget treffer frontruta på en bil. Ett nivå over redet gir en influencer deg fallskjerm, og det starter BASE-hopp 1/25. Én guide plasserer influenceren på et annet tårn på Washington Island.'),
+      i('Bigfoot', 'Bekreftet. På veien sør for Hamlet spiser Bigfoot et hjortekadaver. Følg ham inn i sumpen til en figur med grønn tåke. Pust inn tåka, så besvimer du, og han kommer for å se på deg. Oppdragsversjonen er de tre Strangers & Freaks-oppdragene til Kirk. Til slutt velger du å skyte eller spare ham. Kirk dør.'),
+      i('SpongeBob-huset (ikke bekreftet)', 'gtascoop kaller det et «ananas-busskur» et sted i Leonida. Bare et skjermbilde, ingen sted er oppgitt.'),
+    ],
+  },
+  {
+    id: 'trening',
+    name: 'Treningssentre',
+    icon: 'target',
+    total: '9 treningssentre: 8 medlemskap pluss 1 gratis. Én avgift gjelder både Jason og Lucia.',
+    about: 'Treningssentre der du kjøper medlemskap og trener. Muscle Sands på stranden er gratis.',
+    howTo: [
+      'Dra til treningssenteret.',
+      'Kjøp medlemskap ved inngangen. Prisen står ved hvert senter.',
+      'Medlemskapet gjelder både for Jason og Lucia, så du betaler bare én gang.',
+    ],
+    tips: ['En kommentar nevner et gratis gym ved bassenget på Starlet Motel. Ikke bekreftet.'],
+    items: [
+      i('Muscle Sands (gratis)', 'Utendørs på sanden i Ocean Beach. Gratis.'),
+      i('Grand Majestic Gym ($250)', 'Grand Majestic aparthotel i Tequesta. Ta heisen til «Gym».'),
+      i('Vice Seven Condominiums Gym ($450)', 'Tequesta. Ta heisen til «BAR», ikke ROOF. Gymmet er på terrassen.'),
+      i('Dynamix Fitness ($600)', 'Midt i Bayside. theclick oppgir Crosstown.'),
+      i('Venus Fitness ($600)', 'Ocean Beach, ved politistasjonen og Sixth & Harper-senteret.'),
+      i('Zenith ($750)', 'I 1. etasje i sørlige Downtown.'),
+      i('Aichi Condominiums Outdoor Gym ($950)', 'Nordlige Washington Beach. Ta heisen til «Terrace».'),
+      i('Y Hotel Fitness Club ($1 200)', 'Ta trappen opp til 2. etasje i Y Hotel, Washington Beach.'),
+      i('Ajax Gym / Lawton Theater ($1 800)', 'Oldby Island, Washington Beach.'),
     ],
   },
 ]
@@ -626,6 +651,10 @@ export const collectibleSources = [
   { name: 'meowdb', url: 'https://meowdb.com/gta6/collectibles' },
   { name: 'PowerPyx (stunt jumps)', url: 'https://www.powerpyx.com/gta-6-all-stunt-jump-locations/' },
   { name: 'Leonida Verse', url: 'https://leonidaverse.com/en/codex/gta-6-collectibles' },
+  { name: 'The Leonida (treningssentre)', url: 'https://theleonida.com/guides/gta-6-gyms-how-to-work-out' },
+  { name: 'theclick (klokker)', url: 'https://theclick.gg/gta-6-luxury-watch-locations/' },
+  { name: 'gtadb (meteoritter)', url: 'https://gtadb.net/articles/gta-6-meteorites-locations-guide/' },
+  { name: 'gtascoop (påskeegg)', url: 'https://gtascoop.com/guides/gta-6-easter-eggs-and-secrets/' },
 ]
 
 export const robberySources = [

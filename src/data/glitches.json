@@ -1,8 +1,54 @@
 [
  {
+  "name": "Stash Bag Duplication (huk, slipp, plukk opp)",
+  "status": "virker",
+  "patchNote": "Kjent fra 27. november 2026, etter oppdatering 01.002.002. Ikke patchet per 30. november. Rockstar har ikke kommentert den. Insider Gaming gjettet at den ville bli fjernet «i løpet av timer», men det har ikke skjedd.",
+  "platforms": "PS5 og Xbox Series X|S. Vist på video på begge.",
+  "unlock": "Ikke knyttet til kapittel eller person. Du trenger bare en stash bag med bytte.",
+  "payout": "Kildene er uenige. GameRant og Insider Gaming: hver gang du plukker opp bagen, øker verdien med bagens opprinnelige verdi ($10 000 → $20 000 → $30 000), opptil ca. 8–12 ganger. PC Gamer: verdien dobles hver gang, og marked bills stopper på ca. $320 000. Én video: $3 320 → $6 640 → $13 280 → $26 560 → $53 120, stoppet på $82 170 og solgt for $85 490. gta6info solgte én bag for $396 000.",
+  "perHour": "Ikke bekreftet. PC Gamer skriver «$1 million på 5 minutter», Sportskeeda «$600 000 på tre minutter». Påstander om $10 millioner i timen er clickbait.",
+  "requirements": [
+   "En stash bag med bytte: narkotika, smykker, marked bills eller minibankpenger. Bytte fra ran virker best ifølge GameRant, men bagen fra Apollo Aggregates virker også.",
+   "Stå et stykke unna politi og kjøretøy.",
+   "En Fence å selge til, for eksempel Tyrone."
+  ],
+  "location": {
+   "place": "Overalt",
+   "area": "Hele Leonida",
+   "detail": "Kan gjøres hvor som helst, så lenge du står i fred."
+  },
+  "steps": [
+   "Gå ned i huk og bli der.",
+   "Åpne våpenhjulet (L1/LB) og bytt til Items (R1/RB).",
+   "Velg stash bagen og hold Sirkel/B for å slippe den.",
+   "Ikke rør venstre spak. Snu bare kameraet med høyre spak til du får valget om å plukke opp.",
+   "Plukk opp bagen. Verdien har økt.",
+   "Gjenta til verdien slutter å øke, og selg bagen hos en Fence."
+  ],
+  "risks": [
+   "Noen ganger kan du ikke plukke opp bagen igjen. PC Gamer: bytt person eller last inn en lagring.",
+   "Det virker ikke hver gang.",
+   "Salg over BuckMe-grensen blir stående som ventende. Før kapittel 4: hold hvert salg under $100 000.",
+   "Rockstar kan fjerne den i neste oppdatering. Sett inn pengene med en gang."
+  ],
+  "tips": [
+   "Med to bagger (Insider Gaming): slipp bag 2/2 først, så bag 1/1. Begge øker.",
+   "Ubekreftet variant (én Reddit-bruker, via LibertyCity): bær bagen inn i en stjålet varebil, kjør inn på Pay 'n' Spray og registrer bilen. Alle 10 lasteplassene skal da fylles med kopier av bagen. Ingen video."
+  ],
+  "sources": [
+   "https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/",
+   "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/",
+   "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+   "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/",
+   "https://gta6info.com/pages/gta-6-stash-bag-money-glitch.html",
+   "https://libertycity.net/guides/gta-6/10733-gta-6-money-glitch-how-to-raise-stash-bag-value-and-duplicate-loot-at-pay-n-spray.html"
+  ],
+  "id": "stash-bag-duplication"
+ },
+ {
   "name": "Apollo Aggregates Save-and-Reload Glitch (Red Barn Glitch / Warehouse Loot Loop)",
   "status": "virker",
-  "patchNote": "Ikke patchet per 24. november 2026. Første oppdatering, 01.002.002 (PS5) / 1.0.2.2 (Xbox Series X|S), kom 23. november 2026. Patch-notatene nevner ikke glitchen, og flere nettsteder melder at den fortsatt virker etterpå. Rockstar har ikke kommentert den. meowdb skriver at ingen oppdatering er sluppet ennå, men det er utdatert. 26. november skrev én kommentator hos Insider Gaming at bare litt kokain dukket opp igjen. Det er ubekreftet og kan være tilfeldig, men følg med. Games.gg, Rankedboost og LeoniHub skriver at ingen money glitch er bekreftet av uavhengige kilder.",
+  "patchNote": "Ikke patchet per 30. november 2026. Første oppdatering, 01.002.002 (PS5) / 1.0.2.2 (Xbox Series X|S), kom 23. november 2026. Patch-notatene nevner ikke glitchen, og flere nettsteder melder at den fortsatt virker etterpå. Rockstar har ikke kommentert den. meowdb skriver at ingen oppdatering er sluppet ennå, men det er utdatert. 26. november skrev én kommentator hos Insider Gaming at bare litt kokain dukket opp igjen. Det er ubekreftet og kan være tilfeldig, men følg med. Games.gg, Rankedboost og LeoniHub skriver at ingen money glitch er bekreftet av uavhengige kilder. Games.gg, IBTimes og Notebookcheck meldte 26.–28. november at den fortsatt virker etter 01.002.002. Ingen nyere oppdatering er sluppet. 01.002.003 er omtalt, men har ingen dato.",
   "platforms": "PS5 og Xbox Series X|S (spillet finnes bare på disse).",
   "unlock": "Virker fra kapittel 1, men bare Jason beholder BuckMe-saldoen inn i kapittel 2, og bare opp til $10 000. Lucia starter på $0. Vent derfor til kapittel 2.",
   "payout": "Første runde: ca. $11 280 i byttets verdi. Hver ny runde: ca. $8 640 (to fulle stash bags). Kildene sier $7 000–$11 000 per runde. LibertyCity fikk $14 400 hos Donnie for en last Brian vurderte til $12 720.",
@@ -242,7 +288,8 @@
    "Bagen skal da kunne gå over vanlig maks."
   ],
   "risks": [
-   "Bare én rapport. Ikke bekreftet av andre."
+   "Bare én rapport. Ikke bekreftet av andre.",
+   "Dette er trolig en tidlig observasjon av Stash Bag Duplication, som er godt bekreftet og gir mye mer. Bruk den i stedet."
   ],
   "tips": [
    "Sjekk bagverdien før og etter, så ser du om det virket."

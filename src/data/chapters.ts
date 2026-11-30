@@ -42,20 +42,20 @@ export const chapters: Chapter[] = [
         tip: 'Et langvåpen gjør de neste skuddvekslingene mye enklere. Kjøp litt ekstra ammunisjon samtidig.',
       },
       {
-        id: 'just-a-scratch',
-        name: 'Just a Scratch',
-        task: 'Fix Your Car',
-        character: 'Jason',
-        summary: 'Bilen din trenger reparasjon.',
-        steps: ['Lever Ganado-en hos bilverkstedet.'],
-      },
-      {
         id: 'lab-fees',
         name: 'Lab Fees',
         task: "Collect Brian's Rent",
         character: 'Jason',
         summary: 'Brian vil ha husleien sin.',
         steps: ['Oppsøk leietakeren til Brian og krev inn leien.'],
+      },
+      {
+        id: 'just-a-scratch',
+        name: 'Just a Scratch',
+        task: 'Fix Your Car',
+        character: 'Jason',
+        summary: 'Bilen din trenger reparasjon.',
+        steps: ['Lever Ganado-en hos bilverkstedet.'],
       },
       {
         id: 'unwanted-attention',
@@ -157,6 +157,14 @@ export const chapters: Chapter[] = [
         steps: ['Hent Lucia når hun blir løslatt.'],
       },
       {
+        id: 'clean-up-after-donnie',
+        name: 'Clean Up After Donnie',
+        task: "Donnie's Drop",
+        character: 'Jason',
+        summary: 'Donnie har lagt igjen en pakke som må hentes.',
+        steps: ['Hent pakken fra Donnie sitt slipp-punkt.'],
+      },
+      {
         id: 'buck-me',
         name: 'Buck Me',
         task: 'Set Up Bank Account',
@@ -164,14 +172,6 @@ export const chapters: Chapter[] = [
         summary: 'Opprett bankkonto. Her kommer banksystemet inn i spillet.',
         steps: ['Sett opp BuckMe-banken for Jason og Lucia.'],
         tip: 'Gjør det til en vane å sette inn kontanter. Penger du har på deg kan du miste.',
-      },
-      {
-        id: 'clean-up-after-donnie',
-        name: 'Clean Up After Donnie',
-        task: "Donnie's Drop",
-        character: 'Jason',
-        summary: 'Donnie har lagt igjen en pakke som må hentes.',
-        steps: ['Hent pakken fra Donnie sitt slipp-punkt.'],
       },
       {
         id: 'down-to-earth',
@@ -183,12 +183,18 @@ export const chapters: Chapter[] = [
         tip: 'Etter dette oppdraget: snakk med Lucia hjemme hos Jason om morgenen og takk ja til meditasjon på balkongen. Det kan trengs for et trofé og er bare mulig i kapittel 1.',
       },
       {
-        id: 'clear-skies',
-        name: 'Clear Skies',
-        task: 'Join Donnie On A Job',
+        id: 'deposit-cash-into-buckme',
+        name: 'Deposit Cash Into BuckMe',
         character: 'Jason',
-        summary: 'En jobb med Donnie der en motorsykkelgjeng er innblandet.',
-        steps: ['Bli med Donnie på jobben.', 'Takle bikergjengen.'],
+        summary: 'Sett inn kontanter på BuckMe-kontoen.',
+        steps: ['Gå til en hvilken som helst minibank og sett inn kontanter.'],
+      },
+      {
+        id: 'save-for-the-future',
+        name: 'Save for the Future',
+        summary: 'Sett penger i Family Savings for å nå neste sparemål.',
+        steps: ['Sett inn penger i Family Savings til du når målet. Hvert mål gir fordeler i BuckMe.'],
+        tip: 'Det første målet er $5 000 og hever grensen på brukskontoen til $15 000. Pengene blir låst, så ikke sett inn mer enn du trenger.',
       },
       {
         id: 'day-release',
@@ -214,6 +220,21 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         summary: 'En kveld ute med Mattia og Kat.',
         steps: ['Følg gjengen gjennom kvelden.'],
+      },
+      {
+        id: 'clear-skies',
+        name: 'Clear Skies',
+        task: 'Join Donnie On A Job',
+        character: 'Jason',
+        summary: 'En jobb med Donnie der en motorsykkelgjeng er innblandet.',
+        steps: ['Bli med Donnie på jobben.', 'Takle bikergjengen.'],
+      },
+      {
+        id: 'building-a-life',
+        name: 'Building a Life',
+        character: 'Jason',
+        summary: 'Jason og Lucia jobber med det nye hjemmet, og Jason lærer Lucia å skyte.',
+        steps: ['Starter rett etter Clear Skies.', 'Hent glassplaten til bordet.'],
       },
       {
         id: 'swamped',
@@ -299,6 +320,14 @@ export const chapters: Chapter[] = [
         summary: 'De første stegene i Port Gellhorn.',
       },
       {
+        id: 'play-nurse',
+        name: 'Play Nurse',
+        task: 'Take Care of Jason',
+        character: 'Lucia',
+        summary: 'Jason er skadet. Se til ham på motellet til han er frisk.',
+        steps: ['Gå tilbake til rommet på motellet og sjekk Jason flere ganger.'],
+      },
+      {
         id: 'ambulance-chaser',
         name: 'Ambulance Chaser',
         task: 'Move the Ambulance',
@@ -338,6 +367,28 @@ export const chapters: Chapter[] = [
         tip: 'Moses har også en egen sidehistorie. Den teller ikke mot Strangers & Freaks-troféet.',
       },
       {
+        id: 'new-look',
+        name: 'New Look',
+        character: 'Lucia',
+        summary: 'Ny frisyre til Lucia.',
+        steps: ['Gå til Pearl House Hair Salon og velg en ny frisyre.'],
+      },
+      {
+        id: 'how-do-i-look',
+        name: 'How Do I Look?',
+        character: 'Lucia',
+        summary: 'Nye klær til Lucia.',
+        steps: ['Kjøp nye klær. Bargain World er billigst.'],
+      },
+      {
+        id: 'got-pills',
+        name: 'Got Pills?',
+        task: 'Painkiller Supplier',
+        character: 'Lucia',
+        summary: 'Vent på at Dunk ringer med et tips om smertestillende til Jason.',
+        steps: ['Spill videre til Dunk ringer. Det fører til Slam Dunk.'],
+      },
+      {
         id: 'daily-driver',
         name: 'Daily Driver',
         task: 'Steal the Crawler for Moses',
@@ -372,6 +423,14 @@ export const chapters: Chapter[] = [
         name: 'Coffee Break',
         character: 'Begge',
         summary: 'Paret snakker om veien videre.',
+      },
+      {
+        id: 'prepare-for-vice-city',
+        name: 'Prepare for Vice City',
+        character: 'Begge',
+        summary: "Dre'Quan finner et sted å bo i Vice City. I mellomtiden må dere tjene penger.",
+        steps: ['Tjen minst $15 000.'],
+        tip: 'Sett pengene inn i banken. Du trenger dem før Checking Out.',
       },
       {
         id: 'afternoon-delight',
@@ -530,13 +589,6 @@ export const chapters: Chapter[] = [
         summary: 'Lucia møter Mia. Her fortsetter familiehistorien.',
       },
       {
-        id: 'south-leonida-real-estate',
-        name: 'South Leonida Real Estate',
-        task: 'Meet Mia',
-        character: 'Lucia',
-        summary: 'Mia og M7-organisasjonen.',
-      },
-      {
         id: 'tyrone',
         name: 'Tyrone',
         character: 'Jason',
@@ -550,12 +602,25 @@ export const chapters: Chapter[] = [
         summary: 'Oppdrag fra Tyrone: finn Charles.',
       },
       {
+        id: 'send-money-to-lorena',
+        name: 'Send Money to Lorena',
+        summary: 'Send en betaling til Lorena.',
+        steps: ['Send pengene fra BuckMe-appen.'],
+        tip: 'Bare én kilde (Gameblog) antyder at penger til tanten til Lucia kan påvirke sluttene. Det er ikke bekreftet at det er disse oppdragene.',
+      },
+      {
         id: 'car-service',
         name: 'Car Service',
         task: 'Steal The Car for Raul',
         character: 'Lucia',
         summary: 'Raul vil ha en bestemt bil.',
         steps: ['Stjel bilen.', 'Lever den til Raul.'],
+      },
+      {
+        id: 'send-more-money-to-lorena',
+        name: 'Send More Money to Lorena',
+        summary: 'Send en ny betaling til Lorena.',
+        steps: ['Send pengene fra BuckMe-appen.'],
       },
       {
         id: 'top-billing',
@@ -569,6 +634,13 @@ export const chapters: Chapter[] = [
         task: 'Talk to Boobie',
         character: 'Jason',
         summary: 'Vær sjåfør for Boobie.',
+      },
+      {
+        id: 'yasmanis-jewelry-jobs',
+        name: "Yasmani's Jewelry Jobs",
+        character: 'Begge',
+        summary: 'Ran tre smykkebutikker i Vice City og selg byttet til Yasmani. Teller som et nummerert hovedoppdrag.',
+        tip: 'Butikker, safekoder og valg står under «Yasmani\'s Jewelry Jobs» i Valgfrie oppdrag.',
       },
       {
         id: 'first-impressions',
@@ -641,6 +713,11 @@ export const chapters: Chapter[] = [
         summary: "Hjelp Dre'Quan med et oppdrag.",
       },
       {
+        id: 'heist-planning',
+        name: 'Heist Planning',
+        summary: 'Raul samler et lag til ranet av Sinfrontera National Bank. Først kommer forberedelsene.',
+      },
+      {
         id: 'company-property',
         name: 'Company Property',
         task: 'Meet Brian',
@@ -700,6 +777,29 @@ export const chapters: Chapter[] = [
         summary: 'Hjelp til med en musikkvideo.',
       },
       {
+        id: 'hidden-charges',
+        choices: [
+          {
+            "question": "Planter dere ladningene sammen?",
+            "options": [
+              {
+                "label": "Sammen",
+                "result": "Forholdet går opp, og du får mer tid i The Cartel Heist.",
+                "best": true
+              },
+              {
+                "label": "Hver for dere",
+                "result": "Ingen bonus."
+              }
+            ],
+            "confidence": "middels"
+          }
+        ],
+        name: 'Hidden Charges',
+        task: 'Prepping the Explosives',
+        summary: 'Møt gjengen og gjør klar sprengstoffet.',
+      },
+      {
         id: 'bricked-up',
         choices: [
           {
@@ -724,27 +824,11 @@ export const chapters: Chapter[] = [
         summary: 'Jason og Lucia jobber for Boobie.',
       },
       {
-        id: 'hidden-charges',
-        choices: [
-          {
-            "question": "Planter dere ladningene sammen?",
-            "options": [
-              {
-                "label": "Sammen",
-                "result": "Forholdet går opp, og du får mer tid i The Cartel Heist.",
-                "best": true
-              },
-              {
-                "label": "Hver for dere",
-                "result": "Ingen bonus."
-              }
-            ],
-            "confidence": "middels"
-          }
-        ],
-        name: 'Hidden Charges',
-        task: 'Prepping the Explosives',
-        summary: 'Møt gjengen og gjør klar sprengstoffet.',
+        id: 'south-leonida-real-estate',
+        name: 'South Leonida Real Estate',
+        task: 'Meet Mia',
+        character: 'Lucia',
+        summary: 'Mia og M7-organisasjonen.',
       },
       {
         id: 'the-cartel-heist',
@@ -825,6 +909,22 @@ export const chapters: Chapter[] = [
         summary: 'Treningsoppdrag knyttet til planen til Raul.',
       },
       {
+        id: 'blood-sweat-and-gear',
+        name: 'Blood Sweat and Gear',
+        task: 'Work Out',
+        character: 'Lucia',
+        tag: 'VCIA',
+        summary: 'Lucia trener etter Making Gainz. Bare PowerPyx har med dette oppdraget.',
+      },
+      {
+        id: 'too-much-baggage',
+        name: 'Too Much Baggage',
+        task: 'Scope Out the Airport',
+        character: 'Jason',
+        tag: 'VCIA',
+        summary: 'Rekognoser flyplassen.',
+      },
+      {
         id: 'watch-it',
         name: 'Watch It',
         task: "Meet Dre'Quan",
@@ -852,14 +952,6 @@ export const chapters: Chapter[] = [
         task: 'Deal with Raina',
         tag: 'VCIA',
         summary: 'Jobb for Raina og forbered flyplassen.',
-      },
-      {
-        id: 'too-much-baggage',
-        name: 'Too Much Baggage',
-        task: 'Scope Out the Airport',
-        character: 'Jason',
-        tag: 'VCIA',
-        summary: 'Rekognoser flyplassen.',
       },
       {
         id: 'adventures-in-babysitting',
@@ -971,6 +1063,12 @@ export const chapters: Chapter[] = [
         summary: 'Paret setter i gang neste del av planen.',
       },
       {
+        id: 'doggie-bag',
+        name: 'Doggie Bag',
+        task: 'Meet Vinny',
+        summary: 'Finn smuglervarene Vinny er ute etter.',
+      },
+      {
         id: 'vc-baby',
         choices: [
           {
@@ -992,12 +1090,6 @@ export const chapters: Chapter[] = [
         name: 'VC Baby',
         task: 'Talk to Mattia',
         summary: 'Mattia trenger hjelp.',
-      },
-      {
-        id: 'doggie-bag',
-        name: 'Doggie Bag',
-        task: 'Meet Vinny',
-        summary: 'Finn smuglervarene Vinny er ute etter.',
       },
       {
         id: 'operation-savage-glory',
@@ -1056,6 +1148,7 @@ export const chapters: Chapter[] = [
         task: 'Meet with Abe',
         summary: 'Siste oppdrag før avslutningen.',
         warning: 'Lagre manuelt her. Det er ingen mulighet til å spille oppdrag på nytt.',
+        tip: 'Usikkert, bare én kilde (Gameblog): ender historien i tårnet fordi forholdet er dårlig, og du dreper Méndez, kan du velge å forsvare Jason. Gjør du det, dør begge. Lar du være, dør Jason og Lucia blir benådet.',
       },
       {
         id: 'the-end-of-the-road',
@@ -1080,6 +1173,7 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         tag: 'Finale',
         summary: 'Siste oppdrag i historien.',
+        tip: 'Usikre hint, bare én kilde hver: games.gg sier at i Swim for It slipper Lucia unna og Jason havner i fengsel hvis Jason er ubevæpnet. Er han bevæpnet, blir begge skutt på broen. Gameblog sier at slutten på broen krever at du har gitt penger til tanten til Lucia for Tommy. Det kan være oppdragene Send Money to Lorena, men det er ikke bekreftet.',
       },
     ],
   },

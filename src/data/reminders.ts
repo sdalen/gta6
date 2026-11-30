@@ -49,6 +49,11 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
       detail:
         'Lagre manuelt i en ny lagringsplass, ikke over autolagringen. Da kan du laste den senere og ta noe du gikk glipp av før Tourist Trap.',
     },
+    {
+      label: 'Key Lento blir stengt en stund',
+      detail:
+        'Etter Tourist Trap er Key Lento låst i flere timer av kapittel 2. Bare én kilde (VGC). Gjør ferdig det du vil der først.',
+    },
   ],
   'checking-out': [
     // Var «Selg stjålne ting til Dunk». Ikke nødvendig: Yasmani og Tyrone i kapittel 3 betaler mer.
@@ -65,6 +70,11 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
   'vcia-takedown': [
     { label: 'Fullfør sidejobber med timeglass', detail: 'Jobber med timeglass-ikon på kartet forsvinner hvis du venter. Ta dem før VCIA Takedown.' },
     { label: 'Lag en ekstra lagring i spillet', detail: 'Lagre manuelt i en ny lagringsplass, så du kan gå tilbake hvis noe går galt.' },
+    {
+      label: 'Vent med That\'s Where the Money Is…',
+      detail:
+        'Det oppdraget fra Yasmani kommer etter VCIA Takedown. Tar du det tidlig, hopper spillet over Steal the Gold Blammer og Yasmani\'s Bank Jobs. Det påvirker ikke 100 %, men du går glipp av pengene.',
+    },
   ],
   'the-end-of-the-road': [
     {

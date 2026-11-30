@@ -18,7 +18,7 @@ const timeline: { when: string; what: string }[] = [
   { when: 'Kapittel 2', what: 'Moses i Port Gellhorn gir deg dirkesett og registrerer biler uten tracker.' },
   { when: 'Tidlig i kapittel 3', what: 'Pay \'n\' Spray kan registrere biler med gul tracker. Registreringen fjerner trackeren.' },
   { when: 'Midt i kapittel 3', what: 'Randy gir deg Key Cloner i Clonin\' Keys, Makin\' GS. Randy\'s Wish List åpner.' },
-  { when: 'Kapittel 4', what: 'Etter at du har levert Mamba GT til Randy, kan Pay \'n\' Spray registrere biler med rød tracker.' },
+  { when: 'Kapittel 3–4', what: 'Etter at du har levert Mamba GT til Randy, kan Pay \'n\' Spray registrere biler med rød tracker.' },
 ]
 
 export function CarToolsPage() {
