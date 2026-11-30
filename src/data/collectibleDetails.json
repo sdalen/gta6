@@ -1,60 +1,40 @@
 {
 "samle:kort:0": {
-"area": "Key Lento, Mariana County",
-"route": [
-"Kjør til midten av Key Lento.",
-"Let etter en garasje du kan gå inn i (mørkeblå bygning på kartet).",
-"Kortet ligger i en kasse inne i garasjen.",
-"Finner du det ikke: Fextralife oppgir at standardkortet ligger på bakken ved benken på busstoppen i North Vice Ave, Downtown Vice City."
-],
-"spot": "I en kasse inne i en garasje. Hvilken garasje er ikke nærmere beskrevet i noen kilde.",
 "confidence": "lav",
 "sources": [
 "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
 "https://game-checklists.com/gta6/card-sets-checklist/",
-"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations"
+"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
 ],
-"where": "I en kasse i en garasje midt på Key Lento (ifølge The Big Lead og game-checklists). Fextralife oppgir i stedet en busstopp i Downtown Vice City.",
-"before": null
+"where": "På bakken ved benken på busstoppet i North Vice Ave, Downtown.",
+"before": null,
+"name": "Liberty City Swingers: Juan Carlos Garcia (Standard)"
 },
 "samle:kort:1": {
-"area": "Key Lento, Mariana County",
-"landmark": "Leonida Key Lento Mini Mart",
-"route": [
-"Kjør til Sunset Dr sørvest på Key Lento og finn Leonida Key Lento Mini Mart.",
-"Gå til det hvite huset ved vannet rett bak butikken.",
-"Gå inn i stuen. Trigger Happy #99 ligger på spisebordet i samme hus.",
-"Kortet ligger på peisen (Fextralife: på hyllen rett under TV-en)."
-],
-"spot": "På peisen i stuen. Fextralife oppgir hyllen rett under TV-en, med peisen som alternativ.",
-"access": "Innbrudd i privat hus kan utløse politimelding.",
 "confidence": "middels",
 "sources": [
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
 "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/",
 "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-"https://game-checklists.com/gta6/card-sets-checklist/"
+"https://game-checklists.com/gta6/card-sets-checklist/",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
 ],
-"where": "Det hvite huset ved vannet på Sunset Dr, rett bak Leonida Key Lento Mini Mart. Det er samme hus som magasinet Trigger Happy #99.",
-"before": null
+"where": "Hylla under TV-en i et hvitt hus ved vannet i Sunset Dr, sørvest på Key Lento.",
+"before": null,
+"name": "Liberty City Wrath: Dartanyon Pearson (Standard)"
 },
 "samle:kort:2": {
-"area": "Key Lento, Mariana County",
-"route": [
-"Kjør til Dolphin Dr i sørøsthjørnet av Key Lento og finn huset med fest.",
-"Gå opp trappen til inngangen.",
-"Gå inn på badet rett til venstre for inngangen.",
-"Kortet ligger oppå toalettet."
-],
-"spot": "Oppå toalettet på badet like til venstre for inngangen.",
 "confidence": "høy",
 "sources": [
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
 "https://game-checklists.com/gta6/card-sets-checklist/",
-"https://gta6playguide.com/gta-6-collectibles/"
+"https://gta6playguide.com/gta-6-collectibles/",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
 ],
-"where": "Festhuset på Dolphin Dr i sørøsthjørnet av Key Lento, på toalettet på badet ved inngangen.",
-"before": null
+"where": "Oppå toalettet på badet til venstre for inngangen i festhuset i Dolphin Dr, Key Lento.",
+"before": null,
+"name": "Los Santos Pounders: Lionel Taber (Standard)"
 },
 "samle:kort:3": {
 "area": "Key Lento, Mariana County",
@@ -88,9 +68,10 @@
 "sources": [
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
 "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/",
-"https://libertycity.net/map/gta6/1295-card-lupin-juarez-vice-city-club-de-ftbol.html"
+"https://libertycity.net/map/gta6/1295-card-lupin-juarez-vice-city-club-de-ftbol.html",
+"https://gta6.wiki.fextralife.com/Vice_City_Club_De_F%C3%BAtbol_Card_Set"
 ],
-"name": "Vice City Club de Fútbol: Lupin Juarez",
+"name": "Vice City Club De Fútbol: Lupin Juarez (Standard)",
 "where": "Den rød- og grå tilhengeren rett over gaten fra og litt øst for The Rusty Anchor, oppå TV-benken i stuen.",
 "before": null
 },
@@ -114,21 +95,14 @@
 "before": null
 },
 "samle:kort:6": {
-"area": "Key Lento, Mariana County",
-"landmark": "Island Dreams Boat Charters",
-"route": [
-"Kjør til Island Dreams Boat Charters (Kentons gule butikk ved vannet) på Dolphin Dr.",
-"Stå foran inngangen og gå til venstre langs siden av bygningen.",
-"Kortet ligger oppå en hvit tønne/vannbeholder like ved inngangen."
-],
-"spot": "Oppå en hvit tønne/vannbeholder like til venstre for inngangen, langs siden av bygningen. The Big Lead sier «bak butikken».",
 "confidence": "høy",
 "sources": [
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
 "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/",
-"https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+"https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
 ],
-"where": "Utenfor Kentons butikk Island Dreams Boat Charters på Dolphin Dr, på en tønne/vannbeholder langs siden av bygningen.",
+"where": "Oppå en tønne til venstre for inngangen til Kenton's Island Dreams Boat Charters i Dolphin Dr, Key Lento.",
 "before": null
 },
 "samle:kort:7": {
@@ -555,7 +529,7 @@
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
 "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
 ],
-"name": "Vice City Club de Fútbol: Leon Correo (Gold)",
+"name": "Vice City Club De Fútbol: Leon Correo (Gold)",
 "where": "Villaen på sørlige Ravella Dr, det andre huset du kan gå inn i etter helikopterplassen (nordsiden av veien). Kortet ligger på marmor-TV-benken i 2. etasje.",
 "before": null
 },
@@ -1288,24 +1262,17 @@
 "before": null
 },
 "samle:kort:65": {
-"area": "Riquezas Keys, Mariana County",
-"landmark": "Riquezas Keys Radome",
-"route": [
-"Ta båt til den store sørvestlige øya i Riquezas Keys, den med radomen (WAiNK-skanning).",
-"Gå langs stranda og lytt etter en radio som spiller musikk.",
-"Finn fluktstolen ved den forlatte vannscooteren.",
-"Kortet ligger ved siden av stolen."
-],
-"spot": "Ved siden av fluktstolen ved radioen og vannscooteren. Merk: «Dominant» finnes ikke i Fextralifes fulle liste over America's Next Top Hooker-kortene, så navnet kan være feil.",
 "confidence": "lav",
 "sources": [
 "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
 "https://game-checklists.com/gta6/card-sets-checklist/",
 "https://bloxodes.com/wiki/gta-6/collectible-cards",
-"https://gta.tech4gamers.com/gta-6/collectibles/americas-next-top-hooker-cards/"
+"https://gta.tech4gamers.com/gta-6/collectibles/americas-next-top-hooker-cards/",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
 ],
-"where": "Ved en fluktstol, en bærbar radio og en forlatt vannscooter på den store sørvestlige øya i Riquezas Keys (øya med radomen).",
-"before": null
+"where": "I sanden ved en ensom stol på en liten øy nord i Riquezas Keys. Usikker kobling.",
+"before": null,
+"name": "America's Next Top Hooker: Beverly (Gold)"
 },
 "samle:kort:66": {
 "area": "Riquezas Keys, Mariana County",
@@ -2142,24 +2109,20 @@
 "spot": "På en planke under koppskulpturen.",
 "confidence": "middels",
 "sources": [
-"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations"
+"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
 ],
 "where": "Taket på 247 Gas med den store slush-koppen på Key Lento. Klatre stigen på siden og hopp over til koppen. Kortet ligger på noen planker ved koppen.",
-"name": "ED Comics Universe: Right Wing"
+"name": "ED Comics Universe: Right Wing (Bronze)"
 },
 "samle:kort:115": {
-"area": "Key Lento, Mariana County",
-"landmark": "Nifty Threads Islandwear",
-"route": [
-"Gå inn på Badger-området som for Thelma-kortet.",
-"Klatre helt til toppen av tårnet.",
-"Let etter kortet øverst."
-],
-"spot": "Toppen av tårnet. Nøyaktig plassering er ukjent.",
 "confidence": "lav",
 "sources": [
-"https://libertycity.net/map/gta6/1562-card-asher-rodriguez-rookie-liberty-city-penetrators.html"
-]
+"https://libertycity.net/map/gta6/1562-card-asher-rodriguez-rookie-liberty-city-penetrators.html",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+],
+"name": "Liberty City Penetrators: Asher Rodriguez (Standard)",
+"where": "Ytterkanten ved parkeringskiosken på øverste dekk i garasjen under Vice Seven Condominiums i SW 4th St, Tequesta."
 },
 "samle:kort:116": {
 "area": "Key Lento, Mariana County",
@@ -2241,7 +2204,8 @@
 "confidence": "høy",
 "sources": [
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations"
-]
+],
+"name": "Vice City Club De Fútbol: Oskar Wolff (Dusty Pink)"
 },
 "samle:kort:122": {
 "area": "Capri, Mariana County",
@@ -2719,19 +2683,14 @@
 ]
 },
 "samle:kort:155": {
-"area": "Hamlet, Vice-Dale County",
-"landmark": "LTD Food Mart – Hamlet",
-"route": [
-"Kjør til LTD Food Mart – Hamlet.",
-"Gå inn i butikken og gjennom døra til personalområdet.",
-"Kortet ligger i bakrommet."
-],
-"spot": "I bakrommet (personalområdet) i butikken.",
 "confidence": "middels",
 "sources": [
 "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/",
-"https://gta.wiki/w/Collectible_Card_Sets"
-]
+"https://gta.wiki/w/Collectible_Card_Sets",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+],
+"name": "Duplikat: Alexander Avain (Blue)",
+"where": "Duplikat av Alexander Avain (Navy Blue). Begge ligger i bakrommet på LTD-bensinstasjonen i Hamlet. Bør fjernes. Bright Orange er lagt til som nytt kort. Teller ikke som eget kort. Du kan hoppe over denne."
 },
 "samle:kort:156": {
 "area": "La Perle, Vice City",
@@ -2764,8 +2723,10 @@
 "sources": [
 "https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/",
 "https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
-"https://gta.wiki/w/Collectible_Card_Sets"
-]
+"https://gta.wiki/w/Collectible_Card_Sets",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+],
+"name": "Liberty City Wrath: Anthony Poke II (Deep Red)"
 },
 "samle:kort:158": {
 "area": "Decor District, Vice City",
@@ -2864,20 +2825,14 @@
 ]
 },
 "samle:kort:164": {
-"area": "La Perle, Vice City",
-"landmark": "Pay 'n' Spray – La Perle",
-"route": [
-"Kjør til Pay 'n' Spray – La Perle.",
-"Gå til bygget rett sørvest for den. Gå inn bakinngangen.",
-"Gå inn i det store rommet i 1. etasje.",
-"Kortet ligger på en hylle."
-],
-"spot": "På en hylle i det store rommet i 1. etasje.",
 "confidence": "middels",
 "sources": [
 "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
-"https://gta.wiki/w/Collectible_Card_Sets"
-]
+"https://gta.wiki/w/Collectible_Card_Sets",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+],
+"name": "ED Comics Universe: Dr. Placebo (Light Blue)",
+"where": "Nest nederste hylle i lagerrommet bak La Perle Coin Laundry i NW 8th Ave."
 },
 "samle:kort:165": {
 "area": "La Perle, Vice City",
@@ -2892,8 +2847,10 @@
 "confidence": "høy",
 "sources": [
 "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
-"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations"
-]
+"https://gta6.wiki.fextralife.com/All_Collectible_Cards_Set_Locations",
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+],
+"name": "ED Comics Universe: Ratface (Bronze)"
 },
 "samle:kort:166": {
 "area": "La Perle, Vice City",
@@ -9289,5 +9246,253 @@
 "code": "Tilfeldig",
 "loot": "Ca. $1 000–10 000 i smykker fra montrene og kontanter i safen.",
 "codeHint": "Koden er tilfeldig. Sikt på ekspeditøren før du knuser noe, til «Safe Code?» dukker opp. Ellers: let etter en lapp, kalender eller oppslagstavle på bakrommet, eller bruk Focus (L3+R3). Uten kode må safen sprenges, og da ødelegges noe av pengene."
+},
+"samle:kort:216": {
+"name": "Duplikat: Tusi Taufua (Pink)",
+"where": "Duplikat. Samme kort og sted som Junior Taufua (Dusty Pink) i Grand Majestic, Tequesta. Fextralife sier bildefilene heter Tusi Taufua. Bør fjernes. Dette er kortet som gjør at appen har 25 av 24. Teller ikke som eget kort. Du kan hoppe over denne.",
+"sources": [
+"https://gta6.wiki.fextralife.com/Vice_City_Manatees_Card_Set"
+]
+},
+"samle:kort:215": {
+"name": "Vice City Manatees: Junior Taufua (Green)",
+"where": "Nest nederste hylle i et værbitt hus med overbygg ved SR-45 i Grayson.",
+"sources": [
+"https://gta6.wiki.fextralife.com/Vice_City_Manatees_Card_Set"
+]
+},
+"samle:kort:218": {
+"name": "Vice City Manatees: John Morgan (Dusty Pink)",
+"sources": [
+"https://gta6.wiki.fextralife.com/Vice_City_Manatees_Card_Set"
+]
+},
+"samle:kort:300": {
+"name": "Duplikat: Officer XXX (Standard)",
+"where": "Trolig duplikat av Jason (Standard), som ligger på samme toalett i Delights. Fextralife har 18 kort uten Officer XXX, og PowerPyx nevner ham ikke. Bør fjernes eller slås sammen med Jason. Teller ikke som eget kort. Du kan hoppe over denne.",
+"sources": [
+"https://gta6.wiki.fextralife.com/Delights_Dancers_Card_Set"
+]
+},
+"samle:kort:322": {
+"name": "America's Next Top Hooker: Sapphire (Bronze)",
+"where": "Nattbordet ved senga på soverommet i kjelleren i det store røde gårdshuset i Sycamore Ave, Ambrosia.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:323": {
+"where": "På en smal kant på toppen av steintårnet på vestsiden av veien midt i Grassrivers.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:310": {
+"name": "America's Next Top Hooker: Bambi (Standard)",
+"where": "På kanten øverst i utetrappa i smuget bak Ciao Mangione! i Harborside Ave, Ocean Beach.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:313": {
+"name": "America's Next Top Hooker: Skyla (Standard)",
+"where": "Under en rosa stol ved resepsjonen på Velvet Palm Executive Motel i SW 4th Ave, Tequesta.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:331": {
+"name": "ED Comics Universe: Capsule (Pink)",
+"where": "Oppå toalettet på badet i et grønt mobilhjem i Birch St, Ambrosia.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:308": {
+"name": "ED Comics Universe: The Fornicator (Orange)",
+"where": "Oppå søppelkassa ved sideinngangen til Xero-bensinstasjonen nord i South Kelly County.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:330": {
+"name": "ED Comics Universe: Mr. I (Pink)",
+"where": "På kanten av gangbrua bak den ødelagte veggen i en skadet svart og hvit bygning ved NE 6th Ave og NE 17th St, Decor District.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:341": {
+"where": "I et fuglerede i hjørnet av det øverste taket på Grassrivers Visitor Center.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:316": {
+"name": "Vice City Club De Fútbol: Sue Prettyman (Standard)",
+"where": "Oppå den lave blå muren ved inngangen til et blått hus i SW 13th St, nord i Southside.",
+"sources": [
+"https://gta6.wiki.fextralife.com/Vice_City_Club_De_F%C3%BAtbol_Card_Set"
+]
+},
+"samle:kort:320": {
+"name": "Vice City Club De Fútbol: Emma Croydon (Dusty Pink)",
+"where": "Oppå en benk bakerst i Venus Fitness i Indigo St, Ocean Beach.",
+"sources": [
+"https://gta6.wiki.fextralife.com/Vice_City_Club_De_F%C3%BAtbol_Card_Set"
+]
+},
+"samle:kort:324": {
+"name": "Vice City Club De Fútbol: Ellie Burke (Silver)",
+"where": "Nest nederste hylle i bokhylla i et rødt hus i Maple Ln, vest i Ambrosia.",
+"sources": [
+"https://gta6.wiki.fextralife.com/Vice_City_Club_De_F%C3%BAtbol_Card_Set"
+]
+},
+"samle:kort:309": {
+"name": "Los Santos Panic: Carl Camp (Standard)",
+"where": "Øverste rad på den nordligste tribunen bak Colonel Crystal Recreation Center i Willow Ave, Ambrosia.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:318": {
+"name": "Los Santos Panic: Lloyd Robinson (Standard)",
+"where": "Oppå pulten i kontrolltårnet på Catalan Blvd-brua mellom Tequesta og Downtown.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:337": {
+"name": "Los Santos Panic: Oluwa Mohammed (Standard)",
+"where": "På pulten i det lille innerrommet i den midterste leiligheten i 1. etasje i et gult leilighetskompleks i NW 5th St, Rockridge.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:340": {
+"name": "Los Santos Panic: Quinton Allen (Bronze)",
+"where": "Safe på minikjøleskapet i en rød og beige campingvogn ved elva ved I-297, nordvest i East Lummox County.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:311": {
+"name": "Los Santos Pounders: Benjamin Quintana (Standard)",
+"where": "I vinduskarmen på paviljongen ved Copperheads-banen nord i Reservoir St, Ambrosia.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:314": {
+"name": "Los Santos Pounders: Tyson Brooks (Standard)",
+"where": "På disken i hjørnet av den frittstående garasjen ved et gårdshus nær I-297 i Waning Sands.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:334": {
+"name": "Los Santos Pounders: Zander Paton (Standard)",
+"where": "Oppå steinrekkverket bak paviljongen ved sjøen på nordkysten av den østlige øya i Waning Sands.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:312": {
+"name": "Los Santos Corkers: Miguel Ayala (Standard)",
+"where": "Oppå steinrekkverket på uteplassen ved Moreau Pass State Park Ranger Station, øst i Moreau.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:328": {
+"name": "Los Santos Corkers: Si-Woo Choo (Standard)",
+"where": "På ytterkanten av den stengte Sandy Snacks-kiosken i Washington Beach.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:336": {
+"name": "Los Santos Corkers: Anthony Herndon (Gold)",
+"where": "Safe i den sørlige garasjen på Sunrise Motel i Bayside Dr, Tequesta.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:345": {
+"name": "Los Santos Corkers: Samuel Buono (Silver)",
+"where": "Den øverste el-boksen på radiotårnet ved Mariana County Sheriff's Office ved US-82, Grassrivers.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:317": {
+"name": "Liberty City Swingers: Ricardo Zamudio (Standard)",
+"where": "På et trebord mot veggen i østenden av Tisha-Wocka Flea Market, Balsero.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:333": {
+"name": "Liberty City Swingers: Christian Delgado (Standard)",
+"where": "Oppå en stabel garderobeskap på fritidsområdet ved bryggene i Shoeless Keys.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:335": {
+"name": "Liberty City Swingers: Steven Kendricks (Standard)",
+"where": "I vinduskarmen i det høyeste utsiktstårnet på Wheeler Apartments i Atlantic Ave, Ocean Beach.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:343": {
+"name": "Liberty City Swingers: Mario Rugama (Silver)",
+"where": "Oppå en benk på nordsiden av Xero-bensinstasjonen ved US-628 i Millport.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:297": {
+"name": "Liberty City Wrath: Armando Ibarra Jr. (Standard)",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:347": {
+"name": "Liberty City Wrath: Robbie Stine (Gold)",
+"where": "Safe på kommoden i hjørnet av soverommet i en brun campingvogn under I-97-brua mellom Crosstown og La Perle.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:315": {
+"name": "Liberty City Penetrators: Lamont Berry (Standard)",
+"where": "Nederste hylle i metallreolen bak eskene i bakre lagerrom ved lasterampen på Hamlet Pharmacy i Cicada Ave.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:321": {
+"name": "Liberty City Penetrators: Dimitri Petrov (Standard)",
+"where": "Nederste sete på den sørligste tribunen ved de to basketballbanene i parken nord i Belville.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:326": {
+"name": "Liberty City Penetrators: Wenyen Deng (Standard)",
+"where": "I el-boksen i hjørnet av plattformen ved vannet mellom Yellow Jack Sports Bar og skuret bak minibanken i Longship Dr, Watson Bay.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
+},
+"samle:kort:299": {
+"name": "Nine1Nine Dancers: Jesenia (Silver)",
+"where": "Oppå et rundt bord under en rosa parasoll på en sandbanke utenfor nordkysten av Permit Keys.",
+"sources": [
+"https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
+]
 }
 }

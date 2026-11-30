@@ -35,6 +35,26 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-11-30',
+    title: 'Shayna-oppdraget',
+    summary: 'Valgene i This Is a Free Call From... er rettet, og det er lagt inn et tips om å ikke gå fra Shayna mens hun krangler med Raph.',
+    optional: { oppdatert: ['This Is a Free Call From...'] },
+  },
+  {
+    date: '2026-11-30',
+    title: 'Alle samlekortene',
+    summary: 'De siste 135 samlekortene er lagt inn, så alle 480 står i appen. 48 kort har fått rettet navn, farge eller sted.',
+    newItems: { kort: [348, 482] },
+    updatedItems: {
+      kort: [0, 1, 2, 4, 6, 65, 114, 115, 155, 157, 164, 165, 215, 216, 218, 297, 299, 300, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 320, 321, 322, 323, 324, 326, 328, 330, 331, 333, 334, 335, 336, 337, 340, 341, 343, 345, 347],
+    },
+    other: [
+      { text: 'Tre kort var dobbelt opp og er merket «Duplikat»: Tusi Taufua (Pink), Alexander Avain (Blue) og Officer XXX. Du kan hoppe over dem.', to: href('samle', 'kort') },
+      { text: 'Mange kort fra gule bokser og telefonbokser på Key Lento var trolig tilfeldige. De har fått faste steder fra Fextralife.' },
+      { text: '«Dominant» finnes ikke. Kortet er trolig Beverly (Gold), men koblingen er usikker.' },
+    ],
+  },
+  {
+    date: '2026-11-30',
     title: 'Basketkurver og samlekort',
     summary: 'Alle 100 basketkurver og 162 nye samlekort, pluss rettelser av navn og safekoder på kort som allerede fantes.',
     newItems: { basket: [7, 78], kort: [186, 347] },

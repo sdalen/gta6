@@ -1033,6 +1033,546 @@
    {
     "name": "Liberty City Wrath: Robbie Stine",
     "where": "Safe i huset med hunden i Vice City (kode 6961). Fargevariant ikke oppgitt. Usikkert: bare fra et fellesskapskart (gta.wiki)."
+   },
+   {
+    "name": "Nine1Nine Dancers: Aimie (Deep Red)",
+    "where": "På en benk i en liten piknikplass midt i Buckskin Swamp."
+   },
+   {
+    "name": "Nine1Nine Dancers: Braelynn (Pink)",
+    "where": "Under en bong på en kant bak Xero Gas-reklameskiltet ved Gellhorn Raceway, sørvest i Gellhorn."
+   },
+   {
+    "name": "Nine1Nine Dancers: Braelynn (Purple)",
+    "where": "Ved en madrass på øverste nivå i en sammenrast kirke ved Bear Hollow Dr i Millport."
+   },
+   {
+    "name": "Nine1Nine Dancers: Chrissie (Deep Red)",
+    "where": "På et rødt teppe blant søppel i grottetunnelen i MacAlister Gold Mine, Moreau."
+   },
+   {
+    "name": "Nine1Nine Dancers: Clarissa (Bronze)",
+    "where": "Ved to solstoler på taket av den gule leilighetsbygningen i NW 3rd Ave, Little Cuba."
+   },
+   {
+    "name": "Nine1Nine Dancers: Clarissa (Gold)",
+    "where": "Under en solstol på den øverste takkanten på Leonida Industrial Services-fabrikken i Breakwater Quarry."
+   },
+   {
+    "name": "Nine1Nine Dancers: Georgia (Deep Red)",
+    "where": "Under en solstol på verandaen foran en hvit mobilhjem ved Forest Mill Rd i Millport."
+   },
+   {
+    "name": "Nine1Nine Dancers: Georgia (Pink)",
+    "where": "På en sovepose på en madrass i et forfallent hjørnehus ved NW 11th St og NW 11th Pl i La Perle."
+   },
+   {
+    "name": "Nine1Nine Dancers: Jesenia (Bronze)",
+    "where": "Under en solstol oppå tanken AC-2C i Vice-Dale County Water Analysis-anlegget i Balsero."
+   },
+   {
+    "name": "Nine1Nine Dancers: Julia (Gold)",
+    "where": "Mellom to blader på en seng i den midterste takterrassen på Ocean Beach Apartments i Huevo St."
+   },
+   {
+    "name": "Nine1Nine Dancers: Julia (Silver)",
+    "where": "På rekkverket på takterrassen på Bounty Plaza i SW 5th Ave, Peacock Bay."
+   },
+   {
+    "name": "Nine1Nine Dancers: Lavinia (Pink)",
+    "where": "Oppå en tønne i bakrommet på den forlatte bensinstasjonen Lotto, Beer, Groceries ved Chestnut Dr og Forest Mill Rd i Millport."
+   },
+   {
+    "name": "Nine1Nine Dancers: Lavinia (Purple)",
+    "where": "På en hylle inne i en avsporet rød togvogn i elva sør i Moreau."
+   },
+   {
+    "name": "Nine1Nine Dancers: Lenora (Deep Red)",
+    "where": "På en gul sofa ved foten av Saint Malo I Condominiums ved Bayside Dr i Tequesta Retreat."
+   },
+   {
+    "name": "Nine1Nine Dancers: Lenora (Pink)",
+    "where": "På et bord ved en flytteeske og graffiti i Apartment 21 i Rialto Cswy, Rockridge."
+   },
+   {
+    "name": "Nine1Nine Dancers: Lenora (Purple)",
+    "where": "Øverst på rekkverket i trappa ved sidedøra bak Basix Food & Pharmacy i SW 4th Ave, Tequesta."
+   },
+   {
+    "name": "Nine1Nine Dancers: Louise (Bronze)",
+    "where": "På takkanten på det høyeste taket på en forlatt bygning over en bakgård i Westbrook Dr, Salton."
+   },
+   {
+    "name": "Nine1Nine Dancers: Louise (Gold)",
+    "where": "På brystningen på det nordre tårnet med utsikt over Merlin's Palace Casino i NW 15th Ave, Balsero."
+   },
+   {
+    "name": "Nine1Nine Dancers: Louise (Silver)",
+    "where": "Oppå et toalett ved en hagenisse på herretoalettet på en rasteplass ved Lake Leonida i Belville."
+   },
+   {
+    "name": "Nine1Nine Dancers: Meghan (Bronze)",
+    "where": "Andre hylle i en reol i det øvre lagerrommet i Vice City Pawn ved NE 3rd Ave, Crosstown."
+   },
+   {
+    "name": "Nine1Nine Dancers: Meghan (Gold)",
+    "where": "Toppen av tårnet bak King Gator Adventure Golf-skiltet midt i US-183, Kelly County."
+   },
+   {
+    "name": "Nine1Nine Dancers: Meghan (Silver)",
+    "where": "Under en hagenisse ved en madrass på stranda ved den sørlige sjøveggen, sørøst i Waning Sands."
+   },
+   {
+    "name": "Nine1Nine Dancers: Serena (Bronze)",
+    "where": "På bakken ved en blå sofa utenfor en stor, værbitt låve ved Forest Mill Rd, øst i Mount Kalaga National Park."
+   },
+   {
+    "name": "Nine1Nine Dancers: Serena (Silver)",
+    "where": "På en brun skinnstol alene på stranda sørvest for Grayson."
+   },
+   {
+    "name": "ED Comics Universe: Capsule (Orange)",
+    "where": "Oppå betongsperren mellom parkeringsplassen og sanden ved stranda øst i Belville."
+   },
+   {
+    "name": "ED Comics Universe: Diagnosis (Light Blue)",
+    "where": "På kjøkkenbenken i et mobilhjem under I-97-brua på grensen mellom Bayside og La Perle."
+   },
+   {
+    "name": "ED Comics Universe: Diagnosis (Pink)",
+    "where": "I hjørnet av servicegangen på reklameskiltet over I-97, sørøst i Bluegrass."
+   },
+   {
+    "name": "ED Comics Universe: Dr. Placebo (Orange)",
+    "where": "Nest nederste hylle i en lagerreol i en forlatt garasje i lia ved Sallow Springs Dr, West Vice-Dale County."
+   },
+   {
+    "name": "ED Comics Universe: Dr. Placebo (Pink)",
+    "where": "Nederste vegghylle ved utgangen i lagerrommet bak RON-bensinstasjonen nord i Bayside."
+   },
+   {
+    "name": "ED Comics Universe: Femi-Nemesis (Bronze)",
+    "where": "Ved en blå plaststol ved rekkverket på det rustne utsiktstårnet ved Aerostat Rd, Maroon Key."
+   },
+   {
+    "name": "ED Comics Universe: Femi-Nemesis (Gold)",
+    "where": "På en metallventil på taket av butikkrekka sør i NW 11th St, La Perle."
+   },
+   {
+    "name": "ED Comics Universe: The Fornicator (Light Blue)",
+    "where": "På en tønne inne i det midterste tårnet på King Gator Adventure Golf."
+   },
+   {
+    "name": "ED Comics Universe: The Fornicator (Pink)",
+    "where": "I vannkanten ved en sofa og en hagenisse ved Pitchpole Rd, vest i Gellhorn."
+   },
+   {
+    "name": "ED Comics Universe: Funny Bones (Light Blue)",
+    "where": "Nederste skuff på kjøkkenet i et hvitt mobilhjem sør i NW 24th Pl, Balsero."
+   },
+   {
+    "name": "ED Comics Universe: General Surgeon (Light Blue)",
+    "where": "På oppslagstavla i lagergarasjen ved 247-bensinstasjonen i West Vice-Dale County."
+   },
+   {
+    "name": "ED Comics Universe: Mr. I (Light Blue)",
+    "where": "På en tønne midt på brua sør i Buckskin Swamp, nær Omega Pkwy."
+   },
+   {
+    "name": "ED Comics Universe: Mr. I (Orange)",
+    "where": "På takkanten bak en stol på Snakepit ved NE 1st Ave og NE 6th St, nord i Downtown."
+   },
+   {
+    "name": "ED Comics Universe: Ratface (Gold)",
+    "where": "Øverst på radiotårnet på taket av Vice Beach Police-stasjonen i Harborside Ave, Ocean Beach."
+   },
+   {
+    "name": "ED Comics Universe: Right Wing (Gold)",
+    "where": "På bordet ved døra i en leilighet i 1. etasje bak benken med teddybjørnen i Park Apartments, El Joven Blvd, VCIA."
+   },
+   {
+    "name": "ED Comics Universe: Right Wing (Silver)",
+    "where": "I en trekasse i blindgata bak Totemica i SW 5th Ave, Peacock Bay."
+   },
+   {
+    "name": "ED Comics Universe: Side Effect (Orange)",
+    "where": "På personaltoalettet bak Xero-bensinstasjonen i Northbrook Dr, Rockridge."
+   },
+   {
+    "name": "ED Comics Universe: Side Effect (Pink)",
+    "where": "På kanten av disken foran Finn's Diner-kiosken like øst for Lake Tallaloko."
+   },
+   {
+    "name": "ED Comics Universe: Vaccerine (Pink)",
+    "where": "Andre nivå i hylla i Lost Mines Souvenirs-skuret ved US-82, nordvest i Grassrivers."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Anne Florence (Dusty Pink)",
+    "where": "Oppå vanntaxi-kiosken på østsiden av Shoreline Market i Downtown."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Anne Florence (Silver)",
+    "where": "Øverste hylle i en livredderbåt som står på sanden på stranda øst på Gloriana Key."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Badge (Bronze)",
+    "where": "Ved en benk og en ryggsekk langs fotballbanen på taket av The Place, nord i Tequesta."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Badge (Dusty Pink)",
+    "where": "På nattbordet på soverommet i et blått hus ved NW 25th Pl og NW 26th St, sør i Balsero."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Badge (Gold)",
+    "where": "Nederste hylle i bokhylla i stua i en hytte på campingplassen vest for Lake Tallaloko."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Badge (Teal)",
+    "where": "Øverste hylle i bokhylla på soverommet i et hvitt hus i NW 10th Ave, La Perle."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Ellie Burke (Dusty Pink)",
+    "where": "På trappa ned fra bakterrassen til et gult hus i Caledonia Blvd, vest i Belville."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Ellie Burke (Teal)",
+    "where": "På siden av kjøleskapet i en åpen leilighet i 2. etasje i et rødt leilighetskompleks i NW 4th Ave, sør i Little Cuba."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Emma Croydon (Gold)",
+    "where": "Ved foten av takinngangen under den store hvite kula på Badger-bygget i NW 6th St, nord i Downtown."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Emma Croydon (Silver)",
+    "where": "Oppå en verktøykasse i en garasje i Mamey Cir, sør i Waning Sands."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Leon Correo (Dusty Pink)",
+    "where": "Midterste hylle ved TV-en i hjørnerommet i 1. etasje på Waterfront Suites, nord på Washington Island."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Leon Correo (Silver)",
+    "where": "På oppslagstavla i hjørnet utenfor rom 017 bak suitekomplekset i Emory Ave, Peacock Bay."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Oskar Wolff (Silver)",
+    "where": "På andre trappetrinn på uteplassen til en leilighet i 1. etasje i The Hadley, Oleander Blvd, Oldby Island."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Oskar Wolff (Teal)",
+    "where": "På en metallrist ved fotballmålet i hagen til en villa i Caravel Ct, øst i Belville."
+   },
+   {
+    "name": "Vice City Club De Fútbol: Renata Vasquez (Teal)",
+    "where": "I hjørnet ved en klappstol i et forfallent skur på en gård i Pigeon Plum Rd, vest i North Mariana County."
+   },
+   {
+    "name": "Los Santos Panic: Chibuike Bello (Bronze)",
+    "where": "På siden av kjøleskapet på kjøkkenet i et blått mobilhjem i Meadowlark Rd, vest i Ambrosia."
+   },
+   {
+    "name": "Los Santos Panic: Chibuike Bello (Silver)",
+    "where": "På takkanten ved stigen på taket av Little Cuba Payday Loans i NW 4th Ave."
+   },
+   {
+    "name": "Los Santos Panic: Damarion Carter (Purple)",
+    "where": "Oppå rekkverket på høyre balkong i 2. etasje i en gul og turkis leilighetsbygning i Grape St, Ocean Beach."
+   },
+   {
+    "name": "Los Santos Panic: Damarion Carter (Silver)",
+    "where": "Mappe oppå et skap i takhagen på Avast Apartments i Atlantic Ave, Washington Beach."
+   },
+   {
+    "name": "Los Santos Panic: Damarion Carter (Yellow)",
+    "where": "I hjørnet av servicegangen på reklameskiltet over I-97 ved Waning Sands."
+   },
+   {
+    "name": "Los Santos Panic: Jackson Belton (Standard)",
+    "where": "Oppå metallrekkverket på balkongen i 2. etasje på et hvitt murhus i NW 3rd Ave, Little Cuba."
+   },
+   {
+    "name": "Los Santos Panic: Jakob Markic (Purple)",
+    "where": "Enden av en benk på den nordre plattformen på togstasjonen over South Vice Ave, Tequesta."
+   },
+   {
+    "name": "Los Santos Panic: Jakob Markic (Silver)",
+    "where": "På en skitten vaskemaskin under den midterste trappa i et rødt og hvitt leilighetskompleks i Northbrook Dr, Little Cuba."
+   },
+   {
+    "name": "Los Santos Panic: Nikkander Orlov (Purple)",
+    "where": "På disken ved et blad i garasjen til en stor hvit villa i Mamey Cir, sør i Waning Sands."
+   },
+   {
+    "name": "Los Santos Panic: Nikkander Orlov (Yellow)",
+    "where": "Oppå trerekkverket på bakterrassen til et rosa hus i SW 12th St, Southside."
+   },
+   {
+    "name": "Los Santos Panic: Quinton Allen (Gold)",
+    "where": "Safe på en kasse i hjørnet av et sumphus i Emerald Springs Dr, sør i Emerald Springs."
+   },
+   {
+    "name": "Los Santos Panic: Quinton Allen (Silver)",
+    "where": "Safe på skapet på rom 115 på Big Day Motel ved US-35, nord i Ambrosia."
+   },
+   {
+    "name": "Los Santos Panic: Terrance Ericks (Gold)",
+    "where": "På kanten rundt det høye taket på det østre tårnet på Aguilar Apartments i SW 6th Ave, Salton."
+   },
+   {
+    "name": "Los Santos Pounders: Dravy Mease (Silver)",
+    "where": "På den sørlige balkongen i 2. etasje i en gul og turkis leilighetsbygning ved Cubera Ln, Washington Beach."
+   },
+   {
+    "name": "Los Santos Pounders: Dravy Mease (Yellow)",
+    "where": "Oppå et skap inne i en container ved treningsstedet på stranda i Ocean Beach."
+   },
+   {
+    "name": "Los Santos Pounders: Laki Maivia (Silver)",
+    "where": "Ved en treningsbag i takhagen på de lyseblå leilighetene ved Atlantic Ave og Viola St, Ocean Beach."
+   },
+   {
+    "name": "Los Santos Pounders: Maximus Goldbart (Deep Red)",
+    "where": "I kortholderen ved sjakkbordet utenfor Vice City Parking Department-garasjen ved SW 7th Ave, Salton."
+   },
+   {
+    "name": "Los Santos Pounders: Maximus Goldbart (Silver)",
+    "where": "På TV-benken under huset på påler helt i enden av Cangrejo St, Southwind."
+   },
+   {
+    "name": "Los Santos Pounders: Randolph Topolski (Bronze)",
+    "where": "Under en klappstol i et vedlikeholdsskur ved en gård i Farmers Walk, Bluegrass."
+   },
+   {
+    "name": "Los Santos Pounders: Randolph Topolski (Gold)",
+    "where": "Et blad ved takdøra under helikopterplassen på Fenestra Plaza-tårnet i SE 2nd Ave, Tequesta."
+   },
+   {
+    "name": "Los Santos Pounders: Rider Butler (Bronze)",
+    "where": "Midterste hylle i bokhylla i stua i et rødt mobilhjem i NW 22nd Pl, Balsero."
+   },
+   {
+    "name": "Los Santos Pounders: Rider Butler (Gold)",
+    "where": "På betongfoten til et palmetre ved Hummingbird Park Pool, Ocean Beach."
+   },
+   {
+    "name": "Los Santos Pounders: Rider Butler (Silver)",
+    "where": "På bakken mellom en benk og en telefonautomat på Millport Train Station."
+   },
+   {
+    "name": "Los Santos Pounders: Sione Apa (Silver)",
+    "where": "På et bord i bakrommet i Apartment 21, øverste etasje i det fargerike komplekset i Rialto Cswy, Rockridge."
+   },
+   {
+    "name": "Los Santos Pounders: Sione Apa (Yellow)",
+    "where": "Et blad ved sidedøra til Stick's Bar ved SR-45 i Grayson."
+   },
+   {
+    "name": "Los Santos Corkers: Anthony Herndon (Bronze)",
+    "where": "Oppå arbeidsbenken i den låveformede garasjen til en stor gård ved US-70, vest i Frogswater."
+   },
+   {
+    "name": "Los Santos Corkers: Anthony Herndon (Silver)",
+    "where": "Mappe på de midterste bordene i rommet bak Lost & Found-skranken på VCIA."
+   },
+   {
+    "name": "Los Santos Corkers: Carlos Larios (Gold)",
+    "where": "Under en solstol på taket av et gult leilighetskompleks i NW 9th St, Rockridge."
+   },
+   {
+    "name": "Los Santos Corkers: Carlos Larios (Silver)",
+    "where": "På pulten ved inngangen til U.S. National Mail-lageret i NW 17th St, Balsero."
+   },
+   {
+    "name": "Los Santos Corkers: Franklin Turner (Silver)",
+    "where": "På hjørnedisken i garasjen til en villa i Catalan Blvd, sør i Waning Sands."
+   },
+   {
+    "name": "Los Santos Corkers: Jonah Clemmons (Deep Red)",
+    "where": "I kortholderen ved sjakkbrettet på et blått fritidsområde ved et leilighetskompleks i SW 4th St, Salton."
+   },
+   {
+    "name": "Los Santos Corkers: Jonah Clemmons (Navy Blue)",
+    "where": "På taket av Sloppy Joe's Steakhouse ved SW 10th Ave, Southside, ved takdøra og en klappstol."
+   },
+   {
+    "name": "Los Santos Corkers: Samuel Buono (Deep Red)",
+    "where": "På den nordligste benken på den vestre plattformen på togstasjonen nord i Tequesta."
+   },
+   {
+    "name": "Los Santos Corkers: Samuel Buono (Navy Blue)",
+    "where": "På benken ved en hagenisse på terrassen til et trehus i Seabell Ave, Watson Bay."
+   },
+   {
+    "name": "Los Santos Corkers: Terrence Jackson (Deep Red)",
+    "where": "På bakken mellom to solsenger ved et rosa hus med basseng like øst for Belville."
+   },
+   {
+    "name": "Los Santos Corkers: Terrence Jackson (Navy Blue)",
+    "where": "Mellom en benk og en rød treningsbag på togstasjonen på grensen mellom Grassrivers og North Mariana County."
+   },
+   {
+    "name": "Los Santos Corkers: Terrence Jackson (Silver)",
+    "where": "Oppå en vedstabel inne i en container på en ranch i Tallaloko Lake Rd, East Lummox County."
+   },
+   {
+    "name": "Liberty City Swingers: Blake Balls (Bronze)",
+    "where": "Oppå skohylla ved bakinngangen til et grått hus på østbredden av Lake Tallaloko."
+   },
+   {
+    "name": "Liberty City Swingers: Blake Balls (Gold)",
+    "where": "I hjørnet av kommoden ved en koffert på soverommet i et hvitt og blått Krever-hus i Maple Ln, Ambrosia."
+   },
+   {
+    "name": "Liberty City Swingers: Christian Freeman (Deep Red)",
+    "where": "På kanten av en benk på sørsiden av Vice Civic Center-togstasjonen i Downtown."
+   },
+   {
+    "name": "Liberty City Swingers: Christian Freeman (Navy Blue)",
+    "where": "På en kant under den bakre skjermveggen bak den blå leilighetsbygningen i Longship Dr, Watson Bay."
+   },
+   {
+    "name": "Liberty City Swingers: Duke King (Deep Red)",
+    "where": "På disken langs veggen i garasjen til murhuset med motorsykkelgjengen i Lakewood Way, Ambrosia."
+   },
+   {
+    "name": "Liberty City Swingers: Duke King (Silver)",
+    "where": "Oppå et arkivskap i en kontorbrakke i Breakwater Quarry."
+   },
+   {
+    "name": "Liberty City Swingers: Ichiro Yamada (Gold)",
+    "where": "Oppå sofaen i garasjen til et stort hus i Mamey Cir, sør i Waning Sands."
+   },
+   {
+    "name": "Liberty City Swingers: Lalo Velasco (Bronze)",
+    "where": "En mappe på kommoden under TV-en i et rødt og hvitt mobilhjem i Spruce Ln, Ambrosia."
+   },
+   {
+    "name": "Liberty City Swingers: Lalo Velasco (Silver)",
+    "where": "I hjørnet av halvveggen på svalgangen i 2. etasje på Atlantis Hotel i Shore Dr, Ocean Beach."
+   },
+   {
+    "name": "Liberty City Swingers: Mario Rugama (Deep Red)",
+    "where": "På en stol ved takdøra på det midterste taket bak Sole Bros Discount Footwear i Vineyard Dr, Oldby Island."
+   },
+   {
+    "name": "Liberty City Swingers: Mario Rugama (Navy Blue)",
+    "where": "På hjørnedisken i garasjen til en hvit villa i enden av Caravel Ct, Belville."
+   },
+   {
+    "name": "Liberty City Wrath: Anthony Poke II (Navy Blue)",
+    "where": "Øverst i trappa ved inngangen til en villa ved den U-formede innkjørselen i Emory Ave, Peacock Bay."
+   },
+   {
+    "name": "Liberty City Wrath: Anthony Poke II (Silver)",
+    "where": "På disken i livredderbygget på stranda nordøst i Washington Beach."
+   },
+   {
+    "name": "Liberty City Wrath: B'ryan Barnett (Bronze)",
+    "where": "Under en stol ved takdøra på taket av Cappa Appliance i NE 4th Ave, Crosstown."
+   },
+   {
+    "name": "Liberty City Wrath: B'ryan Barnett (Silver)",
+    "where": "I vinduskarmen utenpå matvogna Perry's Famous Wide Burgers på strandparkeringen i Loggerhead Rd, Bobcat Key."
+   },
+   {
+    "name": "Liberty City Wrath: Christian Yee (Navy Blue)",
+    "where": "Under trappa mellom reposene i den bakre trappeoppgangen i et rødt og hvitt leilighetsbygg i Spirea Ln, Ocean Beach."
+   },
+   {
+    "name": "Liberty City Wrath: James Bowery (Deep Red)",
+    "where": "Under en parkbenk på nordvestsiden av en liten dam ved El Joven Blvd, nordøst i Southside."
+   },
+   {
+    "name": "Liberty City Wrath: James Bowery (Navy Blue)",
+    "where": "Oppå det lukkede boblebadet på bakterrassen til et hvitt og grått hus i Mamey Cir, Waning Sands."
+   },
+   {
+    "name": "Liberty City Wrath: Thien Trinh (Bronze)",
+    "where": "Lent mot en umerket gravstein på kirkegården ved en værbitt kirke ved SR-45 i Grayson."
+   },
+   {
+    "name": "Liberty City Wrath: Thien Trinh (Gold)",
+    "where": "På glasskanten på toppen av det høyeste tårnet ved restauranten Bitehouse i Longship Dr, Watson Bay."
+   },
+   {
+    "name": "America's Next Top Hooker: Angel (Gold)",
+    "where": "Oppå rekkverket på takterrassen på den midterste villaen på Catalan Island."
+   },
+   {
+    "name": "America's Next Top Hooker: Angel (Silver)",
+    "where": "På bakken under en stol i et inngjerdet strømanlegg bak Dome Depot i Big Pine."
+   },
+   {
+    "name": "America's Next Top Hooker: Beverly (Bronze)",
+    "where": "Ved en veltet stol på toppen av den høye mobilmasten vest i Belville."
+   },
+   {
+    "name": "America's Next Top Hooker: Boris (Bronze)",
+    "where": "På en skitten madrass i pauserommet bak 247 og Xero-bensinstasjonen i Atlantic Ave, Washington Beach."
+   },
+   {
+    "name": "America's Next Top Hooker: Boris (Gold)",
+    "where": "På kanten ved inngangen til et lite bygg på en forlatt tomt ved NW 3rd Ave, North Mariana County."
+   },
+   {
+    "name": "America's Next Top Hooker: Boris (Silver)",
+    "where": "På en metallås inne i en stor tom industritank i Chestnut Dr, Millport."
+   },
+   {
+    "name": "America's Next Top Hooker: Diego (Standard)",
+    "where": "Et blad i 1. etasje i brotårnet ved elva i South Vice Ave, Tequesta."
+   },
+   {
+    "name": "America's Next Top Hooker: Kalisha (Bronze)",
+    "where": "Oppå en sovepose på en liten leirplass ved Forest Mill Rd i Mount Kalaga National Park."
+   },
+   {
+    "name": "America's Next Top Hooker: Sapphire (Silver)",
+    "where": "I bagasjerommet på en bil knust av et steinras i MacAlister Gold Mine, Moreau."
+   },
+   {
+    "name": "Liberty City Penetrators: Alexander Avain (Bright Orange)",
+    "where": "Under utesofaen på balkongen i 2. etasje til leilighet 16 i blå og hvite leiligheter ved Harborside Ave og Huevo St, Ocean Beach."
+   },
+   {
+    "name": "Liberty City Penetrators: Demario Richardson (Bronze)",
+    "where": "Midterste hylle på sideveggen i den østligste containeren i SW 7th Ave, sør i Salton."
+   },
+   {
+    "name": "Liberty City Penetrators: Demario Richardson (Silver)",
+    "where": "Under en klappstol ved takdøra på et stort forretningsbygg i Thompson Ave, Ocean Beach."
+   },
+   {
+    "name": "Liberty City Penetrators: Lev Volkov (Bronze)",
+    "where": "Nest nederste hylle ved TV-en i fjerde leilighet i 3. etasje på Imperial Plaza i NW 9th Ave, La Perle."
+   },
+   {
+    "name": "Liberty City Penetrators: Lev Volkov (Gold)",
+    "where": "Under en klappstol på basketballbanen ved en villa i Delamore Dr, rett over for Leaf Links."
+   },
+   {
+    "name": "Liberty City Penetrators: Noah Marcus (Silver)",
+    "where": "I hjørnet av et utebord under et lysthus ved rundkjøringen inn til Lotus Two i Bayside Dr, Tequesta Retreat."
+   },
+   {
+    "name": "Liberty City Penetrators: Rion Yapa (Bright Orange)",
+    "where": "På en steinkant ved en stige og et lysthus på sørspissen av den østlige øya i Waning Sands."
+   },
+   {
+    "name": "Liberty City Penetrators: Rion Yapa (Navy Blue)",
+    "where": "Under en blå stol ved bakinngangen til Hawthorne Wing på St. Vitus Medical Center, Penmarch Isle."
+   },
+   {
+    "name": "Delights Dancers: Crystal (Standard)",
+    "where": "Under en stol på en steinbalkong over smuget ved East Royale St i Downtown."
+   },
+   {
+    "name": "Delights Dancers: Lance (Standard)",
+    "where": "På pulten inne i livredderstanden på sørstranda i Vice Beach."
+   },
+   {
+    "name": "Delights Dancers: Lucky (Standard)",
+    "where": "På kommoden ved senga i mobilhjemmet på hjørnet av Caldonia Blvd og NW 9th Ave, La Perle."
    }
   ],
   "meteoritter": [
@@ -2668,6 +3208,6 @@
   "meditasjon": "18 meditasjoner på 10 steder. 15 trengs for 100 %. Alle 18 gir troféet Positive Mental Attitude.",
   "waink": "108 totalt: 31 landemerker, 35 kuriositeter, 23 skulpturer, 4 Peewees-reklameskilt og 15 No Flusher-merker. Troféet «You WAiNKer!» og 100 % krever 100 av dem (PowerPyx). Skanningene som bare har «Område», er fra listene til PowerPyx uten nøyaktig sted.",
   "basket": "100 kurver. 90 trengs for 100 %. Alle 100 står i appen, men de fleste beskrivelsene kommer bare fra warppipes og er ikke bekreftet i spillet. PowerPyx har samme antall per county.",
-  "kort": "18 sett og 480 unike kort er riktig (PowerPyx, gta.wiki, games.gg). Hver fargevariant teller som eget kort. 3 sett gir «Don't Touch My Deck». 15 sett (minst 372 kort) kreves for 100 % og «A Long Road». Kortene låses opp etter «Gone Fishing» i kapittel 1. Duplikater finnes flere steder, men teller bare én gang."
+  "kort": "18 sett og 480 kort. Hver fargevariant teller som eget kort. Alle 480 står i appen, pluss 3 duplikater merket «Duplikat» som du kan hoppe over. 3 sett gir «Don't Touch My Deck». 15 sett (minst 372 kort) kreves for 100 % og «A Long Road». Kortene låses opp etter «Gone Fishing» i kapittel 1."
  }
 }

@@ -656,31 +656,40 @@ const handwritten: OptionalMission[] = [
         "question": "Shayna trekker pistol mot Raph",
         "options": [
           {
-            "label": "Snakk henne ned",
-            "result": "Anbefalt.",
+            "label": "Not worth it",
+            "result": "Hun senker pistolen. Raph dør likevel når gjengen kommer, men Shayna slipper å havne i fengsel igjen.",
             "best": true
           },
           {
-            "label": "Be henne skyte",
-            "result": "Ingen fordel nevnt."
+            "label": "He deserves it",
+            "result": "Shayna skyter Raph. Hva som skjer videre er ikke beskrevet i guidene."
           }
         ],
+        "tip": "Hold deg nær Shayna når hun begynner å krangle med Raph. Ta valget først og plyndre huset etterpå. Går du bort mens du samler ting, kan hun skyte Raph og vende seg mot deg (spillerrapport). Hun forsvinner da, men ingen kilde nevner andre følger.",
         "confidence": "middels"
       },
       {
-        "question": "Gjengen dukker opp",
+        "question": "Gjengen dukker opp (tre PTT Youngin$)",
         "options": [
           {
-            "label": "Snakk dem ned",
-            "result": "De forlater ca. $1 200 i dop. Shayna deler bagen med deg (ca. $5 000), og du kan plyndre huset for ca. $1 500.",
+            "label": "Skyt dem raskt med Focus",
+            "result": "Shayna lever. Du får din halvdel av bagen, ca. $5 000 i dop.",
             "best": true
           },
           {
-            "label": "Skyt alle tre",
-            "result": "Skuddveksling."
+            "label": "Snakk dem ned",
+            "result": "Shayna lever. De forlater ca. $1 200 i dop."
+          },
+          {
+            "label": "Nøl: Shayna tas som gissel → «Let it go»",
+            "result": "Shayna lever. Du får en kokainblokk verdt ca. $1 200–1 600."
+          },
+          {
+            "label": "Nøl: Shayna tas som gissel → «Stand ground»",
+            "result": "Shayna dør. Du får ca. $10 000 i dop (bare én kilde)."
           }
         ],
-        "tip": "Opptil ca. $6 500 totalt.",
+        "tip": "Byttet er varer du selger til en heler, ikke kontanter. Huset gir i tillegg ca. $1 100–1 500. Oppdraget gir ikke trofé og teller ikke mot 100 %, og ingen kilde nevner følger av at Shayna dør.",
         "confidence": "middels"
       }
     ],
