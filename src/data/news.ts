@@ -36,7 +36,7 @@ export const updates: Update[] = [
   {
     date: '2026-11-30',
     title: 'Shayna-oppdraget',
-    summary: 'Valgene i This Is a Free Call From... er rettet, og det er lagt inn et tips om å ikke gå fra Shayna mens hun krangler med Raph.',
+    summary: 'Valgene i This Is a Free Call From... er rettet, og det er lagt inn et tips om å ikke gå fra Shayna mens hun krangler med Raph. Oppdraget er flyttet til kapittel 3, der det kan dukke opp.',
     optional: { oppdatert: ['This Is a Free Call From...'] },
   },
   {

@@ -693,9 +693,9 @@ const handwritten: OptionalMission[] = [
         "confidence": "middels"
       }
     ],
-    chapter: '4',
+    chapter: '3',
     character: 'Lucia',
-    note: 'Hent Shayna. Bytt til Lucia og ta oppdraget med en gang timeglasset dukker opp.',
+    note: 'Hent Shayna. Kan dukke opp allerede i kapittel 3 (bekreftet av spiller), selv om noen guider sier kapittel 4 etter Lawyer Up. Sjekk telefonen når du spiller som Lucia, og ta oppdraget med en gang timeglasset dukker opp.',
     missable: true,
     hourglass: true,
     stops: [
