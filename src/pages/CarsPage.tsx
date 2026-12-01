@@ -69,6 +69,25 @@ export function CarsPage() {
       </section>
 
       <section className="mb-14">
+        <H2>Rask bil tidlig i kapittel 3</H2>
+        <div className="space-y-4 text-[17px] leading-relaxed text-ink-soft">
+          <p>
+            <a href={href('biler', 'truffade-thrax')} className="font-medium text-accent underline underline-offset-4">Truffade Thrax</a> er det beste
+            valget. Den er blant de raskeste bilene i spillet, har ingen tracker og kan registreres hos Pay 'n' Spray med en gang ($70 000). Du må
+            gjøre No Flusher-jakten i Vice Beach først.
+          </p>
+          <p>
+            <a href={href('biler', 'grotti-itali-rsx')} className="font-medium text-accent underline underline-offset-4">Grotti Itali RSX</a> er
+            raskest i de fleste rangeringene, men du trenger Key Cloner for å stjele den og må ha gjort ¡Dale Mamba! for å registrere den.
+          </p>
+          <p>
+            <a href={href('biler', 'maibatsu-97-penumbra-ff')} className="font-medium text-accent underline underline-offset-4">Maibatsu '97 Penumbra FF</a>{' '}
+            krever ingenting. Bare kjør til garasjen på Vespucci Island og ta den. Den er ingen superbil, men rask for å være så tidlig.
+          </p>
+        </div>
+      </section>
+
+      <section className="mb-14">
         <H2>Hvor mange biler kan du ha?</H2>
         <Facts
           rows={[

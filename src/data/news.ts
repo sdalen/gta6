@@ -34,6 +34,16 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-01',
+    title: 'Raske biler tidlig i kapittel 3',
+    summary: 'Ny oppføring for Grotti Itali RSX og et tips om hvilken rask bil du bør ta tidlig i kapittel 3. Tretten biler har fått nøyaktige kartpunkter fra GTABase, og Penumbra FF-punktet er flyttet fra Vice Beach til Vespucci Island.',
+    cars: {
+      ny: ['grotti-itali-rsx'],
+      oppdatert: ['truffade-thrax', 'maibatsu-97-penumbra-ff', 'grotti-status-rsx', 'grotti-dolce-vita-rsx', 'progen-honeycomb-emerus'],
+    },
+    other: [{ text: 'Eksklusive biler har fått en egen seksjon: «Rask bil tidlig i kapittel 3».', to: href('biler') }],
+  },
+  {
     date: '2026-11-30',
     title: 'Ubekreftet fence-glitch',
     summary: 'Ny glitch fra én video: bagene du legger utenfor fencen ligger der fortsatt etter at du har solgt. Ikke bekreftet.',

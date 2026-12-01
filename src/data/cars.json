@@ -246,6 +246,7 @@
     "Registrer den hos Pay 'n' Spray for $70 000."
    ],
    "tips": [
+    "Det beste valget hvis du vil ha en rask bil tidlig i kapittel 3. Den er blant de raskeste i spillet og trenger verken Key Cloner eller ¡Dale Mamba!.",
     "Bare noen få guider nevner denne bilen. Plasseringen er ikke bekreftet i alle kilder.",
     "Nærmeste garasjer er Atlantic Court Garage og Thompson Court Garage i Ocean Beach.",
     "Den er nok det beste Thrax-alternativet å beholde, fordi Randys Thrax skal leveres.",
@@ -400,7 +401,7 @@
    "spawn": "Fast plassering. Ingen tracker. Alarm går hvis du knuser ruta.",
    "missable": false,
    "deadline": null,
-   "when": "Kapittel 2 eller senere. Den er et godt valg for Moses' gratis registrering.",
+   "when": "Når som helst fra kapittel 2. Ingen oppdrag trengs, bare kjør dit. Ingen tracker, så Moses (gratis første gang) eller Pay 'n' Spray kan registrere den.",
    "steps": [
     "Gå inn via sidedøra og garasjen.",
     "Ikke knus ruta, så unngår du alarmen.",
@@ -408,7 +409,8 @@
    ],
    "tips": [
     "Ifølge KeenGamer hopper det en slange ut av bagasjerommet.",
-    "Turen fra Vice Beach til Port Gellhorn er lang. Kjør forsiktig."
+    "Turen fra Vice Beach til Port Gellhorn er lang. Kjør forsiktig.",
+    "GTABase-kartet plasserer den i en husgarasje på Vespucci Island, Rialto Islands. Kartpunktet er hentet derfra."
    ],
    "sources": [
     "https://leonidahub.org/en/news/gta-6-unique-cars-the-best-standout-vehicles-where-to-find-them-and-how-to-keep-them"
@@ -959,6 +961,41 @@
    "id": "progen-seaspray-emerus",
    "respawn": "ukjent",
    "respawnNote": "GTABase sier ikke om det er en enkeltbil eller om den kommer tilbake."
+  },
+  {
+   "name": "Grotti Itali RSX",
+   "class": "Superbil",
+   "rarity": "sjelden",
+   "value": "Ikke oppgitt. Randy vil også ha en (Randy's Wish List).",
+   "location": {
+    "place": "Rialto Islands",
+    "area": "Vice City",
+    "detail": "Svart og hvit Itali RSX i garasjen til en villa på Rialto Islands. Flere spillere har også sett den ved villaene på Starfish Island og ved Gellhorn International Raceway."
+   },
+   "spawn": "Står fast i villagarasjen ifølge GTABase. De andre stedene er tilfeldige spawns.",
+   "missable": false,
+   "deadline": null,
+   "when": "Du kan stjele den så snart du har Key Cloner (Clonin' Keys, Makin' GS i kapittel 3). For å beholde den må du først ha gjort ¡Dale Mamba! for Randy, fordi den har avansert (rød) tracker.",
+   "steps": [
+    "Gjør Clonin' Keys, Makin' GS slik at du får Key Cloner.",
+    "Gjør ¡Dale Mamba! (Mamba GT til Randy). Etter det kan Pay 'n' Spray registrere biler med rød tracker.",
+    "Kjør til villagarasjen på Rialto Islands og skann bilen med WAiNK.",
+    "Bruk Key Cloner og kjør ut. Hold farten oppe, ellers varsler trackeren politiet.",
+    "Rist av politiet og registrer den hos en Pay 'n' Spray."
+   ],
+   "tips": [
+    "Raskest i spillet i de fleste rangeringene, med ca. 217 km/t. Rockstar har ikke oppgitt offisielle tall.",
+    "Andre steder: villaene på Starfish Island (ved Coquette-en og Vitello-en), og ved Gellhorn International Raceway.",
+    "Varianter med egne oppføringer: Grotti Status RSX og Grotti Dolce Vita RSX."
+   ],
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtabase.com/vehicles/gta-6/itali-rsx",
+    "https://progameguides.com/gta/fastest-cars-in-gta-6-vehicle-top-speed/"
+   ],
+   "id": "grotti-itali-rsx",
+   "respawn": "respawner",
+   "respawnNote": "Den er sett flere steder, så den er ikke en enkeltbil."
   },
   {
    "name": "Grotti Status RSX",
