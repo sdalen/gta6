@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-01',
+    title: 'Kart over alle No Flusher-taggene',
+    summary: 'No Flusher (Andrew Node\'s Thrax) viser nå alle 15 taggene på kartet med nøyaktige punkter fra GTABase, i tillegg til NF HQ og villaen på Starfish Island.',
+    optional: { oppdatert: ["No Flusher (Andrew Node's Thrax)"] },
+  },
+  {
+    date: '2026-12-01',
     title: 'Raske biler tidlig i kapittel 3',
     summary: 'Ny oppføring for Grotti Itali RSX og et tips om hvilken rask bil du bør ta tidlig i kapittel 3. Tretten biler har fått nøyaktige kartpunkter fra GTABase, og Penumbra FF-punktet er flyttet fra Vice Beach til Vespucci Island.',
     cars: {
