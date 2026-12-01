@@ -8,10 +8,12 @@ import { InstallButton } from '../components/InstallButton'
 import { Checkbox, ProgressBar, SearchInput } from '../components/ui'
 import { nextDeadline } from '../data/reminders'
 import { countNew, latestUpdate } from '../data/news'
+import { ultimateBonuses } from '../data/ultimate'
 
 const latestCount = countNew(latestUpdate)
 
 const OPEN_KEY = 'gta6-gjennomgang-frist-apen'
+const UE_KEY = 'gta6-gjennomgang-ultimate-apen'
 
 const totalMissions = chapters.reduce((n, c) => n + c.missions.length, 0)
 const realCollectibles = collectibles.filter((c) => c.kind !== 'ran')
@@ -211,6 +213,8 @@ export function HomePage({ done, spoilers, onToggle }: Props) {
         </section>
       )}
 
+      <UltimateSection done={done} onToggle={onToggle} chapter={nextChapter ? Number(nextChapter.number) : 99} />
+
       <ul className="divide-y divide-line border-y border-line">
         {links.map((l) => (
           <li key={l.to}>
@@ -300,4 +304,96 @@ function SearchResults({ query, done, spoilers, onToggle }: Props & { query: str
 /** Gruppene i fristlisten, i den rekkefølgen de først dukker opp. */
 function kindsOf(items: { kind: string }[]) {
   return [...new Set(items.map((r) => r.kind))]
+}
+
+function UltimateSection({ done, onToggle, chapter }: { done: Set<string>; onToggle: (id: string) => void; chapter: number }) {
+  const [open, setOpen] = useState(() => {
+    try {
+      return localStorage.getItem(UE_KEY) === '1'
+    } catch {
+      return false
+    }
+  })
+  const toggle = () => {
+    const next = !open
+    setOpen(next)
+    try {
+      localStorage.setItem(UE_KEY, next ? '1' : '0')
+    } catch {
+      /* valgfritt */
+    }
+  }
+  const got = ultimateBonuses.filter((b) => done.has(`ue:${b.id}`)).length
+  const ready = ultimateBonuses.filter((b) => b.chapter <= chapter && !done.has(`ue:${b.id}`)).length
+
+  return (
+    <section className="mb-12 rounded-xl border border-line bg-surface">
+      <button type="button" onClick={toggle} aria-expanded={open} className="group flex w-full items-center gap-4 p-4 text-left sm:p-5">
+        <Icon name="star" className="size-5 shrink-0 text-accent" />
+        <span className="min-w-0 flex-1">
+          <span className="block text-xs font-medium uppercase tracking-[0.18em] text-accent">Ultimate Edition</span>
+          <span className="mt-0.5 block text-[15px] font-semibold text-ink">
+            Ekstrainnholdet ditt
+            <span className="font-normal text-muted">
+              {' '}
+              · {got} av {ultimateBonuses.length} hentet{ready > 0 ? ` · ${ready} klar nå` : ''}
+            </span>
+          </span>
+        </span>
+        <Icon name="right" className={`size-5 shrink-0 text-muted transition group-hover:text-ink ${open ? 'rotate-90' : ''}`} />
+      </button>
+      {open && (
+        <div className="px-4 pb-4 sm:px-5 sm:pb-5">
+          <p className="text-sm text-muted">
+            Ingenting må hentes med en knapp. Alt låses opp underveis i historien. Pausemenyen → Store viser hva du eier og når det låses opp.
+          </p>
+          <ul className="mt-4 divide-y divide-line border-y border-line">
+            {ultimateBonuses.map((b) => {
+              const key = `ue:${b.id}`
+              const checked = done.has(key)
+              const lost = !!b.missable && chapter > b.chapter && !checked
+              const body = (
+                <span className="min-w-0 flex-1">
+                  <span className="flex flex-wrap items-center gap-2">
+                    <span className={`text-[15px] font-medium ${checked ? 'text-muted line-through decoration-faint' : 'text-ink'}`}>{b.name}</span>
+                    <span className="rounded-full px-2 py-0.5 text-xs text-muted ring-1 ring-line">Kap. {b.chapter}</span>
+                    {!checked && b.chapter <= chapter && !lost && (
+                      <span className="rounded-full bg-accent/10 px-2 py-0.5 text-xs font-medium text-accent">Klar nå</span>
+                    )}
+                    {lost && <span className="rounded-full px-2 py-0.5 text-xs font-medium text-warn ring-1 ring-warn/40">Trolig tapt</span>}
+                  </span>
+                  <span className="mt-1 block text-sm leading-snug text-ink-soft">{b.what}</span>
+                  <span className="mt-0.5 block text-sm leading-snug text-muted">{b.where}</span>
+                  {b.missable && <span className="mt-0.5 block text-sm leading-snug text-warn">{b.missable}</span>}
+                </span>
+              )
+              return (
+                <li key={b.id} className={`flex items-start gap-3 ${checked ? 'opacity-70' : ''}`}>
+                  <button
+                    type="button"
+                    onClick={() => onToggle(key)}
+                    aria-label={checked ? `Merk ${b.name} som ikke hentet` : `Merk ${b.name} som hentet`}
+                    aria-pressed={checked}
+                    className="group -m-2 mt-1 p-2"
+                  >
+                    <Checkbox checked={checked} tone="green" />
+                  </button>
+                  {b.to ? (
+                    <a href={b.to} className="group flex min-w-0 flex-1 items-center gap-3 py-3">
+                      {body}
+                      <Icon name="right" className="size-4 shrink-0 text-faint transition group-hover:translate-x-0.5 group-hover:text-ink-soft" />
+                    </a>
+                  ) : (
+                    <button type="button" onClick={() => onToggle(key)} className="flex min-w-0 flex-1 py-3 text-left">
+                      {body}
+                    </button>
+                  )}
+                </li>
+              )
+            })}
+          </ul>
+        </div>
+      )}
+    </section>
+  )
 }

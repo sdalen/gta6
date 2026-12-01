@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-01',
+    title: 'Ultimate Edition på forsiden',
+    summary: 'Forsiden har fått en avkrysningsliste over alt ekstrainnholdet i Ultimate Edition: biler, båt, våpen, garasje, butikker og klær. Den viser hva som er klart i kapitlet du er i, og hva som trolig er tapt.',
+    other: [{ text: 'Se «Ultimate Edition» på forsiden.', to: href('') }],
+  },
+  {
+    date: '2026-12-01',
     title: 'Kart over Randys biler',
     summary: 'Alle 20 bilene på Randy\'s Wish List har fått kartpunkt fra GTABase. Randys egne markører er brukt der de finnes. Bilsidene for Thrax og bilene på Randys liste lenker nå til oppdraget.',
     optional: { oppdatert: ["Randy's Wish List"] },
