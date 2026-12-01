@@ -21,6 +21,8 @@ export interface Car {
   steps: string[]
   tips?: string[]
   sources?: string[]
+  /** Navnet på oppdraget (valgfritt/sideoppdrag) der bilen hentes eller leveres. */
+  mission?: string
 }
 
 export interface Garage {

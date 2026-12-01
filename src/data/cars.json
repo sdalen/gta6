@@ -264,7 +264,8 @@
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
    ],
    "id": "truffade-thrax",
-   "respawn": "en"
+   "respawn": "en",
+   "mission": "No Flusher (Andrew Node's Thrax)"
   },
   {
    "name": "Truffade Thrax (Boone Speedway-tilhenger)",
@@ -539,7 +540,8 @@
    ],
    "id": "pegassi-infernus",
    "respawn": "ukjent",
-   "respawnNote": "Guidene sier at den «alltid» står der, men ikke om det kommer en ny når du har tatt den."
+   "respawnNote": "Guidene sier at den «alltid» står der, men ikke om det kommer en ny når du har tatt den.",
+   "mission": "Randy's Wish List"
   },
   {
    "name": "Pegassi Vitello",
@@ -572,7 +574,8 @@
    ],
    "id": "pegassi-vitello",
    "respawn": "respawner",
-   "respawnNote": "Bilen i Randys oppdrag er fast. Vanlige Vitello-er dukker opp tilfeldig ved rike hus i Capri."
+   "respawnNote": "Bilen i Randys oppdrag er fast. Vanlige Vitello-er dukker opp tilfeldig ved rike hus i Capri.",
+   "mission": "Randy's Wish List"
   },
   {
    "name": "Bravado Gauntlet Hellfire",
@@ -607,7 +610,8 @@
    ],
    "id": "bravado-gauntlet-hellfire",
    "respawn": "ukjent",
-   "respawnNote": "Guidene sier at den «alltid» står der, men ikke om det kommer en ny når du har tatt den."
+   "respawnNote": "Guidene sier at den «alltid» står der, men ikke om det kommer en ny når du har tatt den.",
+   "mission": "Randy's Wish List"
   },
   {
    "name": "Pegassi Tempesta",
@@ -638,7 +642,8 @@
    ],
    "id": "pegassi-tempesta",
    "respawn": "ukjent",
-   "respawnNote": "Tilfeldig hendelse med bergingsbil. Ikke bekreftet om hendelsen kommer igjen."
+   "respawnNote": "Tilfeldig hendelse med bergingsbil. Ikke bekreftet om hendelsen kommer igjen.",
+   "mission": "Randy's Wish List"
   },
   {
    "name": "Declasse Mamba GT (Randy)",
@@ -670,7 +675,8 @@
     "https://gta6.house/library/activities/randys-wish-list"
    ],
    "id": "declasse-mamba-gt",
-   "respawn": "en"
+   "respawn": "en",
+   "mission": "¡Dale Mamba!"
   },
   {
    "name": "Moses' Emperor Sultan",
@@ -995,7 +1001,8 @@
    ],
    "id": "grotti-itali-rsx",
    "respawn": "respawner",
-   "respawnNote": "Den er sett flere steder, så den er ikke en enkeltbil."
+   "respawnNote": "Den er sett flere steder, så den er ikke en enkeltbil.",
+   "mission": "Randy's Wish List"
   },
   {
    "name": "Grotti Status RSX",

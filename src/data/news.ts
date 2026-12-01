@@ -35,6 +35,13 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-01',
+    title: 'Kart over Randys biler',
+    summary: 'Alle 20 bilene på Randy\'s Wish List har fått kartpunkt fra GTABase. Randys egne markører er brukt der de finnes. Bilsidene for Thrax og bilene på Randys liste lenker nå til oppdraget.',
+    optional: { oppdatert: ["Randy's Wish List"] },
+    cars: { oppdatert: ['truffade-thrax', 'pegassi-infernus', 'pegassi-vitello', 'bravado-gauntlet-hellfire', 'pegassi-tempesta', 'grotti-itali-rsx', 'declasse-mamba-gt'] },
+  },
+  {
+    date: '2026-12-01',
     title: 'Kart over alle No Flusher-taggene',
     summary: 'No Flusher (Andrew Node\'s Thrax) viser nå alle 15 taggene på kartet med nøyaktige punkter fra GTABase, i tillegg til NF HQ og villaen på Starfish Island.',
     optional: { oppdatert: ["No Flusher (Andrew Node's Thrax)"] },

@@ -9,6 +9,7 @@ import { Article, Callout, H2, MoreLinks, NewsBadge, PageHeader } from '../compo
 import { newsMark } from '../data/news'
 import { Bullets, Facts, Sources, Steps } from '../components/article'
 import { NotFound } from './NotFound'
+import { optionalSlug } from '../data/extras'
 
 function CarRow({ c }: { c: Car }) {
   return (
@@ -202,6 +203,14 @@ export function CarPage({ id }: { id: string }) {
           <section>
             <H2>Når bør du hente den?</H2>
             <p className="text-[17px] leading-relaxed text-ink-soft">{c.when}</p>
+            {c.mission && (
+              <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">
+                Oppdrag:{' '}
+                <a href={href('valgfritt', optionalSlug(c.mission))} className="font-medium text-accent underline underline-offset-4">
+                  {c.mission}
+                </a>
+              </p>
+            )}
           </section>
 
           <section>
