@@ -34,6 +34,12 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-04',
+    title: 'Riktige kartpunkter for Wyman-bilene',
+    summary: 'Alle delene til Wyman sine klassiske biler (Transgressor, Riata, Mamba GT, Reynolds Kit Car) og Deviant-en har fått nøyaktige kartpunkter fra GTABase. Før hadde for eksempel alle Transgressor-delene samme punkt midt i Port Gellhorn.',
+    updatedItems: { kjoretoy: [0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] },
+  },
+  {
     date: '2026-12-01',
     title: 'Ultimate Edition på forsiden',
     summary: 'Forsiden har fått en avkrysningsliste over alt ekstrainnholdet i Ultimate Edition: biler, båt, våpen, garasje, butikker og klær. Den viser hva som er klart i kapitlet du er i, og hva som trolig er tapt.',
