@@ -17,6 +17,7 @@ import { MoneySection } from './components/MoneySection'
 import { GlitchesPage, GlitchPage } from './pages/GlitchesPage'
 import { CarPage, CarsPage } from './pages/CarsPage'
 import { CarToolsPage } from './pages/CarToolsPage'
+import { WymanPage } from './pages/WymanPage'
 import { NewsPage } from './pages/NewsPage'
 
 const tabs: { section: string; label: string; icon: IconName; match: string[] }[] = [
@@ -24,7 +25,7 @@ const tabs: { section: string; label: string; icon: IconName; match: string[] }[
   { section: 'oppdrag', label: 'Oppdrag', icon: 'book', match: ['oppdrag', 'kapittel', 'valgfritt'] },
   { section: 'samle', label: 'Samle', icon: 'compass', match: ['samle', 'utfordringer', 'ran'] },
   { section: 'glitcher', label: 'Glitcher', icon: 'bug', match: ['glitcher'] },
-  { section: 'biler', label: 'Biler', icon: 'car', match: ['biler', 'bilverktoy'] },
+  { section: 'biler', label: 'Biler', icon: 'car', match: ['biler', 'bilverktoy', 'wyman'] },
   { section: 'penger', label: 'Penger', icon: 'coins', match: ['penger', 'tips'] },
 ]
 
@@ -112,6 +113,9 @@ export default function App() {
       break
     case 'bilverktoy':
       page = <CarToolsPage />
+      break
+    case 'wyman':
+      page = <WymanPage done={done} onToggle={toggle} />
       break
     case 'nytt':
       page = <NewsPage />

@@ -69,6 +69,14 @@ export function CarsPage() {
         )}
       </section>
 
+      <a href={href('wyman')} className="group mb-14 flex items-center justify-between gap-4 rounded-xl bg-surface p-5 ring-1 ring-line transition hover:ring-frame">
+        <span>
+          <span className="block text-xs uppercase tracking-[0.18em] text-muted">Ultimate Edition</span>
+          <span className="mt-1 block text-lg font-medium text-ink">Wyman: oppdrag og alle vrakdelene på ett kart</span>
+        </span>
+        <Icon name="right" className="size-5 text-accent transition group-hover:translate-x-0.5" />
+      </a>
+
       <section className="mb-14">
         <H2>Rask bil tidlig i kapittel 3</H2>
         <div className="space-y-4 text-[17px] leading-relaxed text-ink-soft">

@@ -55,15 +55,15 @@ export const ultimateBonuses: UltimateBonus[] = [
     chapter: 2,
     what: 'Buggy og en garasje i Watson Bay med våpenskap og plass til tyvegods.',
     where: 'Etter at Wyman inviterer Lucia til Thrillbilly Mud Club og du har kjørt et Dirt Track Race. Kartindeks → Exploration.',
-    to: href('biler', '67-vapid-dominator-buggy'),
+    to: href('wyman'),
   },
   {
     id: 'classic-cars',
     name: "Wyman's Classic Car Collection",
     chapter: 2,
-    what: "Fire klassiske biler: '72 Deviant, '64 Mamba GT, '70 Riata og '67 Transgressor.",
+    what: "Fem klassiske biler: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car og '72 Deviant.",
     where: 'Wyman sender WhatUp-melding etter buggyen. Skann skrapdeler rundt i Leonida.',
-    to: href('biler', 'wyman-s-classic-car-collection'),
+    to: href('wyman'),
   },
   {
     id: 'butikker',

@@ -64,6 +64,7 @@ export function HomePage({ done, spoilers, onToggle }: Props) {
     { to: href('ran'), icon: 'lock', title: 'Ran', sub: `${robbed} av ${totalRobberies} ranet · butikker, banker, gjenger` },
     { to: href('glitcher'), icon: 'bug', title: 'Pengeglitcher', sub: 'Kjente glitcher med kart, steg for steg' },
     { to: href('biler'), icon: 'car', title: 'Eksklusive biler', sub: 'Sjeldne biler og hvordan du beholder dem' },
+    { to: href('wyman'), icon: 'car', title: 'Wyman', sub: 'Oppdragene og alle vrakdelene på ett kart (Ultimate Edition)' },
     { to: href('penger'), icon: 'coins', title: 'Pengestrategi', sub: 'Hvordan tjene mest, kapittel for kapittel' },
     { to: href('tips'), icon: 'bulb', title: 'Før du begynner', sub: 'Ting du ikke kan gjøre om senere' },
   ]

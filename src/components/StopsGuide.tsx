@@ -8,17 +8,20 @@ import { Checkbox } from './ui'
 export function StopsGuide({
   stops,
   progressKey,
+  keys,
   done,
   onToggle,
 }: {
   stops: Stop[]
   /** Prefiks for avhuking av hvert stopp, f.eks. «stopp:Savnede personer». */
   progressKey?: string
+  /** Egne avhukingsnøkler per stopp (samme rekkefølge), f.eks. samleobjekt-nøkler. Overstyrer progressKey. */
+  keys?: string[]
   done?: Set<string>
   onToggle?: (id: string) => void
 }) {
-  const keyOf = (n: number) => `${progressKey}:${n - 1}`
-  const canTick = !!(progressKey && done && onToggle)
+  const keyOf = (n: number) => keys?.[n - 1] ?? `${progressKey}:${n - 1}`
+  const canTick = !!((progressKey || keys) && done && onToggle)
   const ticked = canTick ? stops.filter((_, i) => done!.has(keyOf(i + 1))).length : 0
   const placed = stops.map((s, i) => ({ ...s, n: i + 1 })).filter((s) => s.loc)
   const [active, setActive] = useState(placed[0]?.n ?? 1)
