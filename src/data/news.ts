@@ -34,6 +34,21 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-06',
+    title: 'Kart for Mamba GT, Thrax og alle bilene du skal finne',
+    summary: '¡Dale Mamba!, Mansion Thrax, Delivery Day og Collect the Tempesta har fått kart. Bilene Moses vil ha har fått markørene hans fra GTABase i stedet for anslåtte punkter. Over 20 bilsider har fått nøyaktige kartpunkter, og Randys liste bruker hans egne markører for Itali RSX og Growler.',
+    optional: { oppdatert: ['¡Dale Mamba!', 'Mansion Thrax', 'Delivery Day', 'Collect the Tempesta', 'Bilene Moses vil ha', "Randy's Wish List"] },
+    cars: {
+      oppdatert: [
+        'pegassi-infernus', 'pegassi-vitello', 'bravado-gauntlet-hellfire', 'pegassi-tempesta', 'declasse-mamba-gt', 'truffade-thrax-boone',
+        'progen-purple-drank-emerus', 'progen-royal-ruby-emerus', 'bravado-devil-s-rope-gauntlet', 'canis-black-moth-kamacho',
+        'declasse-ghosts-exposed-parkland', 'vapid-32-hustler', '95-grotti-cheetah', 'wyman-s-classic-car-collection', '55-vapid-stanier',
+        'progen-black-widow-emerus', 'progen-seaspray-emerus', 'piccia-dragon-gate-furia', 'cuban-hermes', 'driveshaft-gauntlet',
+        'drifter-elegy', 'love-fist-youga', 'bourbon-windsor', 'vapid-brimstone-golfer',
+      ],
+    },
+  },
+  {
     date: '2026-12-04',
     title: 'Egen side for Wyman',
     summary: 'Ny side med alle oppdragene Wyman er med i og alle stedene for Ultimate Edition-bilene hans på ett kart: motellet, Mud Club, Paradise Garage, de 15 vrakdelene og skraphandelen. Avhukingen deles med Spesielle kjøretøy.',

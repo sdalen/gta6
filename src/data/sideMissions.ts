@@ -801,16 +801,16 @@ export const sideMissions: OptionalMission[] = [
       { title: 'Buckingham Windsor Drop', text: 'Står tilfeldig utenfor villaene i den rike delen av Capri. Én guide: Starfish Island, ved siden av Vitello-en. GTABase: i den første garasjen på høyre side på Starfish Island.', loc: { x: 610, y: 399, z: 5, precision: 'landemerke', place: 'Starfish Island', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Ocelot Jugular', text: 'To guider: utenfor BITE-butikken på Atlantic Avenue, nord i Ocean Beach. En annen: bevoktet villagarasje i Belville. Fast spawn-punkt på GTABase-kartet.', loc: { x: -1399, y: 3049, z: 5, precision: 'landemerke', place: 'Belville', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Buckingham Jubilee', text: 'Ingen fast plass. Én guide: villa på Rialto Islands. GTABase: inne hos bilforhandleren.', loc: { x: -565, y: 1464, z: 5, precision: 'landemerke', place: 'Bilforhandler', note: 'punktet er hentet fra GTABase-kartet' } },
-      { title: 'Grotti Itali RSX', text: 'Villagarasje på Vespucci Island, Rialto Islands. Guidene er enige. GTABase: svart og hvit RSX i villagarasjen.', loc: { x: 468, y: 1446, z: 5, precision: 'landemerke', place: 'Rialto Islands', note: 'punktet er hentet fra GTABase-kartet' } },
+      { title: 'Grotti Itali RSX', text: 'Randys egen markør på GTABase-kartet: parkert foran nattklubben Nine1Nine, på andre siden av hovedveien. Det står også en fast RSX i en villagarasje på Rialto Islands (se bilsiden).', loc: { x: -642, y: 470, z: 5, precision: 'landemerke', place: 'Foran Nine1Nine, Vice City', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Benefactor Dubsta', text: 'Ingen fast plass. Én guide: ved veien langs stranden i Vice City. Randys egen markør på GTABase-kartet. På parkeringsplassen.', loc: { x: 1846, y: -390, z: 5, precision: 'landemerke', place: 'Ocean Beach', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Gallivanter Baller ST-D', text: 'Ingen fast plass. Én guide: villagarasje på Starfish Island. GTABase: i den andre garasjen på høyre side på Starfish Island.', loc: { x: 594, y: 393, z: 5, precision: 'landemerke', place: 'Starfish Island', note: 'punktet er hentet fra GTABase-kartet' } },
-      { title: 'Pfister Growler', text: 'Guidene er uenige: parkeringshuset i Fig Street, Ocean Beach, rundt kl. 17, Marlin Motors i Southside, eller kjørende i Capri. Fast spawn-punkt på GTABase-kartet.', loc: { x: -1650, y: -1757, z: 5, precision: 'landemerke', place: 'Salton', note: 'punktet er hentet fra GTABase-kartet' } },
+      { title: 'Pfister Growler', text: 'Guidene er uenige: parkeringshuset i Fig Street, Ocean Beach, rundt kl. 17, Marlin Motors i Southside, eller kjørende i Capri. Randys egen markør på GTABase-kartet: foran bilforhandleren.', loc: { x: -1652, y: -1752, z: 5, precision: 'landemerke', place: 'Foran bilforhandleren, Salton', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Invetero Coquette D10', text: 'Bare på listen i noen guider. Én guide: Waxman Island, markert på kartet. Randys egen markør på GTABase-kartet.', loc: { x: 110, y: 332, z: 5, precision: 'landemerke', place: 'Little Havana', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Pfister Neon', text: 'Bare på listen i noen guider. Langs stranden i Vice City om kvelden, eller i den rike delen av Capri. GTABase: oransje Neon i oppkjørselen til huset.', loc: { x: -7053, y: 610, z: 5, precision: 'landemerke', place: 'Capri', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Grotti Carbonizzare', text: 'Bare på listen i noen guider. Parkeringsplasser nord i Capri, men ikke alltid. GTABase: trenger Key Cloner.', loc: { x: -1994, y: -5651, z: 5, precision: 'landemerke', place: 'Key Lento', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Ubermacht Cypher', text: 'Bare på listen i noen guider. Utenfor Cirque de Cuisine i Ocean Beach, eller hos Ubermacht-forhandleren i Southside. GTABase: Cypher med banelakk. Det er ikke sikkert Randy godtar denne varianten.', loc: { x: -6413, y: 2596, z: 5, precision: 'landemerke', place: 'Port Gellhorn', note: 'punktet er hentet fra GTABase-kartet' } },
     ],
-    location: { x: -1800, y: 600, z: 3, precision: 'område', place: 'Leonida Auto World, Balsero', note: 'bilforhandleren er ikke kartlagt, så punktet er anslått midt i Balsero' },
+    location: { x: -2634, y: 855, z: 5, precision: 'landemerke', place: 'Leonida Auto World, Balsero', note: 'punktet er hentet fra GTABase-kartet' },
   },
   {
     name: 'Take Out Kitty Litter',
@@ -1050,6 +1050,10 @@ export const sideMissions: OptionalMission[] = [
       'Ta Mamba GT-en i oppkjørselen og lever den hos Leonida Auto World.',
       'Belønning: $12 110 pluss bonus for god stand. Etterpå kan Pay \'n\' Spray registrere og selge biler med avansert tracker.',
     ],
+    stops: [
+      { title: 'Herskapshuset i Leaf Links', text: 'Voktet herskapshus på Delamore Drive, mot andre hull på golfbanen. Ring Randy ved Leaf Links. Nøkkelen ligger i det røde brettet bak sofaen, og Mamba GT-en står i oppkjørselen.', loc: { x: 560, y: 2700, z: 3, precision: 'område', place: 'Delamore Drive, Leaf Links', note: 'herskapshuset er ikke kartlagt, så punktet viser bare området' } },
+      { title: 'Lever hos Randy', text: 'Kjør Mamba GT-en til Leonida Auto World i Balsero.', loc: { x: -2634, y: 855, z: 5, precision: 'landemerke', place: 'Leonida Auto World, Balsero', note: 'punktet er hentet fra GTABase-kartet' } },
+    ],
   },
   {
     name: 'Mansion Thrax',
@@ -1060,6 +1064,11 @@ export const sideMissions: OptionalMission[] = [
       'Thrax-en står i klubbområdet vest på øya, ved buen med SPA SPLENDIDO.',
       'Stjel bilen og lever den i garasjen som er merket på kartet.',
       'Belønning: $31 510.',
+    ],
+    stops: [
+      { title: 'Fergen på Waxman Island', text: 'Dalton Island har ingen bro. Ta fergen herfra, eller kom med båt eller helikopter.', loc: { x: 668, y: 12, z: 5, precision: 'landemerke', place: 'Fergeleiet på Waxman Island', note: 'punktet er hentet fra GTABase-kartet' } },
+      { title: 'Fergeleiet på Dalton Island', text: 'Fergen legger til nord på øya.', loc: { x: 1826, y: -921, z: 5, precision: 'landemerke', place: 'Dalton Island Ferry Terminal', note: 'punktet er hentet fra GTABase-kartet' } },
+      { title: 'Thrax-en ved Dalton Island Club', text: 'Ring Randy ved klubben. Thrax-en står på parkeringen ved klubbhuset, ved buen med SPA SPLENDIDO og golfbilene. Lever den i garasjen som er merket på kartet.', loc: { x: 1620, y: -1260, z: 3, precision: 'område', place: 'Dalton Island Club', note: 'klubben er ikke kartlagt, så punktet viser vestsiden av øya ved marinaen' } },
     ],
   },
   {
@@ -1073,6 +1082,9 @@ export const sideMissions: OptionalMission[] = [
       'Randy kjører videre til havnen.',
       'Belønning: $25 000 og troféet Supply & Demand.',
     ],
+    stops: [
+      { title: 'Møt Randy', text: 'Bilbutikken Leonida Auto World i Balsero.', loc: { x: -2634, y: 855, z: 5, precision: 'landemerke', place: 'Leonida Auto World, Balsero', note: 'punktet er hentet fra GTABase-kartet' } },
+    ],
   },
   {
     name: 'Collect the Tempesta',
@@ -1082,6 +1094,9 @@ export const sideMissions: OptionalMission[] = [
       'Gå til den merkede garasjen i Balsero.',
       'Ta Tempesta-en til Raul, bilen fra Meet the Heders. Da er oppdraget ferdig.',
       'Belønning: bilen og garasjen Domestic Timbers med én plass. Bilen kan selges for ca. $27 150 eller registreres for $11 600.',
+    ],
+    stops: [
+      { title: 'Domestic Timbers', text: 'Garasjen du får av Randy. Tempesta-en står inne. Kjør den til Raul, så står den her som ombygd Raul\'s Tempesta etterpå.', loc: { x: -1816, y: 442, z: 5, precision: 'landemerke', place: 'Domestic Timbers, Balsero', note: 'punktet er hentet fra GTABase-kartet' } },
     ],
   },
   {

@@ -714,9 +714,9 @@
    "rarity": "unik",
    "value": "Ikke oppgitt",
    "location": {
-    "place": "Ukjent",
-    "area": "Ukjent",
-    "detail": "Belønning i avslutningen av Dubious Provenance (Benedict Halifax)."
+    "place": "Lagerboden til Halifax",
+    "area": "Ambrosia",
+    "detail": "Belønning i avslutningen av Dubious Provenance (Benedict Halifax). Bilen dukker opp i lagerboden hans."
    },
    "spawn": "Kapittel 3. Gi Halifax statuen, finn ham på motellet og gi ham en sjanse til. Spar ham i finalen.",
    "missable": true,

@@ -356,36 +356,37 @@ const handwritten: OptionalMission[] = [
       {
         title: "1. '82 Canis Crawler (Daily Driver)",
         text: 'Hovedoppdrag, spilles som Lucia. Står i det gamle Trader\'s Union-verkstedet i Gellhorn Ave i Port Gellhorn, bak en låst port og under reparasjon. Det henger folk rundt der. Hopp over gjerdet, ta dem du må, og kjør ut. Ca. $1 250.',
+        loc: { x: -6342, y: 4498, z: 5, precision: 'landemerke', place: 'Gellhorn Ave, Port Gellhorn', note: 'punktet er Moses-markøren på GTABase-kartet' },
       },
       {
         title: '2. Declasse Yosemite 1500',
         text: 'Bastion St, sørvest i Port Gellhorn. En bergingsbil holder på å taue den bort fra en innkjørsel. Er innkjørselen tom, let langs gata etter bergingsbilen. Parker foran den, slå ned sjåføren og trykk på knappen bak på bergingsbilen for å slippe Yosemite-en ned. Kommer du for sent, kjører han, og du må jage ham. Ca. $1 850.',
-        loc: { x: -6600, y: 3000, z: 3, precision: 'område', place: 'Bastion St, sørvest i Port Gellhorn', note: 'gatenavnet finnes ikke i kartdataene, så punktet er anslått' },
+        loc: { x: -6858, y: 3766, z: 5, precision: 'landemerke', place: 'Bastion St, sørvest i Port Gellhorn', note: 'punktet er Moses-markøren på GTABase-kartet' },
       },
       {
         title: '3. Karin Futo',
         text: 'Postlageret sør på kaia på Draper Island, bak rulleporten. Det er vakter innenfor gjerdene. Parker før vaktbommene og hopp over gjerdet til venstre, ned på jernbanesporet. Gå til nordvestsiden av bygget og inn kontordøren (de andre dørene er låst). Slå ned eller snik deg forbi arbeideren inne, og åpne rulleporten med knappen ved siden av. Ca. $1 500.',
-        loc: { x: -7013, y: 4698, z: 3, precision: 'område', place: 'Draper Island', note: 'postlageret er ikke kartlagt. Det ligger i sørkanten av kaia' },
+        loc: { x: -7669, y: 4679, z: 5, precision: 'landemerke', place: 'Draper Island', note: 'punktet er Moses-markøren på GTABase-kartet' },
       },
       {
         title: '4. Annis Hellion',
         text: 'Bungalowen midt i søkeområdet i Orchard Ave, rett sør for Moses. Bilen står i innkjørselen. Det er en hund der, men ingen vakter. Lek med hunden eller hysj på den, så slutter den å bjeffe. Den enkleste bilen. Ca. $1 400.',
-        loc: { x: -6450, y: 3170, z: 3, precision: 'område', place: 'Orchard Ave, sør for Watkins Auto Parts', note: 'gatenavnet finnes ikke i kartdataene, så punktet er anslått' },
+        loc: { x: -6501, y: 2852, z: 5, precision: 'landemerke', place: 'Orchard Ave, sør for Watkins Auto Parts', note: 'punktet er Moses-markøren på GTABase-kartet' },
       },
       {
         title: '5. BF Bandito',
         text: 'Grusveien nordøst i Buckskin-sumpen, sørøst for Port Gellhorn. En gjeng kjører rundt i terrengbiler. Den sølvfargede er målet, skann den med WAiNK så den vises på minikartet. Snakk med eller true sjåføren ut, og hopp inn. Den har bare ett sete, så send partneren bort først. Kompisene hans jager deg og skyter. Ca. $3 350.',
-        loc: { x: -4100, y: 1000, z: 2, precision: 'område', place: 'Buckskin, Kelly County', note: 'guidene oppgir bare området, så kjør rundt og se etter gjengen' },
+        loc: { x: -3512, y: 1786, z: 5, precision: 'landemerke', place: 'Buckskin, Kelly County', note: 'punktet er Moses-markøren på GTABase-kartet' },
       },
       {
         title: '6. Declasse Vamos',
         text: 'Huset i Rockledge Rd øst for Grayson, Lummox County. Bilen står i garasjen øst for huset. Koden til sidedøren er 2727 (den står på skilt inne i tilhengeren). Døren kan ikke brytes opp. Garasjeporten åpnes med knappen til høyre. Lokale skyter mot tilhengeren og mot deg hvis de ser deg, og de kan prøve å sperre veien tilbake. Ca. $4 200. Safen i huset har samme kode.',
-        loc: { x: -3536, y: 7046, z: 2, precision: 'område', place: 'Grayson, Lummox County', note: 'Grayson er ikke kartlagt, så punktet viser bare området' },
+        loc: { x: -5069, y: 7066, z: 5, precision: 'landemerke', place: 'Grayson, Lummox County', note: 'punktet er Moses-markøren på GTABase-kartet' },
       },
       {
         title: '7. Western Nightblade',
         text: 'Klubbhuset til Final Chapter MC i Birch St, Ambrosia. Den oransje motorsykkelen står i underetasjen i den midterste hallen. Den vanskeligste: de skyter med en gang de ser deg, og mange kommer fra plattformen oppe og rommene langs bakveggen. Ta på skuddsikker vest og ha et langt våpen. Kom fra nord og klatre over gjerdet via den grønne containeren, eller ta stigen ved hovedporten opp på taket og hopp ned gjennom den knuste glassruten. Åpne porten før du kjører ut. Ca. $6 300 til $6 500.',
-        loc: { x: -2750, y: 4300, z: 3, precision: 'område', place: 'Ambrosia', note: 'klubbhuset er ikke kartlagt, så punktet viser bare Ambrosia' },
+        loc: { x: -3028, y: 3959, z: 5, precision: 'landemerke', place: 'Ambrosia', note: 'punktet er Moses-markøren på GTABase-kartet' },
       },
       {
         title: 'Gaven: Sultan fra Moses',
