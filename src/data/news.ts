@@ -36,7 +36,7 @@ export const updates: Update[] = [
   {
     date: '2026-12-06',
     title: 'Kart for Mamba GT, Thrax og alle bilene du skal finne',
-    summary: '¡Dale Mamba!, Mansion Thrax, Delivery Day og Collect the Tempesta har fått kart. Bilene Moses vil ha har fått markørene hans fra GTABase i stedet for anslåtte punkter. Over 20 bilsider har fått nøyaktige kartpunkter, og Randys liste bruker hans egne markører for Itali RSX og Growler.',
+    summary: '¡Dale Mamba!, Mansion Thrax, Delivery Day og Collect the Tempesta har fått kart. Bilene Moses vil ha har fått markørene hans fra GTABase i stedet for anslåtte punkter. Mansion Thrax viser også Bayside Drive Garage i Salton, der Thrax-en skal leveres. Over 20 bilsider har fått nøyaktige kartpunkter, og Randys liste bruker hans egne markører for Itali RSX og Growler.',
     optional: { oppdatert: ['¡Dale Mamba!', 'Mansion Thrax', 'Delivery Day', 'Collect the Tempesta', 'Bilene Moses vil ha', "Randy's Wish List"] },
     cars: {
       oppdatert: [

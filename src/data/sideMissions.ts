@@ -1062,13 +1062,14 @@ export const sideMissions: OptionalMission[] = [
     steps: [
       'Ta fergen fra nordsiden over til Dalton Island.',
       'Thrax-en står i klubbområdet vest på øya, ved buen med SPA SPLENDIDO.',
-      'Stjel bilen og lever den i garasjen som er merket på kartet.',
+      'Stjel bilen, ta fergen tilbake og lever den i Bayside Drive Garage i Salton, en rad med rulleporter ved motorveien.',
       'Belønning: $31 510.',
     ],
     stops: [
       { title: 'Fergen på Waxman Island', text: 'Dalton Island har ingen bro. Ta fergen herfra, eller kom med båt eller helikopter.', loc: { x: 668, y: 12, z: 5, precision: 'landemerke', place: 'Fergeleiet på Waxman Island', note: 'punktet er hentet fra GTABase-kartet' } },
       { title: 'Fergeleiet på Dalton Island', text: 'Fergen legger til nord på øya.', loc: { x: 1826, y: -921, z: 5, precision: 'landemerke', place: 'Dalton Island Ferry Terminal', note: 'punktet er hentet fra GTABase-kartet' } },
-      { title: 'Thrax-en ved Dalton Island Club', text: 'Ring Randy ved klubben. Thrax-en står på parkeringen ved klubbhuset, ved buen med SPA SPLENDIDO og golfbilene. Lever den i garasjen som er merket på kartet.', loc: { x: 1620, y: -1260, z: 3, precision: 'område', place: 'Dalton Island Club', note: 'klubben er ikke kartlagt, så punktet viser vestsiden av øya ved marinaen' } },
+      { title: 'Thrax-en ved Dalton Island Club', text: 'Ring Randy ved klubben. Thrax-en står på parkeringen ved klubbhuset, ved buen med SPA SPLENDIDO og golfbilene. Kjør tilbake til fergen nord på øya og ta den over.', loc: { x: 1620, y: -1260, z: 3, precision: 'område', place: 'Dalton Island Club', note: 'klubben er ikke kartlagt, så punktet viser vestsiden av øya ved marinaen' } },
+      { title: 'Bayside Drive Garage', text: 'Leveringen er en rad med rulleporter i et bakgårdsområde ved motorveien i Salton, ca. 2,2 km fra fergeleiet på Waxman Island. Har vaktene sett deg, venter politiet ved fergen, så rist dem av først. Kjør inn i den åpne porten ytterst i raden.', loc: { x: -1338, y: -836, z: 4, precision: 'område', place: 'Bayside Drive, Salton', note: 'garasjen er ikke på GTABase-kartet. Punktet er bussholdeplassen Bayside Dr, og avstanden stemmer med kartbildet fra PowerPyx' } },
     ],
   },
   {
