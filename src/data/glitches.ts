@@ -2,7 +2,7 @@ import data from './glitches.json'
 
 /**
  * Pengeglitcher og utnyttelser. Satt sammen fra flere guider og Reddit 24. nov. 2026, rett etter første oppdatering
- * (01.002.002). Rockstar kan fjerne glitcher i nye oppdateringer, så status kan endre seg.
+ * (01.002.002). Status sjekket mot 1.003.001 (8. des. 2026). Rockstar kan fjerne glitcher i nye oppdateringer, så status kan endre seg.
  */
 export interface Glitch {
   id: string

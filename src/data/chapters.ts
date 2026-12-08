@@ -1112,7 +1112,7 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         summary: 'Bankranet med gjengen til Raul. Kapittel 3 avsluttes her.',
         tip: 'Fyll opp med ammunisjon og rustning, og velg et våpen du treffer godt med på mellomdistanse. Med alle tre ladningene har du i underkant av 11 minutter. Ta bunkene i midten av hvelvet først.',
-        warning: 'Lagre manuelt i en egen lagringsplass før du starter ranet. Hovedoppdrag kan ikke spilles på nytt. Velger du «Hang Out» etterpå, kan du kjøre fritt til du går inn i Bayside-leiligheten. Da starter kapittel 4, og leiligheten er borte.',
+        warning: 'Lagre manuelt i en egen lagringsplass før du starter ranet. Hovedoppdrag kan ikke spilles på nytt. Velger du «Hang Out» etterpå, kan du kjøre fritt til du går inn i Bayside-leiligheten. Da starter kapittel 4, og leiligheten er borte. Kjent feil før 1.003.001 (8. des.): sprengstoffbagene kunne forsvinne fra varebilen hvis du døde underveis. Oppdateringen retter dette, så sjekk at spillet er oppdatert.',
         tag: 'Ran',
       },
     ],
@@ -1288,6 +1288,7 @@ export const chapters: Chapter[] = [
         name: 'Power Play',
         character: 'Lucia',
         summary: 'Lucia besøker Kordell, mens Jason sniker seg inn og fotograferer ranplanene til gjengen.',
+        warning: 'Kjent feil før 1.003.001 (8. des.): noen satt fast fordi de ikke fikk fotografert tingene eller snudd tavla. Oppdateringen retter dette, så sjekk at spillet er oppdatert og lagre manuelt før du starter.',
         tag: 'VCIA',
       },
       {
@@ -1348,6 +1349,7 @@ export const chapters: Chapter[] = [
         name: 'Fully Catered',
         character: 'Begge',
         summary: 'Stjel cateringbilen.',
+        warning: 'Kjent feil før 1.003.001 (8. des.): oppdraget kunne stå to ganger i oppdragslisten og krasje spillet når du fullførte det. 1.003.000 ga bare en omvei via omstart, men 1.003.001 retter feilen. Sjekk at spillet er oppdatert og lagre manuelt før du starter.',
         tag: 'VCIA',
       },
       {

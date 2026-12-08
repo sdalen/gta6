@@ -35,6 +35,15 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-08',
+    title: 'Oppdatering 1.003.001 er ute',
+    summary: 'Rockstar slapp 1.003.001 (PS5) / 1.0.3.1 (Xbox) 8. desember. Den retter feil i Fully Catered, Power Play og The Cartel Heist og gjør autolagringen mer stabil. Patch-notatene nevner ingen pengeglitcher, og Stash Bag-glitchen virket etter forrige oppdatering. Ingen har testet glitchene etter denne ennå.',
+    missions: { oppdatert: ['fully-catered', 'power-play', 'the-cartel-heist'] },
+    other: [
+      { text: 'Glitch-siden viser nå status etter 1.003.001.', to: href('glitcher') },
+    ],
+  },
+  {
+    date: '2026-12-08',
     title: 'Garasjene på Y Hotel og Domestic Timbers er avklart',
     summary: 'Y Hotel (rom 701) har ingen egen garasje. De gamle bilene dine flyttes til Thompson Court Garage. Domestic Timbers ligger i Balsero og har plass til én bil.',
     other: [
