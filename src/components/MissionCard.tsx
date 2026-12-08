@@ -7,6 +7,8 @@ import { Icon } from './Icon'
 import { ChoiceBox } from './ChoiceBox'
 import { optionalSlug } from '../data/extras'
 import { href } from '../hooks/useRoute'
+import { getLocation } from '../data/mapLocations'
+import { MapCrop } from './MapCrop'
 
 const charDot: Record<Character, string> = {
   Lucia: 'bg-pink-400',
@@ -80,6 +82,7 @@ export function MissionCard({ mission, index, done, spoilers, onToggle, progress
   const reminders = remindersFor(mission.id)
   const during = duringFor(mission.id)
   const unlocks = unlockedBy(mission.id)
+  const start = getLocation(`oppdrag:${mission.id}`)
   const chain = chainFor(mission.id)
   return (
     <li id={mission.id} className={`scroll-mt-24 ${open ? 'bg-surface/60 pb-6' : ''}`}>
@@ -179,6 +182,13 @@ export function MissionCard({ mission, index, done, spoilers, onToggle, progress
               </>
             ) : (
               <p className="text-sm text-faint">Handlingen er skjult</p>
+            )}
+
+            {start && (
+              <div>
+                <h4 className="mb-2 text-xs uppercase tracking-[0.18em] text-muted">Her starter oppdraget</h4>
+                <MapCrop loc={start} />
+              </div>
             )}
 
             {unlocks.map((o) => (

@@ -37,7 +37,7 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
     {
       label: 'Spar $5 000 i Family Savings',
       detail:
-        'Anbefalt. Sparemålet på $5 000 hever grensen på brukskontoen til $15 000. Etter Tourist Trap starter Lucia på $0, mens Jason beholder BuckMe-saldoen opp til $10 000, så sett pengene inn på Jason.',
+        'Viktig. Bare Family Savings (inntil $5 000) blir med til kapittel 2. Kontanter, BuckMe-brukskontoen og penger du selv har lagt i gjemmestedet under gulvet forsvinner. Sparemålet hever også grensen på brukskontoen til $15 000.',
     },
     {
       label: 'Kjør rundt på Key Lento',
@@ -65,15 +65,53 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
   ],
   'the-cartel-heist': [
     { label: 'Selg stjålne ting', detail: 'Noen av kjøperne av tyvegods forsvinner for godt etter dette oppdraget.' },
-    { label: 'Sett inn alle kontanter og lagre', detail: 'Kontanter du har på deg kan du miste. Sett alt i banken og lagre manuelt i en ny lagringsplass.' },
+    { label: 'Lag en ekstra lagring i spillet', detail: 'Hovedoppdrag kan ikke spilles på nytt. Lagre manuelt i en ny lagringsplass før du starter ranet.' },
+    { label: 'Stjel bilene utenfor Y Hotel', detail: 'De dyre bilene utenfor Y Hotel i Vice Beach byttes ut når hotellet blir det nye tilholdsstedet i kapittel 4. Bare én kilde.' },
   ],
   'vcia-takedown': [
     { label: 'Fullfør sidejobber med timeglass', detail: 'Jobber med timeglass-ikon på kartet forsvinner hvis du venter. Ta dem før VCIA Takedown.' },
     { label: 'Lag en ekstra lagring i spillet', detail: 'Lagre manuelt i en ny lagringsplass, så du kan gå tilbake hvis noe går galt.' },
+    null, // Var «Vent med That's Where the Money Is…». Oppdraget kommer først etter VCIA Takedown, så det er ikke noe å vente med.
+    { label: 'Ta det du vil fra Three Plate Club', detail: 'Området til Kordell på Ajax Gym stenges når ranet starter. Bare én kilde.' },
+  ],
+  'coming-home': [
     {
-      label: 'Vent med That\'s Where the Money Is…',
-      detail:
-        'Det oppdraget fra Yasmani kommer etter VCIA Takedown. Tar du det tidlig, hopper spillet over Steal the Gold Blammer og Yasmani\'s Bank Jobs. Det påvirker ikke 100 %, men du går glipp av pengene.',
+      label: 'Gjør ærendene for Lucia',
+      detail: "Dagligvarer, blomster, halskjede fra The Siren's Chest, frisør (Get the Chop) og klær fra Andy i bagasjerommet. Alt må gjøres før du henter Lucia.",
+    },
+  ],
+  'clear-skies': [
+    {
+      label: 'Selg varer til Donnie',
+      detail: 'Donnie slutter å kjøpe tyvegods. Guidene er uenige om det skjer ved Clear Skies eller ved Swamped, så selg det du har før Clear Skies.',
+    },
+  ],
+  'ocean-beach': [
+    {
+      label: "Vanessa's Growler og garasjen i Del Rio Boulevard",
+      detail: "Lås opp laptopen på soverommet i Bayside-leiligheten med passordet MuffinsQueen15. Bruk så koden 92665 på garasjen ved Auntie's Place i La Perle og kjør ut den rosa Pfister Growler. Bil og garasje beholder du, men leiligheten og laptopen er borte når Ocean Beach starter.",
+    },
+  ],
+  'making-gainz': [
+    {
+      label: 'Ta felles aktiviteter med Jason og Lucia',
+      detail: 'Etter Making Gainz kan de ikke være sammen ute før VCIA Takedown er ferdig. Ta dater og andre ting dere gjør sammen først.',
+    },
+  ],
+  sunset: [
+    {
+      label: 'Point of no return',
+      detail: 'Når du henter beskjeden i resepsjonen på Y Hotel, mister du fri roaming til etter Operation Savage Glory. Gjør ferdig sideaktiviteter og lagre manuelt først.',
+    },
+    {
+      label: 'Fyll ammo og rustning',
+      detail: 'Fyll opp rustning og ammo før du henter beskjeden. Det er lenge til du kan handle igjen.',
+    },
+  ],
+  'protective-custody': [
+    {
+      label: 'Sett pengene i Family Savings',
+      detail: 'Penger på brukskontoen forsvinner når finalen starter. Betal Abes honorar på $150 000 først, og sett resten i Family Savings. Der kan du ikke ta dem ut igjen.',
     },
   ],
   'the-end-of-the-road': [

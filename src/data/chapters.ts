@@ -30,7 +30,7 @@ export const chapters: Chapter[] = [
           'Redd Donnie fra Kingfishers-gjengen.',
           'Fly tilbake til Brian sin marina.',
         ],
-        tip: 'Hold avstand til fiendene i vannet, og sikt mot den som kjører båten først.',
+        tip: 'Hold avstand til fiendene i vannet, og sikt mot den som kjører båten først. Ifølge én guide ligger det penger i den hvite og røde traileren på vei til flyet, og de kan gå tapt.',
       },
       {
         id: 'gear-up',
@@ -38,8 +38,10 @@ export const chapters: Chapter[] = [
         task: 'Pick Up Another Gun',
         character: 'Jason',
         summary: 'Utvid våpenarsenalet.',
-        steps: ['Kjør til våpenbutikken og kjøp et langvåpen (rifle eller hagle).'],
-        tip: 'Et langvåpen gjør de neste skuddvekslingene mye enklere. Kjøp litt ekstra ammunisjon samtidig.',
+        steps: [
+          'Kjør til våpenbutikken og kjøp et langvåpen (rifle eller hagle).',
+        ],
+        tip: 'Et langvåpen gjør de neste skuddvekslingene mye enklere. Du har trolig bare råd til hagla. Når du går ut, angriper tre Kingfishers. Det spiller ingen rolle om du vinner eller dør.',
       },
       {
         id: 'lab-fees',
@@ -47,7 +49,14 @@ export const chapters: Chapter[] = [
         task: "Collect Brian's Rent",
         character: 'Jason',
         summary: 'Brian vil ha husleien sin.',
-        steps: ['Oppsøk leietakeren til Brian og krev inn leien.'],
+        steps: [
+          'Kjør til Moonstone Boutique og ring Brian når du står ved den låste døra.',
+          'Snakk med ekspeditøren. Han kan ikke betale.',
+          'Gå inn i laben bak i butikken. Koden er 0420.',
+          'Ta med syren og ring Brian.',
+          'Legg syren i lageret til Brian lenger sør. Koden er 7700.',
+        ],
+        tip: 'Du har ikke bankkonto ennå, så betalingen kommer senere i postkassen foran huset til Jason.',
       },
       {
         id: 'just-a-scratch',
@@ -55,15 +64,28 @@ export const chapters: Chapter[] = [
         task: 'Fix Your Car',
         character: 'Jason',
         summary: 'Bilen din trenger reparasjon.',
-        steps: ['Lever Ganado-en hos bilverkstedet.'],
+        steps: [
+          'Kjør Ganado-en til Coastal Auto Care og snakk med Joey.',
+          'Velg full motorreparasjon. Den er gratis.',
+          'Lakk om bilen i den fargen du vil.',
+        ],
+        tip: 'Ikke kjøp oppgraderinger. Bilen blir byttet ut senere i kapittel 1, og oppgraderingene forsvinner.',
       },
       {
         id: 'unwanted-attention',
         name: 'Unwanted Attention',
         task: 'Go See Cal',
         character: 'Jason',
-        summary: 'Cal har noe på hjertet.',
-        steps: ['Møt Cal.', 'Dra videre mot Hamlet.'],
+        summary: 'Jason og Cal stjeler en bil fra politiets bilbeslag i Hamlet for Brian.',
+        steps: [
+          'Møt Cal på stranden nord på Key Lento.',
+          'Kjør til bilbeslaget i Hamlet og finn den røde sportsbilen på kranbilen.',
+          'Kjør ut porten og rist av politiet.',
+          "Lakk om bilen hos Pay 'n' Spray i Hamlet.",
+          'Parker i garasjen til Brian og ta $150 fra bakrommet.',
+          'Bytt lue og briller, og kjøp et nytt antrekk.',
+        ],
+        tip: 'Snik deg inn uten å slå ned vaktene. Etterpå får du appen med politiradio, som viser patruljene.',
       },
       {
         id: 'pipework',
@@ -71,57 +93,77 @@ export const chapters: Chapter[] = [
         task: "Collect Mandy's Rent",
         character: 'Jason',
         summary: 'En rørleggerjobb som egentlig handler om penger.',
-        steps: ['Besøk Mandy.', 'Ordne rørleggerjobben og hent leien.'],
+        steps: [
+          'Snakk med Mandy utenfor huset hennes.',
+          'Hent dotten på badet.',
+          'Fiks vasken på kjøkkenet.',
+          'Plukk opp sigarboksen i gata når du går.',
+        ],
+        warning: 'Mandy kaster en sigarboks ut på gata. Plukk opp sigarene før du drar, ellers mister du dem for godt.',
       },
       {
         id: 'hey-arnold',
-        choices: [
-          {
-            "question": "Dreper eller sparer du Arnold?",
-            "options": [
-              {
-                "label": "Spar ham",
-                "result": "Kriminalprofilen holder seg ren (Restrained). Ifølge GTABase sender Brian senere en melding og betaler $10 000.",
-                "best": true
-              },
-              {
-                "label": "Drep ham",
-                "result": "Profilen dras mot Hardened/Violent. Brian betaler det samme for oppdraget."
-              }
-            ],
-            "tip": "Profilen påvirker slutten. Lagre manuelt før du velger."
-          }
-        ],
         name: 'Hey Arnold!',
         task: 'Meet Brian',
         character: 'Jason',
         summary: 'Brian og Cal trenger hjelp med en mellommann.',
-        steps: ['Møt Brian og Cal.', 'Spor opp megleren.'],
+        steps: [
+          'Møt Brian i bassengbaren på Crastenburg Hotel.',
+          'Hent Cal ved spritbutikken.',
+          'Finn Arnold på Maroon Key.',
+          'Jag Arnold med bil og så til fots ned til bryggen.',
+          'Bestem hva som skjer med Arnold.',
+        ],
+        choices: [
+          {
+            question: 'Dreper eller sparer du Arnold?',
+            options: [
+              {
+                label: 'Spar ham',
+                result: 'Profilen holder seg mer behersket (Restrained). Senere får du en melding med bilde av Brian og Arnold i et basseng.',
+                best: true,
+              },
+              {
+                label: 'Drep ham',
+                result: 'Profilen dras mot Hardened. Arnold er borte fra historien uansett, og Brian er fornøyd med begge valgene.',
+              },
+            ],
+            tip: 'Profilen påvirker slutten. Lagre manuelt før du velger.',
+            confidence: 'middels',
+          },
+        ],
       },
       {
         id: 'island-dreams',
-        choices: [
-          {
-            "question": "Haien angriper Dobbs. Redder du ham?",
-            "options": [
-              {
-                "label": "Harpuner haien to ganger",
-                "result": "Dobbs overlever. Bare sluttscenen endres, men det teller i din favør.",
-                "best": true
-              },
-              {
-                "label": "La være",
-                "result": "Dobbs blir spist."
-              }
-            ]
-          }
-        ],
         name: 'Island Dreams',
         task: 'Work for Kenton',
         character: 'Jason',
         summary: 'Første dykkejobb for Kenton.',
-        steps: ['Møt Kenton og gjennomfør dykkeoppdraget.'],
+        steps: [
+          'Snakk med Kenton i butikken Island Dreams.',
+          'Kjør båten til dykkestedet og ta på dykkerutstyret.',
+          'Bruk metalldetektoren og grav opp tre gullkister ved vraket.',
+          'Få Dobbs løs fra gitteret.',
+          'Bruk harpunen mot haien og svøm tilbake til båten.',
+        ],
         tip: 'Følg med på oksygenmåleren under vann.',
+        choices: [
+          {
+            question: 'Haien angriper Dobbs. Redder du ham?',
+            options: [
+              {
+                label: 'Harpuner haien to ganger',
+                result: 'Dobbs overlever. Bare litt dialog i sluttscenen endres.',
+                best: true,
+              },
+              {
+                label: 'La være',
+                result: 'Dobbs blir spist. Det får ingen følger senere.',
+              },
+            ],
+            confidence: 'middels',
+          },
+        ],
       },
       {
         id: 'feng-shui',
@@ -133,28 +175,34 @@ export const chapters: Chapter[] = [
       },
       {
         id: 'coming-home',
-        choices: [
-          {
-            "question": "Før du henter Lucia: gjør du ærendene (dagligvarer, blomster, halskjede, frisør, klær til Lucia)?",
-            "options": [
-              {
-                "label": "Gjør alle",
-                "result": "Hvert ærend hever forholdet. Alle gir start på nivå 3 av 4. Halskjedet brukes som pant i kapittel 2 og kommer tilbake i Behind on Payments.",
-                "best": true
-              },
-              {
-                "label": "Hopp over noen",
-                "result": "Lavere forhold. Glemmer du klærne, eller mister dem ved arrestasjon, trekker det ned."
-              }
-            ],
-            "tip": "Forholdet avgjør hvilke slutter du kan få, så det lønner seg å ta alt."
-          }
-        ],
         name: 'Coming Home',
         task: "Lucia's Release",
-        character: 'Begge',
+        character: 'Jason',
         summary: 'Lucia slipper ut, og Jason og Lucia er sammen igjen.',
-        steps: ['Hent Lucia når hun blir løslatt.'],
+        steps: [
+          'Gjør ærendene for Lucia før du henter henne.',
+          'Hent Lucia ved Hamlet Correctional og kjør til The Rusty Anchor.',
+          'Kjøp to øl og gå til Lucia.',
+          'Dans med Lucia og spill biljard med Mattia.',
+          'Slåss mot Aviators og flykt fra politiet sammen med Lucia.',
+        ],
+        choices: [
+          {
+            question: 'Før du henter Lucia: gjør du ærendene (dagligvarer, blomster, halskjede, frisør, klær til Lucia)?',
+            options: [
+              {
+                label: 'Gjør alle',
+                result: 'Hvert ærend hever forholdet. Alle gir start på nivå 3 av 4. Halskjedet brukes som pant i kapittel 2 og kommer tilbake i Behind on Payments.',
+                best: true,
+              },
+              {
+                label: 'Hopp over noen',
+                result: 'Lavere forhold. Glemmer du klærne, eller mister dem ved arrestasjon, trekker det ned.',
+              },
+            ],
+            tip: 'Forholdet avgjør hvilke slutter du kan få, så det lønner seg å ta alt.',
+          },
+        ],
       },
       {
         id: 'clean-up-after-donnie',
@@ -162,15 +210,25 @@ export const chapters: Chapter[] = [
         task: "Donnie's Drop",
         character: 'Jason',
         summary: 'Donnie har lagt igjen en pakke som må hentes.',
-        steps: ['Hent pakken fra Donnie sitt slipp-punkt.'],
+        steps: [
+          'Kjør til sumpen sørvest for Hamlet og spør fiskeren på brygga.',
+          'Undersøk pakken og ta båten ned til skuret i sør.',
+          'Drep de tre Kingfishers og hent kokainen i skuret.',
+          'Kjør til traileren til Donnie på Key Lento og legg bagen i containeren.',
+        ],
+        tip: 'Betalingen kommer senere i postkassen ved huset til Jason.',
       },
       {
         id: 'buck-me',
         name: 'Buck Me',
         task: 'Set Up Bank Account',
-        character: 'Begge',
+        character: 'Jason',
         summary: 'Opprett bankkonto. Her kommer banksystemet inn i spillet.',
-        steps: ['Sett opp BuckMe-banken for Jason og Lucia.'],
+        steps: [
+          'Møt Lucia i Fleeca-banken på Key Lento.',
+          'Snakk med kassereren og følg banksjefen inn på kontoret.',
+          'Åpne BuckMe-appen på telefonen når du er hjemme.',
+        ],
         tip: 'Gjør det til en vane å sette inn kontanter. Penger du har på deg kan du miste.',
       },
       {
@@ -179,7 +237,13 @@ export const chapters: Chapter[] = [
         task: 'Meet Brian',
         character: 'Begge',
         summary: 'Smuglerflyging med Lucia.',
-        steps: ['Fly sammen med Lucia.', 'Slipp pakkene på de markerte stedene i vannet.'],
+        steps: [
+          'Møt Brian på kontoret og spyl den skitne båten.',
+          'Fly sjøflyet med Lucia og fisk opp pakken ved smuglerbåten.',
+          'Ta deg av smuglerne.',
+          'Slipp pakkene på de tre markerte stedene.',
+          'Kjør hjem og gjem dopet i vaskemaskinen under huset.',
+        ],
         tip: 'Etter dette oppdraget: snakk med Lucia hjemme hos Jason om morgenen og takk ja til meditasjon på balkongen. Det kan trengs for et trofé og er bare mulig i kapittel 1.',
       },
       {
@@ -198,28 +262,34 @@ export const chapters: Chapter[] = [
       },
       {
         id: 'day-release',
-        choices: [
-          {
-            "question": "Små valg på yachtfesten",
-            "options": [
-              {
-                "label": "La Lucia sitte på jetskien og hold henne i hånden",
-                "result": "Begge hever forholdet (Nine1Nine og hoppet fra balkongen ned i bassenget).",
-                "best": true
-              },
-              {
-                "label": "Resten",
-                "result": "Håndtrykk, champagne, dop, løpsresultat og kjolevalg betyr ingenting."
-              }
-            ],
-            "tip": "Ta også de gratis solbrillene til Lucia fra paret på midtdekket. De kan gå tapt."
-          }
-        ],
         name: 'Day Release',
         task: 'Meet Mattia & Kat',
         character: 'Begge',
         summary: 'En kveld ute med Mattia og Kat.',
-        steps: ['Følg gjengen gjennom kvelden.'],
+        steps: [
+          'Bestill en drink hos bartenderen på The Rusty Anchor.',
+          'Kjør speedbåten ut til yachten.',
+          'Kjør vannscooter-løpet mot Mattia.',
+          'Bli med Mattia gjennom Vice City til Nine1Nine.',
+          'Hopp fra balkongen ned i bassenget for å komme deg unna.',
+        ],
+        choices: [
+          {
+            question: 'Små valg på yachtfesten',
+            options: [
+              {
+                label: 'La Lucia sitte på jetskien og hold henne i hånden',
+                result: 'Begge hever forholdet (Nine1Nine og hoppet fra balkongen ned i bassenget).',
+                best: true,
+              },
+              {
+                label: 'Resten',
+                result: 'Håndtrykk, champagne, dop, løpsresultat og kjolevalg betyr ingenting.',
+              },
+            ],
+            tip: 'Ta også de gratis solbrillene til Lucia fra paret på midtdekket. De kan gå tapt.',
+          },
+        ],
       },
       {
         id: 'clear-skies',
@@ -227,54 +297,83 @@ export const chapters: Chapter[] = [
         task: 'Join Donnie On A Job',
         character: 'Jason',
         summary: 'En jobb med Donnie der en motorsykkelgjeng er innblandet.',
-        steps: ['Bli med Donnie på jobben.', 'Takle bikergjengen.'],
+        steps: [
+          'Snakk med Brian i tiki-baren i Southwind.',
+          'Ta av med sjøflyet og eskorter flyet til Pilot Pete til flystripa i sumpen.',
+          'Land og møt Donnie. Final Chapter-gjengen angriper.',
+          'Finn og løs Donnie, og beskytt ham ut til flyet.',
+          'Ta en motorsykkel og følg etter Donnie til møtestedet øst for Watson Bay.',
+        ],
       },
       {
         id: 'building-a-life',
         name: 'Building a Life',
         character: 'Jason',
-        summary: 'Jason og Lucia jobber med det nye hjemmet, og Jason lærer Lucia å skyte.',
-        steps: ['Starter rett etter Clear Skies.', 'Hent glassplaten til bordet.'],
+        summary: 'Jason hjelper Lucia med å sette sammen et salongbord i det nye hjemmet.',
+        steps: [
+          'Starter rett etter Clear Skies.',
+          'Skru sammen bordet. Delene står feil, så du må skru dem løs igjen.',
+          'Legg glassplaten fra esken på bordet.',
+        ],
       },
       {
         id: 'swamped',
-        choices: [
-          {
-            "question": "Forteller du Lucia at Brian skal pensjonere seg?",
-            "options": [
-              {
-                "label": "Fortell henne",
-                "result": "Forholdet går opp.",
-                "best": true
-              },
-              {
-                "label": "Ti stille",
-                "result": "Forholdet går ned når hun finner det ut."
-              }
-            ]
-          }
-        ],
         name: 'Swamped',
         task: 'Meet Brian',
         character: 'Jason',
-        summary: 'Brian og Lorrie vil snakke om Kingfishers.',
-        steps: ['Møt Brian og Lorrie.'],
+        summary: 'Brian tar Jason med til leiren til Kingfishers, og det hele ender med at Lori må reddes.',
+        steps: [
+          'Gå inn på bakrommet hos Brian.',
+          'Kjør med Brian til leiren til Kingfishers nordvest i Mariana County.',
+          'Slå tilbake bakholdet.',
+          'Ta helikopteret og beskytt Lori fra lufta.',
+          'Kjør inntil båten hennes med båt og hopp over.',
+        ],
+        choices: [
+          {
+            question: 'Forteller du Lucia at Brian skal pensjonere seg?',
+            options: [
+              {
+                label: 'Fortell henne',
+                result: 'Forholdet går opp.',
+                best: true,
+              },
+              {
+                label: 'Ti stille',
+                result: 'Forholdet går ned når hun finner det ut.',
+              },
+            ],
+          },
+        ],
       },
       {
         id: 'don-gone',
         name: 'Don Gone',
         task: "Head to Donnie's Trailer",
         character: 'Jason',
-        summary: 'Donnie er sporløst borte.',
-        steps: ['Kjør til traileren til Donnie og undersøk hva som har skjedd.'],
+        summary: 'Brian vil at det skal se ut som Donnie har pakket og reist fra byen.',
+        steps: [
+          'Ta bagen på senga i traileren.',
+          'Pakk tingene til Donnie: bilde, flyplan, klær, ID og kart.',
+          'Kjemp mot eller stikk fra de tre Aviators utenfor.',
+          'Ta revolveren i bagasjerommet.',
+          'Brenn bilen eller kjør den i havet.',
+        ],
+        warning: 'Åpne bagasjerommet og ta H&L .38-revolveren til Donnie før du ødelegger bilen. Ta også Aviator-solbrillene på badet i traileren. Begge kan gå tapt.',
       },
       {
         id: 'recalibration',
         name: 'Recalibration',
         task: 'Talk to Lucia',
         character: 'Begge',
-        summary: 'En prat som leder over til jobben for Mattia.',
-        steps: ['Snakk med Lucia.', 'Møt Cal.'],
+        summary: 'Jason og Lucia besøker Cal etter det som skjedde med Donnie. Dere fisker og griller sammen.',
+        steps: [
+          'Snakk med Lucia hjemme.',
+          'Kjøp en sixpack på spritbutikken.',
+          'Kjør til huset til Cal og finn ham nede ved vannet.',
+          'Kjør båten ut og fisk.',
+          'Grill tre fisk og kjør Lucia hjem.',
+        ],
       },
       {
         id: 'tourist-trap',
@@ -283,25 +382,35 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         summary: 'Mattia sin «enkle» jobb går skikkelig galt.',
         steps: [
-          'Hent bagen fra skapet på besøkssenteret.',
-          'Kjemp mot de korrupte betjentene.',
-          'Flykt med båt.',
+          'Snakk med Lucia på stranden sør på Key Lento.',
+          'Hent bagen fra skap 17 i andre etasje på Grassrivers Visitor Center.',
+          'Overlev bakholdet fra de korrupte politifolkene.',
+          'Jason blir skutt. Som Lucia må du få ham ut og dra ham til båten.',
+          'Kjør båten til huset til Cal.',
         ],
-        warning:
-          'Lagre manuelt før du starter. Du mister huset til Jason. Lucia starter kapittel 2 på $0, mens Jason beholder BuckMe-saldoen sin opp til $10 000. Kontanter du bærer og gjemmestedet under gulvet forsvinner. Sett inn pengene på Jasons BuckMe (inntil $10 000). Våpen, klær og tatoveringer beholder du, så bruk resten på det.',
+        warning: 'Lagre manuelt i en egen lagringsplass før du starter. Du mister huset til Jason, kontantene du har på deg, saldoen på BuckMe-brukskontoen og pengene du selv har lagt i gjemmestedet under gulvet. Bare Family Savings (inntil $5 000) blir med til kapittel 2. Våpen du har kjøpt, henter du i et våpenskap i en våpenbutikk i kapittel 2. Guidene er uenige om klærne blir med.',
       },
       {
         id: 'home-sweet-home',
         name: 'Home Sweet Home',
         character: 'Lucia',
-        summary: 'Etterspillet etter Tourist Trap.',
+        summary: 'Lucia må komme seg ut av huset når det blir angrepet og satt fyr på, og så unna politiet på Key Lento.',
+        steps: [
+          'Kjemp mot de to ranerne og løp ut før huset eksploderer. Ikke bruk tid på pengene.',
+          'Hold deg skjult i mørket og kom deg ut av søkeområdet, til fots eller i en stjålet bil.',
+        ],
+        tip: 'Ring Andy for å bli hentet. Kommer du deg til bilen hans uten å bli sett, får Lucia jakken hans. Den kan gå tapt.',
       },
       {
         id: 'discharge-time',
         name: 'Discharge Time',
         character: 'Lucia',
         summary: 'Sjekk hvordan det går med Jason. Kapittel 2 begynner.',
-        steps: ['Oppsøk Jason.'],
+        steps: [
+          'Gå til rom 203 i andre etasje og finn Jason.',
+          'Trill Jason ut i rullestol mens du skyter angriperne.',
+          'Skyt politibilene som følger etter ambulansen.',
+        ],
       },
     ],
   },
@@ -318,6 +427,12 @@ export const chapters: Chapter[] = [
         name: "What's in the Bag?",
         character: 'Lucia',
         summary: 'De første stegene i Port Gellhorn.',
+        steps: [
+          'Se gjennom bagen fra kapittel 1.',
+          'Snu den lille statuen og les lappen under.',
+          'Se på harddisken. Dere har ingen datamaskin, så den kan ikke brukes ennå.',
+        ],
+        tip: 'Går ikke oppdraget videre, har du hoppet over en av tingene. Sjekk alle tre på nytt.',
       },
       {
         id: 'play-nurse',
@@ -325,7 +440,10 @@ export const chapters: Chapter[] = [
         task: 'Take Care of Jason',
         character: 'Lucia',
         summary: 'Jason er skadet. Se til ham på motellet til han er frisk.',
-        steps: ['Gå tilbake til rommet på motellet og sjekk Jason flere ganger.'],
+        steps: [
+          'Gå tilbake til motellrommet på slutten av hver dag og sjekk Jason.',
+          'Spill videre i kapittelet. Oppdraget fullføres av seg selv etter Breakfast Run.',
+        ],
       },
       {
         id: 'ambulance-chaser',
@@ -333,23 +451,36 @@ export const chapters: Chapter[] = [
         task: 'Move the Ambulance',
         character: 'Lucia',
         summary: 'Ambulansen må bort.',
-        steps: ['Flytt ambulansen.', 'Bli kvitt den.'],
-        tip: 'Kjør rolig. Politiet legger fort merke til en ambulanse som kjører vilt.',
+        steps: [
+          'Gå til låven like øst for motellet og opp trappen på baksiden.',
+          'Noen rusede folk stikker av med ambulansen. Ta ATV-en i låven og følg etter.',
+          'Hold deg tett på. Ambulansen stopper når den kjører inn i et tre.',
+          'Hell bensin fra den røde kanna over ambulansen og tenn på.',
+        ],
+        tip: 'Du kan også kaste kanna inn i ambulansen og skyte på den. Eksplosjonen trekker til seg politiet, så kom deg bort med en gang.',
       },
       {
         id: 'overnight-charges',
         name: 'Overnight Charges',
         character: 'Lucia',
         summary: 'Linda i resepsjonen på Starlet Motel vil ha betalt for rommet, ca. $900. Lucia har nesten ingenting.',
-        steps: ['Gå ut av rommet og inn i resepsjonen.', 'Snakk med Linda. Hun tar halskjedet til Lucia som pant uansett hva du svarer.'],
-        tip: 'Snakk med Linda før du handler i Just Moved In. Ellers kommer hun til rommet, og leien kan stige til ca. $1 080.',
+        steps: [
+          'Gå ut av rommet og inn i resepsjonen til venstre.',
+          'Snakk med Linda. Kjøpte Jason halskjedet til Lucia i kapittel 1, gir hun det som pant. Det skjer automatisk, også hvis du ikke svarer.',
+        ],
+        tip: 'Se på kartet på veggen i resepsjonen. Da blir Port Gellhorn synlig på kartet ditt. Snakk med Linda før du handler i Just Moved In. Ellers kan leien stige til ca. $1 080.',
       },
       {
         id: 'just-moved-in',
         name: 'Just Moved In',
         character: 'Lucia',
         summary: 'Gjør motellet om til et midlertidig hjem.',
-        steps: ['Ordne deg på motellet.', 'Handle det du trenger.'],
+        steps: [
+          'Gå til Alpha Convenience Store ved bensinstasjonen over veien for motellet.',
+          'Ta de åtte varene på listen fra hyllene: brus, proteinbarer, frukt, suppe, gasbind, bandanaer, hårklipper og sminkeveske. Du betaler når du tar dem.',
+          'Gå tilbake til rommet på motellet.',
+        ],
+        tip: 'Kjøp alt på listen. Det gir bedre forhold til Jason.',
       },
       {
         id: 'girls-trip',
@@ -357,14 +488,47 @@ export const chapters: Chapter[] = [
         task: 'Find Painkillers',
         character: 'Lucia',
         summary: 'Tur med et nytt bekjentskap mens du leter etter smertestillende til Jason.',
+        steps: [
+          'Spør rundt på motellet. Zach sender deg til Vicki på rom 10.',
+          'Betal Vicki $50 for pillene og gi dem til Jason.',
+          'Pillene er bare vanlig Zombix. Gå tilbake til Vicki og konfronter henne.',
+          'Kjør bilen til Vicki til Delights i Port Gellhorn og følg henne inn.',
+          'Let etter Dunk: først traileren hans, så båtverftet, så vaskehallen.',
+          'Følg etter Dunk når han kjører av gårde, og kjør ham hjem etterpå.',
+        ],
+        choices: [
+          {
+            question: 'Kolts-gjengen dukker opp i vaskehallen. Hva gjør du?',
+            options: [
+              {
+                label: 'Defuse (to ganger)',
+                result: 'Gjengen går uten kamp.',
+                best: true,
+              },
+              {
+                label: 'Provoser eller angrip',
+                result: 'Det blir slåsskamp.',
+              },
+            ],
+            tip: 'Én guide sier at du alltid må slåss her.',
+            confidence: 'middels',
+          },
+        ],
       },
       {
         id: 'moses',
         name: 'Moses',
         task: 'Take A Vehicle to Moses',
+        character: 'Lucia',
         summary: 'Første bil til Moses.',
-        steps: ['Lever et kjøretøy til Moses.'],
-        tip: 'Moses har også en egen sidehistorie. Den teller ikke mot Strangers & Freaks-troféet.',
+        steps: [
+          'Kjør inn i garasjen til Moses og følg ham til gården bak.',
+          'Skann bilene med WAiNK for å se om de har sporingssender.',
+          'Ta Slim Jim-en og bruk den på bildøra. Vipp høyre stikke til feltet blir rosa.',
+          'Skaff en bil uten sporingssender og kjør den til Moses.',
+          'Lakker den om og registrer den som Lucias bil.',
+        ],
+        tip: 'Moses tar ikke imot biler med sporingssender, og heller ikke biler stjålet for nær verkstedet. Billige biler har som regel ingen sender. Moses har også en egen sidehistorie. Den teller ikke mot Strangers & Freaks-troféet.',
       },
       {
         id: 'new-look',
@@ -378,7 +542,9 @@ export const chapters: Chapter[] = [
         name: 'How Do I Look?',
         character: 'Lucia',
         summary: 'Nye klær til Lucia.',
-        steps: ['Kjøp nye klær. Bargain World er billigst.'],
+        steps: [
+          'Kjøp en ny overdel og en bukse eller shorts i Bargain World sør i Port Gellhorn. Alt fungerer.',
+        ],
       },
       {
         id: 'got-pills',
@@ -386,14 +552,23 @@ export const chapters: Chapter[] = [
         task: 'Painkiller Supplier',
         character: 'Lucia',
         summary: 'Vent på at Dunk ringer med et tips om smertestillende til Jason.',
-        steps: ['Spill videre til Dunk ringer. Det fører til Slam Dunk.'],
+        steps: [
+          'Vent på at Dunk ringer. Oppdraget heter da «Dunk Will Be in Touch».',
+          'Vent på den andre samtalen. Da starter Slam Dunk.',
+        ],
+        tip: 'Samtalene kommer raskere når du gjør de andre oppdragene i kapittelet. Står klokka i spillet stille, må du oppdatere spillet. Feilen er rettet i 1.003.',
       },
       {
         id: 'daily-driver',
         name: 'Daily Driver',
         task: 'Steal the Crawler for Moses',
+        character: 'Lucia',
         summary: 'Moses vil ha en bestemt bil.',
-        steps: ['Stjel Crawler-en.', 'Lever den uten for mye skade.'],
+        steps: [
+          'Stjel Crawler-en.',
+          'Lever den uten for mye skade.',
+        ],
+        tip: 'Det er vakter ved bilen. Du kan snike deg fram eller bare løpe til bilen og kjøre. Du får $1 250, pluss $500 hvis bilen er hel. Etterpå får du garasjen i Port Gellhorn og appen Vice City Real Estate.',
       },
       {
         id: 'behind-on-payments',
@@ -401,15 +576,27 @@ export const chapters: Chapter[] = [
         task: 'Pay Linda',
         character: 'Lucia',
         summary: 'Betal leien til Linda og få halskjedet tilbake.',
-        steps: ['Skaff minst $900 i kontanter.', 'Betal Linda i resepsjonen.'],
-        tip: 'Linda tar bare kontanter. Én bil levert til Moses dekker nesten hele beløpet. Sjekk det nøyaktige beløpet under Kart → Story, det kan være høyere.',
+        steps: [
+          'Skaff minst $900 i kontanter.',
+          'Betal Linda i resepsjonen.',
+        ],
+        tip: 'Linda tar bare kontanter. Daily Driver alene gir nok til hele beløpet. Sjekk det nøyaktige beløpet under Kart → Story, det kan være høyere.',
       },
       {
         id: 'slam-dunk',
         name: 'Slam Dunk',
         task: 'Find Painkillers',
+        character: 'Lucia',
         summary: 'Dunk kan skaffe smertestillende.',
-        steps: ['Samarbeid med Dunk for å få tak i pillene.'],
+        steps: [
+          'Gå med Dunk og vent på Doktor Bill bak containerne ved butikken.',
+          'Få Bill inn i bilen og kjør til havna.',
+          'Kolts-gjengen åpner ild. Rygg ut og kom deg unna.',
+          'Hent Bill når han løper fra deg.',
+          'Kjør til flystripa sørvest for Port Gellhorn og drep gjengen.',
+          'Finn Dunk i hovedbygningen og kjør ham hjem til traileren.',
+        ],
+        tip: 'Rygg ut ved havna. Kjører du fremover, dør du nesten helt sikkert. Ransak liket av Bill før du drar, han har rundt $1 000. Oppdraget kan ikke spilles på nytt. Dunk blir heler og sender $1 700 dagen etter.',
       },
       {
         id: 'breakfast-run',
@@ -417,44 +604,66 @@ export const chapters: Chapter[] = [
         task: 'Check on Jason',
         character: 'Begge',
         summary: 'Frokost med Jason og Lucia.',
+        steps: [
+          "Kjør til Hank's Waffles.",
+          "Ran Hank's Waffles, en spritbutikk og en bruktbutikk. Sikt på de ansatte, så legger de pengene på disken.",
+          'Rist av deg politiet (to stjerner). Små grusveier gjør det enklere.',
+        ],
+        tip: 'Hvert ran har en tidsfrist på ett minutt, men det er god tid. Etterpå kan du spille som Jason igjen.',
       },
       {
         id: 'coffee-break',
         name: 'Coffee Break',
         character: 'Begge',
         summary: 'Paret snakker om veien videre.',
+        steps: [
+          'Gå med Lucia til kjøkkenet på motellet. Wyman stopper dere og tipser om Mud Club.',
+          'Kjøp en kaffe til Lucia fra automaten ($2).',
+        ],
+        tip: 'Etterpå kan du bytte fritt mellom Jason og Lucia. Fire nye jobber dukker opp på kartet: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling og Impounded Vehicle.',
       },
       {
         id: 'prepare-for-vice-city',
         name: 'Prepare for Vice City',
         character: 'Begge',
         summary: "Dre'Quan finner et sted å bo i Vice City. I mellomtiden må dere tjene penger.",
-        steps: ['Tjen minst $15 000.'],
-        tip: 'Sett pengene inn i banken. Du trenger dem før Checking Out.',
+        steps: [
+          'Tjen minst $15 000.',
+          'Gjør ferdig alle andre hovedoppdrag under Kart → Story.',
+          'Vent på samtalen om artikkelen fra Cal. Da blir motellrommet merket for Checking Out.',
+        ],
+        tip: 'Sett pengene inn i BuckMe. Kontanter kan du miste hvis du dør eller blir arrestert. Det kan ta litt tid fra du når $15 000 til Checking Out dukker opp.',
       },
       {
         id: 'afternoon-delight',
-        choices: [
-          {
-            "question": "Danser du for å hjelpe til?",
-            "options": [
-              {
-                "label": "Dans",
-                "result": "Roligere rute. Du må kjøpe nye klær etterpå. $10 000 uansett.",
-                "best": true
-              },
-              {
-                "label": "Ikke dans",
-                "result": "Jason skyter i taket, og flukten blir vanskeligere. $10 000 uansett."
-              }
-            ]
-          }
-        ],
         name: 'Afternoon Delight',
         task: "Rob Vicki's Boss",
         character: 'Begge',
         summary: 'Ran mot sjefen til Vicki på strippeklubben.',
-        tip: 'Ha full helse og rustning før du går inn.',
+        steps: [
+          'Lucia går inn hovedinngangen.',
+          'Jason går rundt bak og klatrer over gjerdet når vaktene går bort.',
+          'Åpne safen på kontoret med koden 2008.',
+          'Skyt deg ut og rist av deg motorsyklistene.',
+          'Lever bagen til Vicki.',
+        ],
+        tip: 'Ha full helse og rustning før du går inn. Koden til safen er 2008. Vicki sender $10 000 via BuckMe dagen etter, ikke med en gang.',
+        choices: [
+          {
+            question: 'Danser du for å hjelpe til?',
+            options: [
+              {
+                label: 'Dans',
+                result: 'Roligere rute. Du må kjøpe nye klær etterpå. $10 000 uansett.',
+                best: true,
+              },
+              {
+                label: 'Ikke dans',
+                result: 'Jason skyter i taket, og flukten blir vanskeligere. $10 000 uansett.',
+              },
+            ],
+          },
+        ],
       },
       {
         id: 'checking-out',
@@ -462,9 +671,15 @@ export const chapters: Chapter[] = [
         task: 'Move to Vice City',
         character: 'Begge',
         summary: 'Motellet blir angrepet, og paret flykter mot Vice City. Kapittelet avsluttes her.',
-        steps: ['Overlev angrepet på motellet.', 'Kom deg unna mot Vice City.'],
-        warning:
-          'Lagre manuelt og sett inn minst $15 000 i banken først. Motellet er ikke lenger hjemmet ditt etter dette oppdraget.',
+        steps: [
+          'Ta haglen på senga og kjemp deg til kafeteriaen der Lucia er.',
+          'Som Lucia: forsvar kafeteriaen til angriperne er borte.',
+          'Skyt motorsyklisten, ta sykkelen og følg etter bilen til Jason.',
+          'Kjør inntil bilen og hopp over når du får beskjed.',
+          'Skyt på dekkene og motorene til politibilene.',
+        ],
+        tip: 'Ikke krasj med sykkelen. Dør du under sykkeljakten, kan Jason forsvinne fra kartet mens politiet fortsatt jakter deg. Start oppdraget på nytt hvis det skjer.',
+        warning: 'Lagre manuelt og sett inn minst $15 000 i banken først. Motellet er ikke lenger hjemmet ditt etter dette oppdraget.',
       },
     ],
   },
@@ -480,106 +695,116 @@ export const chapters: Chapter[] = [
         id: 'welcome-to-vice-city',
         name: 'Welcome to Vice City',
         character: 'Begge',
-        summary: "Paret ankommer Vice City og møter Dre'Quan.",
+        summary: "Paret ankommer Vice City, møter Dre'Quan og Boobie og får leiligheten i Bayside.",
       },
       {
         id: 'dealers-choice',
-        choices: [
-          {
-            "question": "Pure eller Cut?",
-            "options": [
-              {
-                "label": "Pure",
-                "result": "Handelen går glatt.",
-                "best": true
-              },
-              {
-                "label": "Cut",
-                "result": "Kjøperne merker det. «My Bad, Half Price?» gir mindre penger. «Take It or Leave It» gir skuddveksling."
-              }
-            ]
-          }
-        ],
         name: "Dealer's Choice",
         task: "Go See Dre'Quan",
         character: 'Jason',
         summary: "En narkohandel som Dre'Quan har satt opp.",
+        tip: 'Løs pengeinnkrevingen uten vold, så får du Professional-bonus.',
+        choices: [
+          {
+            question: 'Pure eller Cut?',
+            options: [
+              {
+                label: 'Pure',
+                result: 'Handelen går glatt.',
+                best: true,
+              },
+              {
+                label: 'Cut',
+                result: 'Kjøperne merker det. «My Bad, Half Price?» gir mindre penger. «Take It or Leave It» gir skuddveksling.',
+              },
+            ],
+          },
+        ],
       },
       {
         id: 'meet-the-heders',
-        choices: [
-          {
-            "question": "Hva bestiller du til Lucia?",
-            "options": [
-              {
-                "label": "Surf and Turf",
-                "result": "Forholdet går opp.",
-                "best": true
-              },
-              {
-                "label": "Noe annet",
-                "result": "Ingen bonus."
-              }
-            ],
-            "confidence": "middels"
-          }
-        ],
         name: 'Meet the Heders',
         task: 'Meet Brian & Lori',
         character: 'Begge',
-        summary: 'Paret tilbringer tid med Brian og Lorrie.',
+        summary: 'Middag med Brian og Lori. Etterpå stjeler Lucia en bil fra en container på havna og leverer den til Brians lagerbod.',
+        steps: [
+          'Spis middag med Brian og Lori på takrestauranten.',
+          'Bytt til Lucia og hent forkledningen i den hvite varebilen.',
+          'Finn den gule SCOOP-containeren øverst i stabelen på havna og klipp opp låsen med Cut-off Tool.',
+          'Følg lastebilen på motorsykkel og hopp over på containeren.',
+          'Rist politiet av deg og lever bilen ved lagerboden.',
+        ],
+        tip: 'Du beholder Cut-off Tool. Med den kan du åpne SCOOP-containere rundt på kartet.',
+        choices: [
+          {
+            question: 'Hva bestiller du til Lucia?',
+            options: [
+              {
+                label: 'Surf and Turf',
+                result: 'Forholdet går opp.',
+                best: true,
+              },
+              {
+                label: 'Noe annet',
+                result: 'Ingen bonus.',
+              },
+            ],
+            confidence: 'middels',
+          },
+        ],
       },
       {
         id: 'dubious-provenance',
-        choices: [
-          {
-            "question": "Gir du statuen til Halifax?",
-            "options": [
-              {
-                "label": "Gi den",
-                "result": "Du får klokken Crowex Octane «Bobby Ambrose». Den tilbys bare denne ene gangen.",
-                "best": true
-              },
-              {
-                "label": "Nekt",
-                "result": "Du må ringe ham senere, og del 2 og 3 forsvinner når kapittel 3 er over."
-              }
-            ]
-          },
-          {
-            "question": "Stoler du på Halifax på Sweet Bay Inn?",
-            "options": [
-              {
-                "label": "Stol på ham",
-                "result": "VGC og PowerPyx sier det trengs for del 3.",
-                "best": true
-              },
-              {
-                "label": "Ikke stol på ham",
-                "result": "GTABase sier det gir samme jakt. Guidene er uenige."
-              }
-            ],
-            "confidence": "middels"
-          },
-          {
-            "question": "Skyter eller sparer du Halifax til slutt?",
-            "options": [
-              {
-                "label": "Spar ham",
-                "result": "Ren profil. VGC sier bare dette gir byttet i lageret: ca. $2 500 og en '32 Hustler.",
-                "best": true
-              },
-              {
-                "label": "Skyt ham",
-                "result": "Profilen trekkes ned, og politiet varsles."
-              }
-            ],
-            "tip": "Guidene er uenige om byttet avhenger av valget. Spar ham for sikkerhets skyld."
-          }
-        ],
         name: 'Dubious Provenance',
         task: 'Visit the Antique Store',
+        character: 'Begge',
         summary: 'En tvilsom jobb i en antikvitetsbutikk.',
+        choices: [
+          {
+            question: 'Gir du statuen til Halifax?',
+            options: [
+              {
+                label: 'Gi den',
+                result: 'Du får klokken Crowex Octane «Bobby Ambrose». Den tilbys bare denne ene gangen.',
+                best: true,
+              },
+              {
+                label: 'Nekt',
+                result: 'Du må ringe ham senere, og del 2 og 3 forsvinner når kapittel 3 er over.',
+              },
+            ],
+          },
+          {
+            question: 'Stoler du på Halifax på Sweet Bay Inn?',
+            options: [
+              {
+                label: 'Stol på ham',
+                result: 'VGC og PowerPyx sier det trengs for del 3.',
+                best: true,
+              },
+              {
+                label: 'Ikke stol på ham',
+                result: 'GTABase sier det gir samme jakt. Guidene er uenige.',
+              },
+            ],
+            confidence: 'middels',
+          },
+          {
+            question: 'Skyter eller sparer du Halifax til slutt?',
+            options: [
+              {
+                label: 'Spar ham',
+                result: "Ren profil. VGC sier bare dette gir byttet i lageret: ca. $2 500 og en '32 Hustler.",
+                best: true,
+              },
+              {
+                label: 'Skyt ham',
+                result: 'Profilen trekkes ned, og politiet varsles.',
+              },
+            ],
+            tip: 'Guidene er uenige om byttet avhenger av valget. Spar ham for sikkerhets skyld.',
+          },
+        ],
       },
       {
         id: 'mami-knows-best',
@@ -587,6 +812,16 @@ export const chapters: Chapter[] = [
         task: 'Catch Up With Mia',
         character: 'Lucia',
         summary: 'Lucia møter Mia. Her fortsetter familiehistorien.',
+        tip: 'En alligator tar Mia i bassenget. Skyt den raskt. Gjør oppdraget tidlig, for det åpner South Leonida Real Estate, som må være ferdig før ranet.',
+      },
+      {
+        id: 'south-leonida-real-estate',
+        name: 'South Leonida Real Estate',
+        task: 'Meet Mia',
+        character: 'Lucia',
+        summary: 'Mia og M7-organisasjonen.',
+        tip: 'Til slutt holder Viper Mia som gissel. Skyt ham med pistolen mens de snakker. Mia betaler $2 000 mange dager senere.',
+        warning: 'Meldingen fra Mia kan ta mange spilldager. The Cartel Heist åpner seg ikke før dette oppdraget er gjort, så fortsett å spille som Lucia.',
       },
       {
         id: 'tyrone',
@@ -600,12 +835,20 @@ export const chapters: Chapter[] = [
         task: 'Speak with Tyrone',
         character: 'Jason',
         summary: 'Oppdrag fra Tyrone: finn Charles.',
+        steps: [
+          'Kjør til leiligheten til Charles i Rockridge.',
+          'Betal mannen utenfor $20, eller bryt deg inn og les kvitteringen på soverommet.',
+          'Kjør til leiren i La Perle og jag Charles opp trappene.',
+        ],
       },
       {
         id: 'send-money-to-lorena',
         name: 'Send Money to Lorena',
+        character: 'Lucia',
         summary: 'Send en betaling til Lorena.',
-        steps: ['Send pengene fra BuckMe-appen.'],
+        steps: [
+          'Send $5 000 fra brukskontoen i BuckMe-appen.',
+        ],
         tip: 'Bare én kilde (Gameblog) antyder at penger til tanten til Lucia kan påvirke sluttene. Det er ikke bekreftet at det er disse oppdragene.',
       },
       {
@@ -614,19 +857,29 @@ export const chapters: Chapter[] = [
         task: 'Steal The Car for Raul',
         character: 'Lucia',
         summary: 'Raul vil ha en bestemt bil.',
-        steps: ['Stjel bilen.', 'Lever den til Raul.'],
+        steps: [
+          'Hent pistol med lyddemper og granater i bagasjerommet på bilen ved starten, om du vil.',
+          'Klatre opp på den hvite varebilen og gå over taket inn i verkstedet.',
+          'Stjel Schafter V12 midt i det overbygde området.',
+          'Rist av deg politiet og lever bilen ved Leonida Auto World.',
+        ],
       },
       {
         id: 'send-more-money-to-lorena',
         name: 'Send More Money to Lorena',
         summary: 'Send en ny betaling til Lorena.',
-        steps: ['Send pengene fra BuckMe-appen.'],
+        steps: [
+          'Send $5 000 i BuckMe-appen.',
+          'Lorena ringer etterpå og ber deg slutte å sende penger.',
+        ],
       },
       {
         id: 'top-billing',
         name: 'Top Billing',
         task: 'Watch the Real Dimez',
+        character: 'Begge',
         summary: 'Se Real Dimez opptre.',
+        tip: 'Før du går ut på parkeringsplassen: skru opp bassen på dansegulvet for å se DWNPLY rappe, og lytt ved VIP-båsen i første etasje. Det går ikke senere.',
       },
       {
         id: 'boobie-time',
@@ -646,12 +899,22 @@ export const chapters: Chapter[] = [
         id: 'first-impressions',
         name: 'First Impressions',
         task: 'Meeting with Raul',
+        character: 'Begge',
         summary: 'Møt Raul og begynn å jobbe med gjengen hans.',
+        steps: [
+          'Åpne garasjen på Waxman Island med koden 2404.',
+          'Kjør til møtestedet og hent Raul.',
+          'Som Jason skyter du mot politiet mens Lucia kjører.',
+          'Bytt til varebilen og slipp Raul av i Bayside.',
+        ],
+        tip: 'Skyt på dekk og politiets bein i stedet for sjåførene, så unngår du Violent-profil.',
       },
       {
         id: 'caught-slipping',
         name: 'Caught Slipping',
-        summary: 'Hjelp til med å stoppe et innbrudd.',
+        character: 'Begge',
+        summary: 'To tyver rømmer fra leiligheten. Jason og Lucia jager hver sin og drar så til Big House Storage.',
+        tip: 'Bruk Focus og skyt tyvene i beina, så stopper jakten raskt.',
       },
       {
         id: 'crosstown-traffic',
@@ -659,116 +922,132 @@ export const chapters: Chapter[] = [
         task: 'Meet Raul',
         character: 'Begge',
         summary: 'Overvåking og gjengoppdrag. Lucia jobber for Raul, mens Jason møter Karim.',
+        tip: 'Mister Lucia toget, løp til neste stasjon og gå på der. I båten ligger to automatgevær og skuddsikker vest.',
       },
       {
         id: 'credit-check',
         name: 'Credit Check',
         task: "Meet Raul's Crew",
-        summary: 'Besøk basen til Raul.',
+        character: 'Begge',
+        summary: 'Møt gjengen til Raul og ran tre Fleeca-banker på rad. Du får Dye Pack Jammer.',
+        tip: 'Ta Dye Pack Jammer fra pulten før du går. Ta på masken før hver bank, og true vaktene med en gang.',
       },
       {
         id: 'clonin-keys',
         name: "Clonin' Keys, Makin' GS",
         task: 'Steal the Zorrusso for Randy',
         summary: 'Stjel en dyr Zorrusso til Randy.',
-        tip: 'Randy har egne bilbestillinger («Randy\'s Wish List») med et eget trofé.',
+        tip: "Kjør fort til Randy. Kjører du sakte, fylles sporingen og politiet varsles. Er bilen nesten uten skader, får du $10 000 ekstra. Randy har også egne bilbestillinger («Randy's Wish List») med et eget trofé.",
       },
       {
         id: 'sinfrontera-national-bank',
         name: 'Sinfrontera National Bank',
         task: 'Scope Out the Bank',
         summary: 'Rekognosering av banken. Første forberedelse til Cartel-ranet.',
+        steps: [
+          'Gå inn hovedinngangen og len deg mot bordet ved Jason.',
+          'Bruk Focus og inspiser kameraene over skranken, mannen i rosa dress, de to vaktene ved heisen og sikkerhetspanelet.',
+          'Gå opp til Raul og Andrea og sett deg.',
+        ],
         tip: 'Se nøye etter vakter, kameraer og utganger. Det gjør selve ranet lettere.',
       },
       {
         id: 'security-expert',
         name: 'Security Expert',
-        summary: 'Møt Nicole og planlegg sikkerheten.',
+        summary: 'Hent sikkerhetseksperten Nicole ut av et bevoktet hus i Waning Sands og kjør henne til planleggingsrommet i Stockyard.',
+        tip: 'Hold deg rett bak Jason når dere bærer Nicole ut, så ser ikke vaktene deg.',
       },
       {
         id: 'ride-or-die',
-        choices: [
-          {
-            "question": "Joggesko til utestedet",
-            "options": [
-              {
-                "label": "Pruting og basketball",
-                "result": "Prut, følg selgeren ut og treff ham med basketballen. Da får du skoene gratis.",
-                "best": true
-              },
-              {
-                "label": "Betal $1 580",
-                "result": "Enkelt, men dyrt."
-              },
-              {
-                "label": "Ingen sko",
-                "result": "Bestikk dørvakten med $250."
-              }
-            ]
-          }
-        ],
         name: 'Ride Or Die',
         task: "Meet Dre'Quan",
         character: 'Jason',
         summary: "Hjelp Dre'Quan med et oppdrag.",
+        tip: 'Velg «Show Shoes» hos dørvakten, så slipper du inn gratis.',
+        choices: [
+          {
+            question: 'Joggesko til utestedet',
+            options: [
+              {
+                label: 'Pruting og basketball',
+                result: 'Prut, følg selgeren ut og treff ham med basketballen. Da får du skoene gratis.',
+                best: true,
+              },
+              {
+                label: 'Betal $1 580',
+                result: 'Enkelt, men dyrt.',
+              },
+              {
+                label: 'Ingen sko',
+                result: 'Bestikk dørvakten med $250.',
+              },
+            ],
+          },
+        ],
       },
       {
         id: 'heist-planning',
         name: 'Heist Planning',
         summary: 'Raul samler et lag til ranet av Sinfrontera National Bank. Først kommer forberedelsene.',
+        steps: [
+          'Fullfør forberedelsene: Sinfrontera National Bank, Security Expert, Company Property, Safe Word, The Missing Link og Hidden Charges.',
+        ],
       },
       {
         id: 'company-property',
         name: 'Company Property',
         task: 'Meet Brian',
+        character: 'Begge',
         summary: 'En jobb med en våpenforsendelse.',
+        warning: 'Ikke mist kasser fra lasteplanet. Tapt last gir færre ladninger i Hidden Charges og mindre tid i The Cartel Heist. Mister du noe, start fra siste sjekkpunkt.',
       },
       {
         id: 'the-missing-link',
-        choices: [
-          {
-            "question": "Avhøret av Monty",
-            "options": [
-              {
-                "label": "Kom gjennom alle spørsmålene uten å drukne ham",
-                "result": "Gir poeng til Professional-profil.",
-                "best": true
-              },
-              {
-                "label": "Sett ham på land eller slipp ham til alligatoren",
-                "result": "Ingen kjent konsekvens."
-              }
-            ],
-            "tip": "Ta Montys 1992-pistol i fotorommet. Den finnes bare her."
-          }
-        ],
         name: 'The Missing Link',
         task: 'Meet Andrea',
         character: 'Lucia',
-        summary: 'Hanekamp og nye kontakter.',
+        summary: 'Lucia og Andrea henter Monty fra en fest i Watson Bay. Etterpå avhører Jason ham sammen med Raul.',
+        choices: [
+          {
+            question: 'Avhøret av Monty',
+            options: [
+              {
+                label: 'Kom gjennom alle spørsmålene uten å drukne ham',
+                result: 'Gir poeng til Professional-profil.',
+                best: true,
+              },
+              {
+                label: 'Sett ham på land eller slipp ham til alligatoren',
+                result: 'Ingen kjent konsekvens.',
+              },
+            ],
+            tip: 'Ta Montys 1992-pistol i fotorommet. Den finnes bare her.',
+          },
+        ],
       },
       {
         id: 'safe-word',
-        choices: [
-          {
-            "question": "Blir du med på filminnspillingen?",
-            "options": [
-              {
-                "label": "Nei takk",
-                "result": "Ingen konsekvens.",
-                "best": true
-              },
-              {
-                "label": "Bli med",
-                "result": "Lucia blir sur, og forholdet går ned."
-              }
-            ]
-          }
-        ],
         name: 'Safe Word',
         task: 'Steal the Practice Safe',
+        character: 'Begge',
         summary: 'Stjel en øvingssafe og lær hvordan man åpner den.',
-        tip: 'Teknikken du lærer her bruker du under Cartel-ranet.',
+        tip: "Teknikken du lærer her bruker du under Cartel-ranet. Åpne øvingssafen helt før du avslutter. Da får du Gil's Kalinga .50 og $1 500, og det får du ikke senere.",
+        choices: [
+          {
+            question: 'Blir du med på filminnspillingen?',
+            options: [
+              {
+                label: 'Nei takk',
+                result: 'Ingen konsekvens.',
+                best: true,
+              },
+              {
+                label: 'Bli med',
+                result: 'Lucia blir sur, og forholdet går ned.',
+              },
+            ],
+          },
+        ],
       },
       {
         id: 'cooties',
@@ -778,67 +1057,63 @@ export const chapters: Chapter[] = [
       },
       {
         id: 'hidden-charges',
-        choices: [
-          {
-            "question": "Planter dere ladningene sammen?",
-            "options": [
-              {
-                "label": "Sammen",
-                "result": "Forholdet går opp, og du får mer tid i The Cartel Heist.",
-                "best": true
-              },
-              {
-                "label": "Hver for dere",
-                "result": "Ingen bonus."
-              }
-            ],
-            "confidence": "middels"
-          }
-        ],
         name: 'Hidden Charges',
         task: 'Prepping the Explosives',
         summary: 'Møt gjengen og gjør klar sprengstoffet.',
+        tip: 'Du får opptil tre ladninger, avhengig av hvor mye last du beholdt i Company Property. Hver ladning gir mer tid i ranet. Byggeplassen ved vestre mast melder deg, så vær rask der.',
+        choices: [
+          {
+            question: 'Planter dere ladningene sammen?',
+            options: [
+              {
+                label: 'Sammen',
+                result: 'Forholdet går opp, og du får mer tid i The Cartel Heist.',
+                best: true,
+              },
+              {
+                label: 'Hver for dere',
+                result: 'Ingen bonus.',
+              },
+            ],
+            confidence: 'middels',
+          },
+        ],
       },
       {
         id: 'bricked-up',
-        choices: [
-          {
-            "question": "Tar du med deg mursteinene til Boobie?",
-            "options": [
-              {
-                "label": "Ta dem med",
-                "result": "Du får $3 500.",
-                "best": true
-              },
-              {
-                "label": "Dra uten",
-                "result": "Du mister $3 500."
-              }
-            ],
-            "confidence": "middels"
-          }
-        ],
         name: 'Bricked Up',
         task: 'Return to the Apartment',
         character: 'Begge',
         summary: 'Jason og Lucia jobber for Boobie.',
-      },
-      {
-        id: 'south-leonida-real-estate',
-        name: 'South Leonida Real Estate',
-        task: 'Meet Mia',
-        character: 'Lucia',
-        summary: 'Mia og M7-organisasjonen.',
+        tip: 'Den røde bagen med mursteinene ligger ved enden av bordet i det første rommet. Ta den før du går ut av rommet, for du kan ikke hente den senere.',
+        warning: 'Parker utenfor det røde området på kartet. Står bilen foran bygget, blir den tauet bort.',
+        choices: [
+          {
+            question: 'Tar du med deg mursteinene til Boobie?',
+            options: [
+              {
+                label: 'Ta dem med',
+                result: 'Du får $3 500 og Professional-bonus.',
+                best: true,
+              },
+              {
+                label: 'Dra uten',
+                result: 'Du mister $3 500.',
+              },
+            ],
+            confidence: 'høy',
+          },
+        ],
       },
       {
         id: 'the-cartel-heist',
         name: 'The Cartel Heist',
         task: 'Start the Heist',
         character: 'Begge',
-        tag: 'Ran',
         summary: 'Bankranet med gjengen til Raul. Kapittel 3 avsluttes her.',
-        warning: 'Lagre manuelt før du starter ranet.',
-        tip: 'Fyll opp med ammunisjon og rustning, og velg et våpen du treffer godt med på mellomdistanse.',
+        tip: 'Fyll opp med ammunisjon og rustning, og velg et våpen du treffer godt med på mellomdistanse. Med alle tre ladningene har du i underkant av 11 minutter. Ta bunkene i midten av hvelvet først.',
+        warning: 'Lagre manuelt i en egen lagringsplass før du starter ranet. Hovedoppdrag kan ikke spilles på nytt. Velger du «Hang Out» etterpå, kan du kjøre fritt til du går inn i Bayside-leiligheten. Da starter kapittel 4, og leiligheten er borte.',
+        tag: 'Ran',
       },
     ],
   },
@@ -854,30 +1129,33 @@ export const chapters: Chapter[] = [
         id: 'ocean-beach',
         name: 'Ocean Beach',
         character: 'Begge',
-        summary: 'Jason og Lucia flytter inn i Vice City.',
+        summary: 'Jason og Lucia flytter fra leiligheten i Bayside til rom 701 på Y Hotel.',
       },
       {
         id: 'another-life',
         name: 'Another Life',
         character: 'Lucia',
-        summary: 'Lucia sitt personlige kapittel begynner.',
+        summary: 'Et tilbakeblikk der Lucia er hjemme med sønnen Tomás.',
       },
       {
         id: 'pool-day',
         name: 'Pool Day',
         character: 'Begge',
         summary: 'En dag ved bassenget med Jason og Lucia.',
+        tip: "Oppdraget har ingen markør. Gå ut på balkongen til Lucia. Eddie Acosta inviterer dere på fest her, og det åpner Attend Eddie Acosta's Party.",
       },
       {
         id: 'company-cars',
         name: 'Company Cars',
         task: 'Speak to the Concierge',
+        character: 'Begge',
         summary: 'Få tak i kjøretøy via concierge-tjenesten.',
       },
       {
         id: 'lawyer-up',
         name: 'Lawyer Up',
         task: 'Meet Abe Gonzalez',
+        character: 'Begge',
         summary: 'Møt advokaten Abe Gonzalez.',
         tip: 'Abe tar seg godt betalt. Ha penger på bok når honoraret skal betales.',
       },
@@ -885,7 +1163,19 @@ export const chapters: Chapter[] = [
         id: 'party-hard',
         name: 'Party Hard',
         task: 'Work Personal Security',
+        character: 'Begge',
         summary: 'Jobb som livvakt på en kjendisfest.',
+        tip: "Rett etter oppdraget kommer Pay Abe's Fee. Du må sende $75 000 til advokatfirmaet i BuckMe for å komme videre i historien. Ha pengene klare.",
+      },
+      {
+        id: 'pay-abes-fee',
+        name: "Pay Abe's Fee",
+        character: 'Begge',
+        summary: 'Send $75 000 til advokatfirmaet til Abe i BuckMe. Du kommer ikke videre i historien før det er betalt.',
+        steps: [
+          'Åpne BuckMe-appen og send $75 000 til advokatfirmaet.',
+        ],
+        tip: 'Oppdraget kommer rett etter Party Hard. Spar opp pengene i god tid.',
       },
       {
         id: 'heavy-lifting',
@@ -898,6 +1188,7 @@ export const chapters: Chapter[] = [
         id: 'photo-shoot',
         name: 'Photo/Shoot',
         task: 'Shoot a Promo',
+        character: 'Begge',
         summary: "Promo-fotografering for Dre'Quan.",
       },
       {
@@ -905,53 +1196,77 @@ export const chapters: Chapter[] = [
         name: 'Making Gainz',
         task: 'Meet Raul',
         character: 'Lucia',
+        summary: 'Lucia trener på Ajax Gym for å komme nær Nate.',
+        warning: 'Etter dette oppdraget kan ikke Jason og Lucia være sammen ute før VCIA Takedown er ferdig. De kan bare møtes på hotellrommet.',
         tag: 'VCIA',
-        summary: 'Treningsoppdrag knyttet til planen til Raul.',
+        choices: [
+          {
+            question: 'Nate tilbyr Lucia steroider. Tar hun dem?',
+            options: [
+              {
+                label: 'Decline',
+                result: 'Standardvalget. Lucia beholder utseendet sitt.',
+                best: true,
+              },
+              {
+                label: 'Accept',
+                result: 'Lucia får mer styrke, og kroppen hennes endres resten av spillet.',
+              },
+            ],
+          },
+        ],
       },
       {
         id: 'blood-sweat-and-gear',
         name: 'Blood Sweat and Gear',
         task: 'Work Out',
         character: 'Lucia',
+        summary: 'Lucia trener på Trauma Floor på Ajax Gym for å vinne tilliten til gjengen til Kordell.',
         tag: 'VCIA',
-        summary: 'Lucia trener etter Making Gainz. Bare PowerPyx har med dette oppdraget.',
       },
       {
         id: 'too-much-baggage',
         name: 'Too Much Baggage',
         task: 'Scope Out the Airport',
         character: 'Jason',
+        summary: 'Jason jobber som bagasjearbeider på flyplassen og planter en lytteenhet.',
         tag: 'VCIA',
-        summary: 'Rekognoser flyplassen.',
       },
       {
         id: 'watch-it',
         name: 'Watch It',
         task: "Meet Dre'Quan",
         character: 'Jason',
+        summary: "Hjelp Dre'Quan å se ut som en plateselskapssjef foran klubbeieren Royce Jones.",
         tag: 'VCIA',
-        summary: 'En jobb som involverer en nattklubbeier.',
+      },
+      {
+        id: 'call-nate',
+        name: 'Call Nate',
+        character: 'Lucia',
+        summary: 'Ring Nate for å starte Cash Injections. Ringer du ikke, ringer han selv etter omtrent et døgn i spillet.',
       },
       {
         id: 'cash-injections',
         name: 'Cash Injections',
         character: 'Lucia',
+        summary: 'Lucia henger med Nate og hjelper ham når en avtale går galt.',
         tag: 'VCIA',
-        summary: 'Bruk kontaktene til Nate til ranet.',
       },
       {
         id: 'amateur-hour',
         name: 'Amateur Hour',
         character: 'Lucia',
+        summary: 'Hjelp Francisco (Cisco) å kreve inn penger han har til gode.',
         tag: 'VCIA',
-        summary: 'Konfronter regissøren sammen med Cisco.',
       },
       {
         id: 'dirty-work',
         name: 'Dirty Work',
         task: 'Deal with Raina',
-        tag: 'VCIA',
+        character: 'Begge',
         summary: 'Jobb for Raina og forbered flyplassen.',
+        tag: 'VCIA',
       },
       {
         id: 'adventures-in-babysitting',
@@ -966,24 +1281,44 @@ export const chapters: Chapter[] = [
         task: "Meet Dre'Quan",
         character: 'Jason',
         summary: "Stjel utpressingsmateriale for Dre'Quan.",
+        tip: 'Ved den låste døren: ta figuren med hånden som holder en mikrofon. Det er symbolet som mangler på veggen. Vent til det er natt før du går inn.',
       },
       {
         id: 'power-play',
         name: 'Power Play',
         character: 'Lucia',
+        summary: 'Lucia besøker Kordell, mens Jason sniker seg inn og fotograferer ranplanene til gjengen.',
         tag: 'VCIA',
-        summary: 'Skaff informasjon til ranet.',
       },
       {
         id: 'childs-play',
         name: "Child's Play",
         task: 'Rescue Rafa from Kidnappers',
+        character: 'Begge',
         summary: 'Rafa er kidnappet og må reddes.',
       },
       {
         id: 'headliners',
         name: 'Headliners',
+        character: 'Begge',
         summary: 'Lanseringsfest med Real Dimez på VYB.',
+        choices: [
+          {
+            question: 'Hvilke tre grupper får VIP-bord?',
+            options: [
+              {
+                label: 'Donatello Lambrini, KD og spillutviklerne',
+                result: 'Donatello og KD gir flest følgere, og spillutviklerne betaler mest på forhånd. Det gir mest penger på slutten.',
+                best: true,
+              },
+              {
+                label: 'Andre grupper',
+                result: 'Mindre betaling. Utbetalingen avhenger av hvem du velger.',
+              },
+            ],
+            tip: 'Når du må frigjøre et bord, send bort spillutviklerne. Du beholder forhåndsbetalingen deres.',
+          },
+        ],
       },
       {
         id: 'close-surveillance',
@@ -997,31 +1332,32 @@ export const chapters: Chapter[] = [
         name: 'Delivery Method',
         task: 'Help Andrea',
         character: 'Jason',
+        summary: 'Jason bryter seg inn hos TSS på flyplassen og legger Lucias fingeravtrykk inn i databasen.',
         tag: 'VCIA',
-        summary: 'Undercover-forberedelser sammen med Andrea.',
       },
       {
         id: 'team-building',
         name: 'Team Building',
         task: 'Meet Kordell',
         character: 'Lucia',
+        summary: 'Kordell tar med Lucia på en burkamp og introduserer henne for flere folk.',
         tag: 'VCIA',
-        summary: 'Rekrutter folkene til Kordell.',
       },
       {
         id: 'fully-catered',
         name: 'Fully Catered',
-        tag: 'VCIA',
+        character: 'Begge',
         summary: 'Stjel cateringbilen.',
+        tag: 'VCIA',
       },
       {
         id: 'vcia-takedown',
         name: 'VCIA Takedown',
         character: 'Begge',
-        tag: 'Ran',
         summary: 'Det store ranet på flyplassen.',
-        warning: 'Lagre manuelt før du starter. Kjent feil: noen blir stående fast på «Wait for Raul\'s call to Lucia» fordi Raul aldri ringer. Det som har hjulpet: gjør ferdig Yasmani-oppdragene, tøm varslene på telefonen til Lucia, sørg for at Jason og Lucia ikke henger sammen, lagre som Lucia på hotellrommet, slå konsollen helt av, last lagringen og gå ut av rommet alene som Lucia. Ringer Valentina, gjør oppdraget hennes og betal advokaten, så skal Raul ringe. Ikke lagre over den gamle lagringen. Beebom skriver at 01.003.000 retter feilen, men det står ikke i patch-notatene.',
-        tip: 'Gjør ferdig alle VCIA-forberedelsene. Fyll helse og rustning, og sett inn kontanter i banken først.',
+        tip: 'Gjør ferdig alle VCIA-forberedelsene og Headliners. Fyll helse og rustning, og sett inn kontanter i banken først. Plukk opp LMG-6-en til Francisco fra bakken når du forsvarer Andrea som Jason. Den er borte når du setter deg i varebilen.',
+        warning: "Lagre manuelt før du starter. Kjent feil: noen blir stående fast på «Wait for Raul's call to Lucia» fordi Raul aldri ringer. Det som har hjulpet: gjør ferdig Yasmani-oppdragene, tøm varslene på telefonen til Lucia, sørg for at Jason og Lucia ikke henger sammen, lagre som Lucia på hotellrommet, slå konsollen helt av, last lagringen og gå ut av rommet alene som Lucia. Ringer Valentina, gjør oppdraget hennes og betal advokaten, så skal Raul ringe. Ikke lagre over den gamle lagringen. Beebom skriver at 01.003.000 retter feilen, men det står ikke i patch-notatene.",
+        tag: 'Ran',
       },
       {
         id: 'tie-up-loose-ends',
@@ -1034,12 +1370,29 @@ export const chapters: Chapter[] = [
         name: 'Sunset',
         character: 'Begge',
         summary: 'Jason og Lucia finner ut hva som skjedde etter ranet.',
+        warning: 'Point of no return. Når du henter beskjeden i resepsjonen, starter Sunset og du mister fri roaming til etter Operation Savage Glory i kapittel 5. Gjør ferdig det du vil og lagre manuelt først.',
       },
       {
         id: 'starting-from-zero',
         name: 'Starting From Zero',
         character: 'Begge',
-        summary: 'Siste hendelser i kapittel 4.',
+        summary: 'Jason og Lucia er på flukt. Hent harddisken og møt Giorgio i penthouse-leiligheten hans.',
+        choices: [
+          {
+            question: 'Giorgio gir Jason en pistol. Skyter du Mattia?',
+            options: [
+              {
+                label: 'La tiden gå ut',
+                result: 'Ingenting skjer.',
+                best: true,
+              },
+              {
+                label: 'Skyt',
+                result: 'Pistolen er ikke ladd, så Mattia blir ikke skadet. Én guide sier at Jason får et Ruthless-merke i Criminal Profile.',
+              },
+            ],
+          },
+        ],
       },
     ],
   },
@@ -1054,101 +1407,106 @@ export const chapters: Chapter[] = [
       {
         id: 'bird-in-the-hand',
         name: 'Bird in the Hand',
-        summary: 'Stjel kjøretøyet som trengs til neste operasjon.',
+        character: 'Begge',
+        summary: 'Stjel et helikopter fra militærbasen for Giorgio.',
       },
       {
         id: 'taking-liberties',
         name: 'Taking Liberties',
         character: 'Begge',
-        summary: 'Paret setter i gang neste del av planen.',
+        summary: 'Møt Giorgio i spaen og bli med ham til kontoret. Bare mellomsekvenser.',
       },
       {
         id: 'doggie-bag',
         name: 'Doggie Bag',
         task: 'Meet Vinny',
-        summary: 'Finn smuglervarene Vinny er ute etter.',
+        character: 'Lucia',
+        summary: 'Snik deg om bord på cruiseskipet og stjel Rocco, sporhunden til kystvakten.',
+        tip: 'Pistolen til Lucia har ikke-dødelig ammunisjon. Rydd vaktene rundt Rocco før du løfter ham, for da kommer politiet.',
       },
       {
         id: 'vc-baby',
-        choices: [
-          {
-            "question": "Mattia ber om hjelp. Hjelper du ham?",
-            "options": [
-              {
-                "label": "Help Him",
-                "result": "Du kjører ham til sykehuset i tide, og Jason og Mattia blir venner igjen.",
-                "best": true
-              },
-              {
-                "label": "Refuse",
-                "result": "Mattia hopper fra balkongen, og Dardan kjører ham i stedet."
-              }
-            ],
-            "tip": "Bare sluttscenen endres. Ingen belønning."
-          }
-        ],
         name: 'VC Baby',
         task: 'Talk to Mattia',
         summary: 'Mattia trenger hjelp.',
+        tip: 'Hjelper du Mattia, må du kjøre ham til sykehuset på under fire minutter. Unngå politibiler.',
+        choices: [
+          {
+            question: 'Mattia ber om hjelp. Hjelper du ham?',
+            options: [
+              {
+                label: 'Help Him',
+                result: 'Du kjører ham til sykehuset. En scene under rulleteksten endres.',
+                best: true,
+              },
+              {
+                label: 'Refuse',
+                result: 'Oppdraget slutter med en gang. Mattia hopper fra balkongen, brekker beinet og blir kjørt til sykehuset.',
+              },
+            ],
+            tip: 'Bare en scene under rulleteksten endres. Ingen belønning.',
+          },
+        ],
       },
       {
         id: 'operation-savage-glory',
         name: 'Operation Savage Glory',
-        summary: 'Få tilbake forsendelsen.',
+        summary: 'Spreng broene, finn lasten med Rocco og fly den ut fra kystvaktbasen.',
+        tip: 'Etter oppdraget får du tilbake våpen, utstyr og antrekk, og fri roaming kommer tilbake. Du får også Pegassi Residences.',
       },
       {
         id: 'honest-abe',
         name: 'Honest Abe',
         character: 'Begge',
         summary: 'Forhandle frem en avtale med Abe.',
-        tip: 'Ha penger klare. Én guide nevner at Abes honorar skal betales igjen før Protective Custody.',
+        tip: 'Ha penger klare. Etter møtet må du sende Abe $150 000 i BuckMe før Protective Custody. Penger du har på brukskontoen forsvinner når finalen starter, så sett resten inn i Family Savings.',
       },
       {
         id: 'unfinished-business',
         name: 'Unfinished Business',
         character: 'Begge',
-        summary: 'Avtalen om harddisken er nesten i havn. Du må velge mellom Abes tilbud og å rydde opp selv.',
+        summary: 'Siste fri roaming før finalen. Betal Abe $150 000 i BuckMe og gå tilbake til kontoret hans.',
         warning: 'Guidene kaller dette point of no return. Gjør ferdig det du vil i fri modus, og lagre manuelt før du starter.',
       },
       {
         id: 'protective-custody',
-        choices: [
-          {
-            "question": "Før kontoret til Abe: fortsetter du til finalen?",
-            "options": [
-              {
-                "label": "Postpone",
-                "result": "Du blir i fri roaming og kan gjøre ferdig resten.",
-                "best": true
-              },
-              {
-                "label": "Fortsett",
-                "result": "Protective Custody og The End of the Road spilles i ett. Lagre manuelt før."
-              }
-            ]
-          },
-          {
-            "question": "Méndez gir seg. Skyter du, eller venter du på avtalen?",
-            "options": [
-              {
-                "label": "Shoot",
-                "result": "Kommer først og fører videre til The End of the Road og de beste sluttene.",
-                "best": true
-              },
-              {
-                "label": "Vent ca. ett minutt: Take Deal",
-                "result": "Er dere fortsatt sammen, lurer Méndez dere: skjult dårlig slutt med hodeskaller i sumpen. Har dere slått opp, kan Jason rømme med Rocco (krever Professional-profiler og minst $500 000 spart)."
-              }
-            ],
-            "tip": "Er forholdet dårlig, kan Jason og Lucia slå opp i starten av oppdraget. Da ender historien i Giorgios tårn og når aldri broen.",
-            "confidence": "middels"
-          }
-        ],
         name: 'Protective Custody',
         task: 'Meet with Abe',
         summary: 'Siste oppdrag før avslutningen.',
+        tip: 'Ender historien i tårnet fordi forholdet er dårlig, kommer et siste valg etter at Méndez er drept. Defend Jason: begge dør. Stay Down: Jason dør og Lucia overlever.',
         warning: 'Lagre manuelt her. Det er ingen mulighet til å spille oppdrag på nytt.',
-        tip: 'Usikkert, bare én kilde (Gameblog): ender historien i tårnet fordi forholdet er dårlig, og du dreper Méndez, kan du velge å forsvare Jason. Gjør du det, dør begge. Lar du være, dør Jason og Lucia blir benådet.',
+        choices: [
+          {
+            question: 'Før kontoret til Abe: fortsetter du til finalen?',
+            options: [
+              {
+                label: 'Postpone',
+                result: 'Du blir i fri roaming og kan gjøre ferdig resten.',
+                best: true,
+              },
+              {
+                label: 'Fortsett',
+                result: 'Protective Custody og The End of the Road spilles i ett. Lagre manuelt før.',
+              },
+            ],
+          },
+          {
+            question: 'Méndez gir seg. Skyter du, eller venter du på avtalen?',
+            options: [
+              {
+                label: 'Shoot',
+                result: 'Kommer først og fører videre til The End of the Road og de beste sluttene.',
+                best: true,
+              },
+              {
+                label: 'Vent ca. ett minutt: Take Deal',
+                result: 'Er dere fortsatt sammen, lurer Méndez dere: skjult dårlig slutt med hodeskaller i sumpen. Har dere slått opp, kan Jason rømme med Rocco (krever Professional-profiler og minst $500 000 spart).',
+              },
+            ],
+            tip: 'Er forholdet dårlig, kan Jason og Lucia slå opp i starten av oppdraget. Da ender historien i Giorgios tårn og når aldri broen.',
+            confidence: 'middels',
+          },
+        ],
       },
       {
         id: 'the-end-of-the-road',

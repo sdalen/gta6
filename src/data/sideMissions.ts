@@ -47,7 +47,7 @@ export const sideMissions: OptionalMission[] = [
     chapter: '1',
     character: 'Jason',
     appearsAfter: 'feng-shui',
-    note: 'Fiskeutfordring fra Cal. Han sender SMS etter Feng Shui. Den forsvinner ikke etter kapittel 1, så du kan ta den senere. Teller ikke for Strangers & Freaks-troféet.',
+    note: 'Fiskeutfordring fra Cal. Han sender SMS etter Feng Shui. Den forsvinner ikke etter kapittel 1, så du kan ta den senere. Teller ikke for Strangers & Freaks-troféet. Etter Tourist Trap er fiskingen med Cal borte en stund, men den kommer tilbake.',
     steps: [
       'Godta utfordringen fra Cal.',
       'Skaff en båt. I kapittel 1 kan du bruke båten ved huset til Jason. Senere kan du ta en fiskebåt ved bryggen ved The Rusty Anchor.',
@@ -65,7 +65,7 @@ export const sideMissions: OptionalMission[] = [
     name: 'Search the Dive Sites',
     chapter: '1',
     appearsAfter: 'island-dreams',
-    note: 'Skattedykking for Kenton. Han sender SMS med vrak etter Island Dreams, og flere vrak kommer etter hvert. Teller ikke for Strangers & Freaks. Etter tre vrak kommer Check in with Kenton. Det siste oppdraget hans, Maritime Dispute i kapittel 3, gir troféet This Was No Boat Accident. Vrakene finner du under Samleobjekter.',
+    note: 'Skattedykking for Kenton. Han sender SMS med vrak etter Island Dreams, og flere vrak kommer etter hvert. Teller ikke for Strangers & Freaks. Etter tre vrak kommer Check in with Kenton. Det siste oppdraget hans, Maritime Dispute i kapittel 3, gir troféet This Was No Boat Accident. Vrakene finner du under Samleobjekter. Etter Tourist Trap er dykkingen med Kenton borte en stund, men den kommer tilbake.',
     steps: [
       'Etter Island Dreams sender Kenton SMS med de første vrakene. Søkesirkler dukker opp i havet rundt Key Lento.',
       'Ta på dykkerutstyret fra de gule tankene bak på båten eller fra bryggen ved butikken til Kenton. Da får du også metalldetektor og harpunen Arras Bullhead.',
@@ -81,7 +81,7 @@ export const sideMissions: OptionalMission[] = [
   {
     name: 'Check Out McKittrick Farm',
     chapter: '2',
-    note: 'Første oppdrag for Kyle. Det starter når du leser en av flygebladene hans, for eksempel på veggen utenfor resepsjonen på Starlet Motel. Både Jason og Lucia kan ta det. Det gir $400 og teller for Strangers & Freaks. Ingen guide sier hva som skjer hvis du krasjer flyet. Krasjer du før du har landet og snakket med Kyle, er oppdraget ikke fullført.',
+    note: 'Første oppdrag for Kyle. Det starter når du leser en av flygebladene hans, for eksempel på veggen utenfor resepsjonen på Starlet Motel. Både Jason og Lucia kan ta det. Det gir $400 og teller for Strangers & Freaks. To guider melder at de senere oppdragene til Kyle kan stoppe opp hvis Kyle dør eller flyet krasjer. Det kan koste Strangers & Freaks, så lagre først. Krasjer du før du har landet og snakket med Kyle, er oppdraget ikke fullført.',
     stops: [
       {
         title: 'Flygebladet',
@@ -166,8 +166,8 @@ export const sideMissions: OptionalMission[] = [
   {
     name: "Dunk's Robbery Tips",
     chapter: '2',
-    appearsAfter: 'slam-dunk',
-    note: 'Dunk tipser om steder som er lette å rane. Én guide sier tipsene åpner seg etter Slam Dunk, mens en annen plasserer dem i kapittel 3. Du selger byttet hos Dunk.',
+    appearsAfter: 'coffee-break',
+    note: 'Dunk tipser om to steder som er lette å rane: Avery Pawn og Kingpin Bowling i Port Gellhorn (Hit Avery Pawn og Hit Kingpin Bowling). Begge kommer på kartet etter Coffee Break. Kingpin Bowling gir haglen Gutterball Moreland 850 og en luksusklokke. Ingen av dem forsvinner. Du selger byttet hos Dunk.',
     steps: [
       'Sjekk meldingene fra Dunk eller Dunk\'s Robbery Tips på kartet. Lost Vista og Scattered Pines kommer først. 24/7 kommer når begge tilhenger-jobbene er gjort.',
       'Lost Vista (piller): Kom inn fra den gjørmete bakken bak tilhengerne. Bruk den grønne tilhengeren som merke. Gå inn i den grønn-hvite tilhengeren. Ta to poser på bordet i stua og to på soverommet. Går du uten å slåss med vaktene, blir jobben ikke-dødelig.',
@@ -208,10 +208,20 @@ export const sideMissions: OptionalMission[] = [
   },
   {
     name: 'Pick Up a Gun',
+    location: {
+      x: -6747,
+      y: 4041,
+      z: 5,
+      precision: 'landemerke',
+      place: 'Gellhorn Outfitters, Port Gellhorn',
+      note: 'punktet er hentet fra GTABase-kartet',
+    },
+    missable: true,
+    before: 'checking-out',
     chapter: '2',
     character: 'Lucia',
     appearsAfter: 'girls-trip',
-    note: 'Kort valgfritt oppdrag som kommer på kartet etter Girls\' Trip.',
+    note: "Kort valgfritt oppdrag som kommer på kartet etter Girls' Trip. Kjøp eller hent et våpen i Gellhorn Outfitters. Én guide sier at det forsvinner når du starter Checking Out.",
     steps: [
       'Gå til våpenbutikken i Port Gellhorn.',
       'Kjøp et våpen, eller ta ut et du allerede eier fra det grønne våpenskapet. Det er gratis. Billigste nye våpen er Scorpio Nipper .38 til $495.',
@@ -219,9 +229,17 @@ export const sideMissions: OptionalMission[] = [
   },
   {
     name: 'Impounded Vehicle',
+    location: {
+      x: -6249,
+      y: 3180,
+      z: 5,
+      precision: 'landemerke',
+      place: 'beslagstomta i Port Gellhorn',
+      note: 'punktet er hentet fra GTABase-kartet',
+    },
     chapter: '2',
-    appearsAfter: 'breakfast-run',
-    note: 'Bilen til Lucia havner automatisk på beslagstomta etter Breakfast Run. Den vises som et grønt bilikon på kartet, ved politistasjonen i Port Gellhorn.',
+    appearsAfter: 'coffee-break',
+    note: 'Bilen til Lucia havner på beslagstomta under Breakfast Run. Etter Coffee Break vises den som et grønt bilikon på kartet, ved politistasjonen i Port Gellhorn.',
     steps: [
       'Kjør gjennom gjerdet til beslagstomta. De to politifolkene ser deg, og du får to stjerner.',
       'Hopp inn i bilen til Lucia og rist av deg politiet.',
@@ -411,7 +429,7 @@ export const sideMissions: OptionalMission[] = [
   {
     name: "Attend Eddie Acosta's Party",
     chapter: '4',
-    appearsAfter: 'another-life',
+    appearsAfter: 'pool-day',
     note: 'Eddie Acosta snakker med deg i baren under Pool Day. Noen dager senere sender han en invitasjon til fest i Heathcliff Heights. Gå alene. Det er en svindel, og oppdraget teller ikke for Strangers & Freaks.',
     steps: [
       'Gå alene til Heathcliff Heights midt i Vice City. Eddie ringer når du går inn i lobbyen.',
@@ -539,7 +557,7 @@ export const sideMissions: OptionalMission[] = [
     name: "That's Where the Money Is...",
     chapter: '4',
     appearsAfter: 'vcia-takedown',
-    note: 'Yasmani har et tips om en verdibil etter VCIA Takedown. Første bankhvelv-ran. Etterpå selger han tips om verdibiler, så du kan rane hvelv igjen. Tar du dette før Steal the Gold Blammer og Yasmani\'s Bank Jobs, hopper spillet over dem. Det påvirker ikke 100 %.',
+    note: "Yasmani har et tips om en verdibil etter VCIA Takedown. Første bankhvelv-ran. Etterpå selger han tips om verdibiler, så du kan rane hvelv igjen. Det er ikke bekreftet at oppdraget hopper over Steal the Gold Blammer og Yasmani's Bank Jobs.",
     steps: [
       'Gå inn på Café Orquídea i Ocean Beach og sett deg ved vinduet. Verdibilen kjører forbi.',
       'Følg bilen på god avstand så sjåføren ikke ser deg.',
@@ -733,6 +751,7 @@ export const sideMissions: OptionalMission[] = [
   // ERSTATNING: erstatter dagens korte «Race Against Yago»-oppføring i extras.ts
   {
     name: 'Race Against Yago',
+    before: 'the-cartel-heist',
     chapter: '3',
     character: 'Jason',
     missable: true,
@@ -1115,7 +1134,7 @@ export const sideMissions: OptionalMission[] = [
   {
     name: "Yasmani's Bank Jobs",
     chapter: '4',
-    note: 'Yasmani selger tips om banker i kapittel 4. Du betaler for tipset. Tar du That\'s Where the Money Is… først, hopper spillet over disse jobbene. Det påvirker ikke 100 %. Kilde: PowerPyx.',
+    note: "Yasmani selger tips om banker i kapittel 4. Du betaler for tipset. Det er ikke bekreftet at That's Where the Money Is… hopper over disse jobbene.",
     steps: [
       'Kjøp et banktips fra Yasmani.',
       'Bruk Snap Gun på dørene bak skranken.',
@@ -1127,7 +1146,7 @@ export const sideMissions: OptionalMission[] = [
   {
     name: 'Find Cars for Wyman',
     chapter: '2',
-    note: 'Bare i Ultimate Edition. Kommer etter Collect the Dominator Buggy i kapittel 2. Jason eller Lucia. Du sporer opp fem klassiske biler, de fleste ved å skanne ting med WAiNK. Kilde: PowerPyx. Teller ikke for Strangers & Freaks.',
+    note: 'Bare i Ultimate Edition. Kommer etter Collect the Dominator Buggy i kapittel 2. Jason eller Lucia. Du sporer opp fem klassiske biler, de fleste ved å skanne ting med WAiNK. Kilde: PowerPyx. Teller ikke for Strangers & Freaks. Gjør det senest i kapittel 3. Én guide sier at oppdraget kan låse seg hvis du venter til kapittel 4.',
     steps: [
       'Gjør skanningene for hver bil. Når en bil er funnet, henter du den på bilskroten øst for Capri.',
       'Bilene står under stoppene nedenfor.',

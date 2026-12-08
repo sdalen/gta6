@@ -35,6 +35,25 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-08',
+    title: 'Hovedoppdragene er gjennomgått, og de fleste har fått kart',
+    summary: 'Alle hovedoppdragene er sjekket mot oppdaterte guider. 96 oppdrag har fått nye eller rettede steg, tips, valg eller figurer, og 63 viser nå på kartet hvor de starter. Viktigst: etter Tourist Trap mister du saldoen på BuckMe-brukskontoen, ikke bare kontantene. Bare Family Savings (inntil $5 000) blir med. Sunset er point of no return i kapittel 4. Flere frister under «Husk før du starter» er nye eller rettet, blant annet Ring the Bell!, Vanessa\'s Growler og Race Against Yago.',
+    missions: { ny: [
+        'pay-abes-fee', 'call-nate',
+      ], oppdatert: [
+        'gone-fishing', 'gear-up', 'lab-fees', 'just-a-scratch', 'unwanted-attention', 'pipework', 'hey-arnold', 'island-dreams', 'coming-home', 'clean-up-after-donnie', 'buck-me', 'down-to-earth', 'day-release', 'clear-skies', 'building-a-life', 'swamped', 'don-gone', 'recalibration', 'tourist-trap', 'home-sweet-home', 'discharge-time', 'whats-in-the-bag', 'play-nurse', 'ambulance-chaser', 'overnight-charges', 'just-moved-in', 'girls-trip', 'moses', 'how-do-i-look', 'got-pills', 'daily-driver', 'behind-on-payments', 'slam-dunk', 'breakfast-run', 'coffee-break', 'prepare-for-vice-city', 'afternoon-delight', 'checking-out', 'welcome-to-vice-city', 'dealers-choice', 'meet-the-heders', 'dubious-provenance', 'mami-knows-best', 'here-kitty-kitty', 'send-money-to-lorena', 'car-service', 'send-more-money-to-lorena', 'top-billing', 'first-impressions', 'caught-slipping', 'crosstown-traffic', 'credit-check', 'clonin-keys', 'sinfrontera-national-bank', 'security-expert', 'ride-or-die', 'heist-planning', 'company-property', 'the-missing-link', 'safe-word', 'hidden-charges', 'bricked-up', 'south-leonida-real-estate', 'the-cartel-heist', 'ocean-beach', 'another-life', 'pool-day', 'company-cars', 'lawyer-up', 'party-hard', 'photo-shoot', 'making-gainz', 'blood-sweat-and-gear', 'too-much-baggage', 'watch-it', 'cash-injections', 'amateur-hour', 'dirty-work', 'fresh-evidence', 'power-play', 'childs-play', 'headliners', 'delivery-method', 'team-building', 'fully-catered', 'vcia-takedown', 'sunset', 'starting-from-zero', 'bird-in-the-hand', 'taking-liberties', 'doggie-bag', 'vc-baby', 'operation-savage-glory', 'honest-abe', 'unfinished-business', 'protective-custody',
+      ] },
+    optional: { ny: [
+        'Ring the Bell!', 'Find the Lost Drugs', 'Collect the Dominator Buggy', 'Collect Felipe\'s Gift', 'Dre\'Quan\'s Gift',
+      ], oppdatert: [
+        'Get Shirley\'s Rum', 'Steal the Scooter', 'Catch a Bigger Fish', 'Search the Dive Sites', 'Thrillbillies', 'Impounded Vehicle', 'Dunk\'s Robbery Tips', 'Pick Up a Gun', 'Check Out McKittrick Farm', 'Find Cars for Wyman', 'Race Against Yago', 'Yasmani\'s Jewelry Jobs', 'Attend Eddie Acosta\'s Party', 'Bad Driver!', 'That\'s Where the Money Is...', 'Yasmani\'s Bank Jobs',
+      ] },
+    other: [
+      { text: 'South Leonida Real Estate er flyttet rett etter Mami Knows Best. Meldingen fra Mia kan ta mange spilldager, og ranet åpner seg ikke før oppdraget er gjort.' },
+      { text: 'Reglene for pengetriks er rettet: BuckMe-brukskontoen blir tømt når kapittel 2 starter.', to: href('glitcher') },
+    ],
+  },
+  {
+    date: '2026-12-08',
     title: 'Nøyaktige kartpunkter for over 1 100 ting',
     summary: '43 påskeegg har fått kartpunkt. Alle 130 stunt jumps, nesten alle samlekort og WAiNK-punkter, alle våpen, ran, treningssentre og skytebaner har fått nøyaktige punkter fra GTABase. Før var de anslått ut fra stedsnavn. Der teksten vår og GTABase beskriver ulike steder, har vi beholdt det gamle punktet.',
     updatedItems: {

@@ -71,6 +71,7 @@ export const optionalSlug = (name: string) =>
 const handwritten: OptionalMission[] = [
   {
     name: "Get Shirley's Rum",
+    appearsAfter: 'pipework',
     choices: [
       {
         "question": "Spør du ekspeditøren om fuglelydene?",
@@ -135,6 +136,7 @@ const handwritten: OptionalMission[] = [
   },
   {
     name: 'Steal the Scooter',
+    appearsAfter: 'pipework',
     chapter: '1',
     character: 'Jason',
     note: 'For naboen Shirley. Borte for godt når Tourist Trap starter.',
@@ -283,6 +285,7 @@ const handwritten: OptionalMission[] = [
   },
   {
     name: 'Thrillbillies',
+    appearsAfter: 'coffee-break',
     chapter: '2',
     note: "Valgfri jobb for Billy. Wyman tipser deg i kafeteriaen på Starlet Motel under Coffee Break. Ingen guide sier at den forsvinner, og Billys historie fortsetter i kapittel 3, men én guide anbefaler å ta den og Twist Wrist, Smash, Grab før Checking Out for sikkerhets skyld.",
     stops: [
@@ -466,6 +469,7 @@ const handwritten: OptionalMission[] = [
   },
   {
     name: "Yasmani's Jewelry Jobs",
+    appearsAfter: 'boobie-time',
     choices: [
       {
         "question": "Rolig eller knuse montrene?",
@@ -622,7 +626,7 @@ const handwritten: OptionalMission[] = [
       }
     ],
     chapter: '4',
-    note: 'Dukker opp etter Party Hard. Borte for godt når Power Play starter. Spar Felipe for å få bilen hans.',
+    note: 'Dukker opp etter Party Hard. Borte for godt når Power Play starter. Spar Felipe for å få bilen hans. To guider sier at Felipe bare dukker opp hvis The Cartel Heist ikke gikk perfekt, så det er ikke sikkert du får oppdraget.',
     missable: true,
     before: 'power-play',
     appearsAfter: 'party-hard',
@@ -728,6 +732,51 @@ const handwritten: OptionalMission[] = [
         }
       }
     ],
+  },
+  {
+    name: 'Ring the Bell!',
+    chapter: '1',
+    character: 'Jason',
+    appearsAfter: 'day-release',
+    before: 'swamped',
+    missable: true,
+    note: 'Cal sender SMS når du er på vei til Brian for Swamped. Dra til The Rusty Anchor før du møter Brian, ellers er oppdraget borte for godt. Si ja til skyss hjem, ellers får du ingen belønning. Gir T-skjorte og caps fra The Rusty Anchor.',
+    location: {
+      x: -2254,
+      y: -5273,
+      z: 5,
+      precision: 'landemerke',
+      place: 'The Rusty Anchor, Key Lento',
+      note: 'punktet er hentet fra GTABase-kartet',
+    },
+  },
+  {
+    name: 'Find the Lost Drugs',
+    chapter: '1',
+    character: 'Jason',
+    appearsAfter: 'down-to-earth',
+    note: "Du får en telefon etter Down to Earth. Let etter pakker i fire områder i sumpene i Mariana County, og selg dem hos en heler. Ikke det samme som Donnie's Lost Drugs. Ingen guide oppgir en frist, så ta det før Tourist Trap for sikkerhets skyld.",
+  },
+  {
+    name: 'Collect the Dominator Buggy',
+    chapter: '2',
+    note: "Bare i Ultimate Edition. Wyman sender melding omtrent et døgn etter Thrillbillies. Hent '67 Dominator Buggy på Paradise Garage mellom Watson Bay og Hamlet. Må gjøres før Find Cars for Wyman. Det er meldt om en feil hvis du venter lenge med å hente den.",
+  },
+  {
+    name: "Collect Felipe's Gift",
+    chapter: '4',
+    appearsAfter: 'power-play',
+    before: 'sunset',
+    missable: true,
+    note: 'Bare hvis du sparte Felipe i Bad Driver! Han har lagt igjen bilen sin til deg. Én guide sier at den står ved kapellet i Millport. Hent den før Sunset.',
+  },
+  {
+    name: "Dre'Quan's Gift",
+    chapter: '4',
+    appearsAfter: 'photo-shoot',
+    before: 'sunset',
+    missable: true,
+    note: "Noen spilldager etter Photo Shoot markerer Dre'Quan motorsykkelen SFB 1000 til KD i smuget bak Pay 'n' Spray i La Perle. Fristen er usikker. Én guide sier før kapittel 4 er over, så hent den før Sunset.",
   },
 ]
 
