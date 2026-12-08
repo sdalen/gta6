@@ -186,7 +186,7 @@
    "name": "Y Hotel, rom 701",
    "character": "Begge",
    "unlock": "Kapittel 4, oppdraget Ocean Beach etter The Cartel Heist",
-   "capacity": "Ikke bekreftet. Personalet henter bilen din.",
+   "capacity": "Ingen egen garasje. En bil du lar stå ved hotellet, står på gata på sørsiden av bygningen. Bilene fra Company Cars står foran inngangen. De gamle bilene dine er flyttet til Thompson Court Garage.",
    "place": "Y Hotel, Ocean Beach",
    "area": "Vice Beach"
   },
@@ -202,9 +202,9 @@
    "name": "Domestic Timbers garage",
    "character": "Begge",
    "unlock": "Belønning for sideoppdraget Collect the Tempesta, siste del av Randys oppdrag (etter Delivery Day). Bekreftet av PowerPyx og Push Square.",
-   "capacity": "1",
-   "place": "Ukjent",
-   "area": "Ukjent"
+   "capacity": "1 (bekreftet av flere guider)",
+   "place": "Balsero",
+   "area": "Vice City"
   },
   {
    "name": "NE 15th Street Garage",
@@ -1088,7 +1088,7 @@
    "tips": [
     "Fart 8,5/10 ifølge GTABase (nr. 10 på listen over raskeste biler).",
     "Kommentaren sier at bilen ikke hadde tracker.",
-    "Har du rom 701 på Y Hotel som safehouse, har du garasjen rett der."
+    "Y Hotel har ingen egen garasje. Nærmeste garasjer er Atlantic Court Garage og Thompson Court Garage i Ocean Beach."
    ],
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",

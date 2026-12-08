@@ -35,6 +35,14 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-08',
+    title: 'Garasjene på Y Hotel og Domestic Timbers er avklart',
+    summary: 'Y Hotel (rom 701) har ingen egen garasje. De gamle bilene dine flyttes til Thompson Court Garage. Domestic Timbers ligger i Balsero og har plass til én bil.',
+    other: [
+      { text: 'Garasjelisten på bilsiden er rettet for Y Hotel og Domestic Timbers.', to: href('biler') },
+    ],
+  },
+  {
+    date: '2026-12-08',
     title: 'Hovedoppdragene er gjennomgått, og de fleste har fått kart',
     summary: 'Alle hovedoppdragene er sjekket mot oppdaterte guider. 96 oppdrag har fått nye eller rettede steg, tips, valg eller figurer, og 63 viser nå på kartet hvor de starter. Viktigst: etter Tourist Trap mister du saldoen på BuckMe-brukskontoen, ikke bare kontantene. Bare Family Savings (inntil $5 000) blir med. Sunset er point of no return i kapittel 4. Flere frister under «Husk før du starter» er nye eller rettet, blant annet Ring the Bell!, Vanessa\'s Growler og Race Against Yago.',
     missions: { ny: [
