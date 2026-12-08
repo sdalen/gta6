@@ -1,7 +1,8 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { Fragment, useEffect, useState, type ReactNode } from 'react'
 import type { Chapter } from '../data/types'
 import { missionMatches } from '../data/missionIndex'
 import { MissionCard, ReminderList } from './MissionCard'
+import { togetherBefore, type TogetherMark } from '../data/together'
 import { remindersFor, type Reminder } from '../data/reminders'
 import { PageHeader, ProgressBar } from './ui'
 
@@ -99,8 +100,9 @@ export function ChapterSection({ chapter, query, done, spoilers, onToggle, start
 
       <ol className="divide-y divide-line border-y border-line">
         {visible.map(({ m, n }) => (
+          <Fragment key={m.id}>
+          {!query && togetherBefore[m.id] && <TogetherDivider mark={togetherBefore[m.id]} />}
           <MissionCard
-            key={m.id}
             mission={m}
             index={n}
             done={done.has(m.id)}
@@ -111,8 +113,22 @@ export function ChapterSection({ chapter, query, done, spoilers, onToggle, start
             open={openId === m.id}
             onOpen={() => openOne(m.id)}
           />
+          </Fragment>
         ))}
       </ol>
     </section>
+  )
+}
+
+function TogetherDivider({ mark }: { mark: TogetherMark }) {
+  const together = mark.state === 'sammen'
+  return (
+    <li className={`border-l-2 py-3 pl-4 pr-2 text-sm leading-relaxed ${together ? 'border-ok bg-ok/5' : 'border-warn bg-warn/5'}`}>
+      <span className={`block text-xs font-semibold uppercase tracking-[0.14em] ${together ? 'text-ok' : 'text-warn'}`}>
+        {together ? '→ ' : '✕ '}
+        {mark.title}
+      </span>
+      <span className="mt-0.5 block text-ink-soft">{mark.text}</span>
+    </li>
   )
 }

@@ -48,6 +48,7 @@ export const updates: Update[] = [
         'Get Shirley\'s Rum', 'Steal the Scooter', 'Catch a Bigger Fish', 'Search the Dive Sites', 'Thrillbillies', 'Impounded Vehicle', 'Dunk\'s Robbery Tips', 'Pick Up a Gun', 'Check Out McKittrick Farm', 'Find Cars for Wyman', 'Race Against Yago', 'Yasmani\'s Jewelry Jobs', 'Attend Eddie Acosta\'s Party', 'Bad Driver!', 'That\'s Where the Money Is...', 'Yasmani\'s Bank Jobs',
       ] },
     other: [
+      { text: 'Oppdragslisten i kapittel 4 og 5 viser nå når Jason og Lucia kan være sammen ute, og når de ikke kan. Forholdet mellom dem avgjør hvilke slutter du kan få.', to: href('kapittel', '4') },
       { text: 'South Leonida Real Estate er flyttet rett etter Mami Knows Best. Meldingen fra Mia kan ta mange spilldager, og ranet åpner seg ikke før oppdraget er gjort.' },
       { text: 'Reglene for pengetriks er rettet: BuckMe-brukskontoen blir tømt når kapittel 2 starter.', to: href('glitcher') },
     ],
