@@ -2815,31 +2815,31 @@
   "paaskeegg": [
    {
     "name": "UFO-hendelsen",
-    "where": "Grusveiene øst for Port Gellhorn. Vær alene etter kl. 02. Finn den forlatte bilen med blinkende lys og følg sporet. Gir troféet «The Truth Is Out There»."
+    "where": "Grusveiene øst for Port Gellhorn. Vær alene etter kl. 02. Finn den forlatte bilen med blinkende lys og følg sporet. Gir troféet «The Truth Is Out There». PowerPyx og GameSpot sier at veien ligger nordvest for Starlet Motel. Fortsettelsen er bunkeren på South Point Airfield (se «Romvesenet på South Point»)."
    },
    {
     "name": "Arthur Morgans hatt",
-    "where": "Loppemarkedet sør i Port Gellhorn. Kjøp den som Lucia i kapittel 2, ca. $35."
+    "where": "Garasjesalget (yard sale) sør i Port Gellhorn, på en sofa eller i en gitarkasse. Kjøp den som Lucia i kapittel 2, ca. $35."
    },
    {
     "name": "Lille Arthur på en chihuahua",
-    "where": "Frontier Adventure Golf, Waning Sands. Bare én kilde (gtascoop)."
+    "where": "Frontier Adventure Golf sør i Waning Sands."
    },
    {
     "name": "Dexters leilighet",
-    "where": "Trinity Apartments, Washington Island."
+    "where": "Trinity Apartments, Washington Island. Båten «Slice of Life» ligger til kai like ved. Se også «Dexters drapsrom»."
    },
    {
     "name": "Ghostbusters-vognen",
-    "where": "Fortuna St, Capri. Trolig den samme bilen som Declasse Ghosts Exposed Parkland. Bare én kilde (gtascoop)."
+    "where": "Capri. gtascoop sier Fortuna St, en annen guide sier et boligkvartal sørøst i Capri. Dukker opp i kapittel 2 etter at verkstedet til Moses åpner. Trolig samme bil som Declasse Ghosts Exposed Parkland."
    },
    {
     "name": "Demon-ritual med pentagram",
-    "where": "En forlatt bygning ved Lake Tortoise, Capri. Bare én kilde (gtascoop)."
+    "where": "Et hus ved Lake Tortoise i Capri. Kuler biter ikke på demonen, bare ild virker."
    },
    {
     "name": "Satan-bosskamp",
-    "where": "Huset «Circles of Hell» nord i Port Gellhorn, mellom midnatt og kl. 04. Bare én kilde (gtascoop)."
+    "where": "Huset «Circles of Hell» nord i Port Gellhorn, om natten. gtascoop sier mellom midnatt og kl. 04, Polygon sier etter kl. 22. Belønning: hagla Hellspawn Comshot, Circles of Hell-topp og -tatovering og varig mer maks helse."
    },
    {
     "name": "Jurassic Park Explorer",
@@ -2847,7 +2847,7 @@
    },
    {
     "name": "Slangen Dolores",
-    "where": "Under trappa i det nedbrente huset på Key Lento, etter kapittel 1. Bare én kilde (gtascoop)."
+    "where": "Under trappa i det nedbrente huset på Key Lento, etter kapittel 1. Hun overlever brannen og ligger der med egg. Mater du henne i kapittel 1, får du litt mer Focus."
    },
    {
     "name": "Nancys garasje",
@@ -2859,15 +2859,15 @@
    },
    {
     "name": "Vice City-portalen",
-    "where": "Kraftverket øst for Hamlet. Slå på i riktig rekkefølge i transformatorstasjonen, og gå inn mellom kl. 19 og 06. Knyttet til Badger R&D-tårnet. Bare én kilde (gtascoop)."
+    "where": "Kraftverket Turtle Head øst for Hamlet. Start ved Badger-tårnet på Key Lento og slå på de 12 LPL-transformatorstasjonene i rekkefølgen til juksekoden LIFEISPASSINGMEBY, uten hurtigreise. Gå så inn i kraftverket. Belønning: Tommys blå Hawaii-skjorte og motorsykkel (én kilde)."
    },
    {
     "name": "Undervannslaben",
-    "where": "Øst for Little Hardin Island, under en gul bøye. Bare én kilde (gtascoop)."
+    "where": "Øst for Little Hardin Island, under en gul bøye. gtascoop har fem slike BURG-laber under gule bøyer, med safekoden 80085."
    },
    {
     "name": "De fire ryttere-rommet",
-    "where": "Vestbredden av Lake Tallaloko. Kode 7304. Bare én kilde (gtascoop)."
+    "where": "Det låste ritualrommet i Evergreen Cabin på vestbredden av Lake Tallaloko. Kode 7304. Det siste sifferet (4) får du fra monumentet i Manifest Canyon (se «Leonidan Supremacy-monumentet»). Inne: en pengekasse med ca. $67 200 og kniven Tallaloko Knife."
    },
    {
     "name": "Max Manhours",
@@ -2875,35 +2875,155 @@
    },
    {
     "name": "Backrooms",
-    "where": "En container ved Lake Tallaloko. Bruk «???»-gjenstanden som Jason. Bare én kilde (gtascoop)."
+    "where": "En container nord for Millport, til høyre for Lake Tallaloko. Bruk «???»-gjenstanden som Jason. Guidene er uenige om hva den er: en sopp fra en matkasse med et øye tegnet på, en gjenstand på en arbeidsbenk eller en ting på et bord. Gir varig mer maks utholdenhet (gtascoop)."
    },
    {
     "name": "Cool Dog / Dog Island",
-    "where": "Gambit Bay. Bare én kilde (gtascoop)."
+    "where": "Gambit Bay. Følg hunden, så tar den deg med til en øy full av hunder."
    },
    {
     "name": "Capri Cops",
-    "where": "Bli arrestert på plassen i Capri, og bryt deg ut. Bare én kilde (gtascoop)."
+    "where": "Bli arrestert på plassen i Capri. Du blir kjørt ut av byen i en politibil til en garasje med bur, og må bryte deg ut."
    },
    {
-    "name": "Christine-bilen (ikke bekreftet)",
-    "where": "Rykte. Skal være i North Leonard County."
+    "name": "Christine-bilen",
+    "where": "En liten garasje rett overfor et gårdshus nord i Leonard County. Bilen er en Albany DriveShaft Devanity med skiltet «P05 ESD». To kilder."
    },
    {
     "name": "Wilson-graven (ikke bekreftet)",
-    "where": "Rykte. Ingen sted er oppgitt."
+    "where": "En gravstein med «WILSON», 1999 og en volleyball. Én guide plasserer den på en stor kirkegård i South Vice-Dale County. gtascoop kaller det et rykte."
    },
    {
     "name": "PAYNE-graven (ikke bekreftet)",
-    "where": "Rykte. Ingen sted er oppgitt."
+    "where": "Én guide sier samme kirkegård som Wilson-graven i South Vice-Dale County, med en plakett med «GENESIS». En annen sier ved inngangen til Deep Roots Memorial Sanctuary nær Hamlet. gtascoop kaller det et rykte."
    },
    {
     "name": "Looney Tunes-tunnelen (ikke bekreftet)",
-    "where": "Rykte. Skal være i Decor District."
+    "where": "Decor District i Vice City. Én guide sier ca. 160 m sørøst for klesbutikken Fufu, mot en bensinstasjon. En annen sier et veggmaleri under en overgang (IGN). Ingen har nøyaktig punkt."
    },
    {
-    "name": "Kraken (ikke bekreftet)",
-    "where": "Rykte. Ingen sted er oppgitt."
+    "name": "Kraken",
+    "where": "Dykkeplass sørøst for Gloriana Key, med en dykkerbåt over. Tentaklene er en metallstatue som står stille, laget som dykkeplass. To kilder."
+   },
+   {
+    "name": "La Llorona (spøkelseskvinnen)",
+    "where": "Veien rett nord for Killtelligence Provisions i Lummox County. Kjør alene (uten partneren i bilen) mellom kl. 01 og 04. Bilen stopper, og en blek kvinne kryper over veien. Noen melder at bilen er hjemsøkt etterpå."
+   },
+   {
+    "name": "Romvesenet på South Point",
+    "where": "Fortsettelsen av UFO-hendelsen. Sov som den som ble bortført til du drømmer om romskipet og ser et tastatur. Bruk koden fra drømmen på bunkerdøra på South Point Airfield sør for Hamlet (koden varierer, se Safer). Gi romvesenet melk og bær det opp. Et UFO kommer tilbake. Gir varig bedre helse, utholdenhet og Focus (gtascoop)."
+   },
+   {
+    "name": "Menneskejakten på Hyde Island",
+    "where": "Ta båt eller vannscooter til midten av Hyde Island, kapittel 2 eller senere. Du blir skutt med bedøvelsespil og våkner i en container med sprengkrage. Så jakter en jeger med nattkikkert, snikskytterrifle og hund på deg. Belønning: riflen Island Poacher FF-50."
+   },
+   {
+    "name": "Pennywise-heisen",
+    "where": "Haymarket-bygningen i Ocean Beach. I lobbyen til venstre for resepsjonen: tilkall heisen ved siden av den som er ute av drift (med en rød ballong). Heisen er full av ballonger, lyset går, og en klovn med machete dukker opp. Én guide sier bare mellom kl. 22 og 02. Belønning: en Carnival Ticket."
+   },
+   {
+    "name": "Marbelle Hotel (Silent Hill)",
+    "where": "Sørlige Crosstown. Gå inn bakdøren og opp trappa, og gjennom døren som åpner seg selv. Lyset går, og fra taket ligger tåke over byen. Lappen på taket har koden 955214 til safen i kjelleren. Åpner du den, forsvinner tåka, og du får penger og en klokke."
+   },
+   {
+    "name": "Dyrekirkegården og spøkelseskatten",
+    "where": "Skogen sør for Grayson ved SR-73. Følg den svarte spøkelseskatten fra agnbutikken til gravene, og skann alteret med WAiNK. Et blad i en bygning like ved gir tatoveringen Zombie Deer."
+   },
+   {
+    "name": "Super Mario-blokka",
+    "where": "Ruinene av Lawton Co. Paper Mill sør for Moreau. Bruk en bong ved den lilla presenningen ved elvemuren. Slå på «?»-blokka nedenfra, så får du J- og L-capser."
+   },
+   {
+    "name": "Ninja Turtles-kanalen",
+    "where": "Kanalen like nord for Millport, på vei mot Lake Tallaloko. Om natten: grønt, lysende slim, fire skilpadder, en rotte og pizzaesker."
+   },
+   {
+    "name": "Spøkelsene i St. Lucia-fyret",
+    "where": "Fyret på Little Hardin Island. Klatre opp mellom kl. 22 og 04. To gjennomsiktige fyrvoktere slåss på toppen. Et spøkelsesskip ligger utenfor østspissen, og du kan få nærkampvåpenet Cursed Knife."
+   },
+   {
+    "name": "Dexters drapsrom",
+    "where": "En garasje sør på Key Lento, trolig ved Surfside Drive. Plastduk, bord, kniver, kjøttøks, sprøyter og søppelsekker."
+   },
+   {
+    "name": "Paul Walkers bil",
+    "where": "En neongrønn Maibatsu Penumbra (en Eclipse-hyllest) i garasjen til en villa på Vespucci Island, Rialto Islands."
+   },
+   {
+    "name": "Doms Vamos ('74)",
+    "where": "En brun garasje ved en kremfarget villa i en blindvei ved vannet, vest i Capri. Se også bilsiden for Doms Chevelle. To kilder."
+   },
+   {
+    "name": "Undead Nightmare-maleriet",
+    "where": "Et staffelimaleri av Ayauhtéotl i den nordligste garasjen på Rialto Islands. Funnet 29. november. To kilder."
+   },
+   {
+    "name": "Tenebrae Lux",
+    "where": "Et spill på JoySystem-konsollen i huset til Jason på Key Lento. Første gang i oppdraget Feng Shui i kapittel 1."
+   },
+   {
+    "name": "Den gigantiske krabben",
+    "where": "Forskningsstasjonen i Gullett Marsh sørvest for Pelican Valley. PC-passordet er CLEAVES, og safekodene 0072 og 0212. Logger du av PC-en, kommer en kjempekrabbe. Guidene er uenige om belønningen: ca. $1 000 eller $10 000, pluss Crabshack VF5."
+   },
+   {
+    "name": "Red Dead-boka",
+    "where": "En bok som viser til Red Dead. Guidene er uenige om stedet: Jacob's Tavern i Millport eller Brian's Marina."
+   },
+   {
+    "name": "Michaels båt",
+    "where": "Båten ved huset til Jason på Key Lento. GPS-en viser sørlige Los Santos. Mange tror den er Michaels gamle yacht, men Rockstar har ikke bekreftet det."
+   },
+   {
+    "name": "Podkasten til Wade",
+    "where": "Wade fra GTA V snakker om Michael og Franklin og kaller den tredje mannen «BFF»-en sin."
+   },
+   {
+    "name": "Mount Chiliad-praten",
+    "where": "I baren i et tidlig oppdrag for Donnie og Brian (Leonida Keys) snakker NPC-er om en skjult bunker med jetpakker og egg under Chiliad. Ikke alle spillere hører den. To kilder."
+   },
+   {
+    "name": "Den udødelige mannen",
+    "where": "Klatre opp tårnet ved campingvogna til Donnie. En snikskytter på toppen kan ikke dø, og han dukker opp bak deg."
+   },
+   {
+    "name": "Breaking Bad-pizzaen",
+    "where": "En pizza på taket av et grønt enetasjes hus vest i Ambrosia, vest for våpenbutikken."
+   },
+   {
+    "name": "«In The Beginning...»-troféet",
+    "where": "Ocean View Rooftop Bar i Ocean Beach. Ta heisen bak bassengbaren til taket, bestill en cocktail, sett deg ved hjørnebordet og ta en slurk. Gir et bronsetrofé."
+   },
+   {
+    "name": "Scarface-rommet",
+    "where": "Sunlite Motel i Ocean Beach, 2. etasje (gtascoop: leilighet 3C). Rommet med sperrebånd har SMG-en Little Friend W-10. Én kilde sier mellom kl. 12 og 13."
+   },
+   {
+    "name": "Robotlageret Vice Noveltease",
+    "where": "Decor District i Vice City, trolig NE 17th St nordøst for Stockyard Speedshop. Robotene blir levende."
+   },
+   {
+    "name": "Utviklerminnesmerket",
+    "where": "Deep Roots Memorial Sanctuary nordøst for Hamlet (én guide sier Grassrivers). Plaketter for avdøde ansatte i Rockstar."
+   },
+   {
+    "name": "Leonidan Supremacy-monumentet",
+    "where": "Manifest Canyon. Fire hester, en trafikkjegle og en plakett. Symbolene gir sifre i kode 7304 til ritualrommet ved Lake Tallaloko. To kilder."
+   },
+   {
+    "name": "Karen ved Lake Bonner",
+    "where": "Etter midnatt ligger fire lik med lapper om brudd på velforeningens regler. Det fjerde ligger i en låst container som du må kutte opp. Da åpner en sidedør seg, og Karen angriper med pepperspray og kniv. Blodig. To kilder."
+   },
+   {
+    "name": "Interdimensjonal Youga",
+    "where": "En forlatt campingplass nord i Kelly County (eller i åsene på Mount Kalaga). En mobilvideo viser en mann som blir bortført. Du kan sette deg i varebilen, og dekoren «Psychedelia» åpner hos Vice Vinyl. To kilder."
+   },
+   {
+    "name": "Den snakkende papegøyen",
+    "where": "Three Sheets Liquor på Key Lento. Spør ekspeditøren om lydene, og klatre over sidegjerdet. Spør du om pengene, svarer papegøyen «generator», og en ventil har over $1 300. Omstridt."
+   },
+   {
+    "name": "Leviathan-skjelettet (ikke bekreftet)",
+    "where": "Et enormt skjelett på havbunnen. Guidene er uenige: østsiden av kartet, vest for Bobcat Key eller utenfor vestkysten av Mariana County. gtascoop kaller det et rykte."
    }
   ],
   "basket": [
@@ -3198,7 +3318,7 @@
   ]
  },
  "totals": {
-  "meteoritter": "Ikke bekreftet. Guidene har 26–31 bekreftede steder. Power Up Gaming sier over 70. Kartet til GTABase viser nå 144 punkter (var 71). En kommentator sier 108 eller 130.",
+  "meteoritter": "Ikke bekreftet. Guidene har 26–31 bekreftede steder. Kartene teller svært ulikt: GTABase 328 (7. des., var 144), Tracker.gg 308, WikiGTAVI 143 og GTATown 77. Noen teller biter og fragmenter hver for seg. Ingen offisiell total, og meteorittene trengs ikke for 100 %.",
   "vrak": "7 skattesett (41 skatter) pluss Nuestra Señora del Ocio med 10 dubloner. 33 undervannsfunn trengs for 100 %, og 5 av 7 sett.",
   "vapen": "127 unike våpenvarianter, pluss 2 fra Ultimate Edition (ifølge Detonated, ikke bekreftet). Mange kjøpes i Ammu-Nation-butikker eller fås i Illegal Ops.",
   "safer": "59 safer og dører med kode. Faste koder finnes i oppdrag, gjengsteder og hemmeligheter. Vanlige ran har tilfeldig kode.",

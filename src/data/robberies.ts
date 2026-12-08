@@ -27,6 +27,7 @@ export const robberyCategories: CollectibleCategory[] = [
     tips: [
       'Ikke verdt tiden i kapittel 1. Ta dem når du er i nærheten senere, de forsvinner ikke.',
       'For «Retail Therapy» trenger du både Jason og Lucia. Velg tre butikker som ligger tett, for eksempel i Hamlet eller Ocean Beach.',
+      'Etter oppdatering 01.003.000 (30. nov.) kan du true kassereren flere ganger på rad uten ventetid. Endringen står ikke i patch-notatene (RockstarIntel via Game Rant).',
     ],
     items: [
       r('247 - Key Lento', 'Butikk. Key Lento.', undefined, [-2029, -5382]),

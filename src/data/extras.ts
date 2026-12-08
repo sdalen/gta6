@@ -406,6 +406,7 @@ const handwritten: OptionalMission[] = [
       'Lagre manuelt før møtet med Alvan West. Valget mellom å gå alene eller sammen kan ikke gjøres om (se valget under).',
       'Belønning: ingen dusør. Brillene til Alvan West får du bare hvis du går alene.',
       'Våpnene: flere guider sier at Island Poacher FF-50, Mahi Nipper .38 og Mason & Keen Longshot ligger i gruven. Kartet til GTABase har dem et annet sted: Mahi Nipper .38 selges i Ammu-Nation på Key Lento, og Island Poacher FF-50 tar du fra jegeren etter jaktleken på Hyde Island. Gikk du glipp av dem i gruven, kan du altså trolig skaffe dem der. Longshot-hagla er ikke kartlagt.',
+      'Kjent feil: etter finalen på lageret i Port Gellhorn kunne Jason bli grå i byttemenyen, så du satt fast som Lucia. Oppdatering 01.003.000 (30. nov.) retter «unable to switch characters after Missing Tourists». Sitter du fortsatt fast: slå konsollen helt av (ikke hvilemodus) og last på nytt. Hjelper ikke det, last en lagring fra før lagermøtet og spill Jason-oppdragene først, for eksempel Dealer\'s Choice.',
       'Kommer ikke invitasjonen tilbake til lageret? Sjekk at alle tre bildene ligger i Gallery → Creepy Photos, at alle tre likene er meldt, og la det gå litt tid i spillet.',
     ],
     choices: [

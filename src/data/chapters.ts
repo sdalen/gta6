@@ -1020,7 +1020,7 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         tag: 'Ran',
         summary: 'Det store ranet på flyplassen.',
-        warning: 'Lagre manuelt før du starter.',
+        warning: 'Lagre manuelt før du starter. Kjent feil: noen blir stående fast på «Wait for Raul\'s call to Lucia» fordi Raul aldri ringer. Det som har hjulpet: gjør ferdig Yasmani-oppdragene, tøm varslene på telefonen til Lucia, sørg for at Jason og Lucia ikke henger sammen, lagre som Lucia på hotellrommet, slå konsollen helt av, last lagringen og gå ut av rommet alene som Lucia. Ringer Valentina, gjør oppdraget hennes og betal advokaten, så skal Raul ringe. Ikke lagre over den gamle lagringen. Beebom skriver at 01.003.000 retter feilen, men det står ikke i patch-notatene.',
         tip: 'Gjør ferdig alle VCIA-forberedelsene. Fyll helse og rustning, og sett inn kontanter i banken først.',
       },
       {

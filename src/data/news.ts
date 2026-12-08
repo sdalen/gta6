@@ -34,6 +34,20 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-08',
+    title: 'Kjente feil, 30 nye påskeegg og ny glitchstatus',
+    summary: 'Det har ikke kommet noen ny oppdatering etter 01.003.000 (30. nov.). VCIA Takedown forklarer nå hva du gjør hvis Raul aldri ringer Lucia. Seriemorderoppdraget forklarer hva du gjør hvis Jason blir grå i byttemenyen. Stash Bag-glitchen virker fortsatt. GTABase viser nå 328 meteorittpunkter. Påskeegg og hemmeligheter har fått 30 nye funn, blant annet La Llorona, Pennywise-heisen, menneskejakten på Hyde Island og spøkelsene i St. Lucia-fyret. Flere av de gamle er rettet, og Christine-bilen og Kraken er ikke lenger rykter.',
+    missions: { oppdatert: ['vcia-takedown'] },
+    optional: { oppdatert: ['Savnede personer (seriemorderen)'] },
+    glitches: { oppdatert: ['stash-bag-duplication'] },
+    newItems: { paaskeegg: [27, 56] },
+    updatedItems: { paaskeegg: [1, 4, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 20, 21, 22, 23, 24, 25, 26] },
+    other: [
+      { text: 'Butikkran: etter 01.003.000 kan du true kassereren flere ganger på rad uten ventetid. Det står ikke i patch-notatene.' },
+      { text: 'Meteorittbiter: antallet varierer mye mellom kartene (77–328). Det finnes ingen offisiell total.' },
+    ],
+  },
+  {
     date: '2026-12-06',
     title: 'Kart for Mamba GT, Thrax og alle bilene du skal finne',
     summary: '¡Dale Mamba!, Mansion Thrax, Delivery Day og Collect the Tempesta har fått kart. Bilene Moses vil ha har fått markørene hans fra GTABase i stedet for anslåtte punkter. Mansion Thrax viser også Bayside Drive Garage i Salton, der Thrax-en skal leveres. Over 20 bilsider har fått nøyaktige kartpunkter, og Randys liste bruker hans egne markører for Itali RSX og Growler.',
