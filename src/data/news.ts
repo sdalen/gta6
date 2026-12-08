@@ -35,6 +35,18 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-08',
+    title: 'Bedre steder for Jugular og Cypher',
+    summary: 'Randy\'s Wish List: garasjen i Belville har den unike Bloodless Jugular, som ikke alltid står der. Kartet viser nå en vanlig Jugular i en oppkjørsel i Belville, med flere steder i teksten. Cypher-punktet er flyttet fra varianten med banelakk til en vanlig Cypher hos Übermacht-forhandleren i Southside.',
+    optional: { oppdatert: ["Randy's Wish List"] },
+  },
+  {
+    date: '2026-12-08',
+    title: 'Stash Bag-glitchen er fjernet',
+    summary: 'Etter 1.003.001 virker ikke Stash Bag Duplication lenger. Insider Gaming testet selv på Xbox Series X, og flere spillere melder det samme: bagen kan slippes og plukkes opp, men innholdet dobles ikke. Patch-notatene nevner det ikke, og PS5 er ikke bekreftet ennå. Stash Bag Overfill og Trunk Bag Counter kan også være borte.',
+    glitches: { oppdatert: ['stash-bag-duplication', 'stash-bag-overfill', 'trunk-bag-counter-glitch'] },
+  },
+  {
+    date: '2026-12-08',
     title: 'Oppdatering 1.003.001 er ute',
     summary: 'Rockstar slapp 1.003.001 (PS5) / 1.0.3.1 (Xbox) 8. desember. Den retter feil i Fully Catered, Power Play og The Cartel Heist og gjør autolagringen mer stabil. Patch-notatene nevner ingen pengeglitcher, og Stash Bag-glitchen virket etter forrige oppdatering. Ingen har testet glitchene etter denne ennå.',
     missions: { oppdatert: ['fully-catered', 'power-play', 'the-cartel-heist'] },

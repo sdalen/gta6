@@ -1,8 +1,8 @@
 [
  {
   "name": "Stash Bag Duplication (huk, slipp, plukk opp)",
-  "status": "virker",
-  "patchNote": "Oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox) kom 8. desember 2026. Patch-notatene nevner ingen glitch, stash bag eller duplisering, men ingen har testet glitchen etter den ennå. Før det virket den: GTABoom og Player.one meldte 7. desember at den fortsatt virket. Oppdatering 01.003.000 (PS5) / 1.0.3.0 (Xbox) kom 30. november 2026. Patch-notatene nevner ingen glitch eller duplisering. GamesRadar, Insider Gaming og The Nerd Stash testet den selv etter oppdateringen, og den virker fortsatt. Merk: tar du opp den samme bagen for mange ganger (ca. 8–12), faller verdien tilbake til et lavere tall. Det kan se ut som en patch, men er det ikke. Start med en ny bag.",
+  "status": "patchet",
+  "patchNote": "Fjernet i oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox), 8. desember 2026. Patch-notatene nevner det ikke, men Insider Gaming testet selv på Xbox Series X etter oppdateringen, og glitchen virket ikke lenger. VICE, PlayDay og EnosTech melder det samme fra spillere: du kan fortsatt slippe og plukke opp bagen, men innholdet dobles ikke. Ingen har bekreftet PS5 ennå, så den kan virke der til du oppdaterer. Spiller du uten nett og uten oppdateringen, virker den trolig fortsatt. Før dette overlevde den oppdatering 01.003.000 (30. november), testet av GamesRadar, Insider Gaming og The Nerd Stash.",
   "platforms": "PS5 og Xbox Series X|S. Vist på video på begge.",
   "unlock": "Ikke knyttet til kapittel eller person. Du trenger bare en stash bag med bytte.",
   "payout": "Kildene er uenige. GameRant og Insider Gaming: hver gang du plukker opp bagen, øker verdien med bagens opprinnelige verdi ($10 000 → $20 000 → $30 000), opptil ca. 8–12 ganger. PC Gamer: verdien dobles hver gang, og marked bills stopper på ca. $320 000. Én video: $3 320 → $6 640 → $13 280 → $26 560 → $53 120, stoppet på $82 170 og solgt for $85 490. gta6info solgte én bag for $396 000.",
@@ -28,8 +28,7 @@
   "risks": [
    "Noen ganger kan du ikke plukke opp bagen igjen. PC Gamer: bytt person eller last inn en lagring.",
    "Det virker ikke hver gang.",
-   "Salg over BuckMe-grensen blir stående som ventende. Før kapittel 4: hold hvert salg under $100 000.",
-   "Rockstar kan fjerne den i neste oppdatering. Sett inn pengene med en gang."
+   "Salg over BuckMe-grensen blir stående som ventende. Før kapittel 4: hold hvert salg under $100 000."
   ],
   "tips": [
    "Med to bagger (Insider Gaming): slipp bag 2/2 først, så bag 1/1. Begge øker.",
@@ -41,7 +40,10 @@
    "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
    "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/",
    "https://gta6info.com/pages/gta-6-stash-bag-money-glitch.html",
-   "https://libertycity.net/guides/gta-6/10733-gta-6-money-glitch-how-to-raise-stash-bag-value-and-duplicate-loot-at-pay-n-spray.html"
+   "https://libertycity.net/guides/gta-6/10733-gta-6-money-glitch-how-to-raise-stash-bag-value-and-duplicate-loot-at-pay-n-spray.html",
+   "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/",
+   "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/",
+   "https://playday.one/2026/12/08/gta-6-money-glitch-patched-december-8-update/"
   ],
   "id": "stash-bag-duplication"
  },
@@ -301,7 +303,7 @@
  {
   "name": "Stash Bag Overfill",
   "status": "usikkert",
-  "patchNote": "Oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox) kom 8. desember 2026. Patch-notatene nevner ingen glitch, stash bag eller duplisering, men ingen har testet glitchen etter den ennå. Ikke nevnt i noen patch. Bare én rapport fra spillmiljøet.",
+  "patchNote": "Oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox) kom 8. desember 2026. Patch-notatene nevner ingen glitch, stash bag eller duplisering, men ingen har testet glitchen etter den ennå. Ikke nevnt i noen patch. Bare én rapport fra spillmiljøet. Etter 1.003.001 (8. des.) er Stash Bag Duplication fjernet. Ingen har testet denne etter oppdateringen, men den bygger på samme type bag-telling, så regn med at den kan være borte.",
   "platforms": "Ikke oppgitt.",
   "unlock": "Ikke oppgitt. Brukes mens du fyller bagger ved Apollo Aggregates.",
   "payout": "Ca. $800 ekstra per bag (bagen sto på $3 200 som maks, men fikk $4 000).",
@@ -335,7 +337,7 @@
  {
   "name": "Trunk Bag Counter Glitch",
   "status": "usikkert",
-  "patchNote": "Oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox) kom 8. desember 2026. Patch-notatene nevner ingen glitch, stash bag eller duplisering, men ingen har testet glitchen etter den ennå. Ikke nevnt i noen patch. Rapportene motsier hverandre.",
+  "patchNote": "Oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox) kom 8. desember 2026. Patch-notatene nevner ingen glitch, stash bag eller duplisering, men ingen har testet glitchen etter den ennå. Ikke nevnt i noen patch. Rapportene motsier hverandre. Etter 1.003.001 (8. des.) er Stash Bag Duplication fjernet. Ingen har testet denne etter oppdateringen, men den bygger på samme type bag-telling, så regn med at den kan være borte.",
   "platforms": "Ikke oppgitt.",
   "unlock": "Krever varebil med 10 plasser og Dunk som Fence (kapittel 2).",
   "payout": "Ukjent. Én spiller sier ekstra bagger kan selges. En annen sier de ekstra baggene bare er pynt og gir $0.",
