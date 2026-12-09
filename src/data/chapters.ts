@@ -1343,6 +1343,7 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         summary: 'Lanseringsfest med Real Dimez på VYB i Washington Beach. Kan startes som Jason eller Lucia.',
         warning: "Åpnes først når Watch It og Fresh Evidence (begge med Jason) og alle forberedelsene til VCIA Takedown er gjort. Dre'Quan tar kontakt, og markøren dukker opp ved VYB. Start ikke VCIA Takedown før du har spilt Headliners.",
+        tip: 'Langt og seigt, omtrent som Adventures in Babysitting. Regn med minst 40 minutter med obligatoriske småjobber på klubben (13 mål, fra å teste lysene til å se showet) før det er over. Sett av tid og lagre manuelt før du starter.',
         choices: [
           {
             question: 'Hvilke tre grupper får VIP-bord?',
