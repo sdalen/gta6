@@ -34,6 +34,12 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-09',
+    title: 'Headliners flyttet til rett før VCIA Takedown',
+    summary: "Headliners kommer etter Fully Catered, ikke etter Child's Play. Det åpnes når Watch It og Fresh Evidence og alle forberedelsene til ranet er gjort. Nytt steg: Heist Plans in Place, ventemarkøren «Heist Planning» på kartet.",
+    missions: { ny: ['heist-plans-in-place'], oppdatert: ['headliners'] },
+  },
+  {
     date: '2026-12-08',
     title: 'Bedre steder for Jugular og Cypher',
     summary: 'Randy\'s Wish List: garasjen i Belville har den unike Bloodless Jugular, som ikke alltid står der. Kartet viser nå en vanlig Jugular i en oppkjørsel i Belville, med flere steder i teksten. Cypher-punktet er flyttet fra varianten med banelakk til en vanlig Cypher hos Übermacht-forhandleren i Southside.',

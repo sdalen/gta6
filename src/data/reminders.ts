@@ -72,7 +72,7 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
     { label: 'Fullfør sidejobber med timeglass', detail: 'Jobber med timeglass-ikon på kartet forsvinner hvis du venter. Ta dem før VCIA Takedown.' },
     { label: 'Lag en ekstra lagring i spillet', detail: 'Lagre manuelt i en ny lagringsplass, så du kan gå tilbake hvis noe går galt.' },
     null, // Var «Vent med That's Where the Money Is…». Oppdraget kommer først etter VCIA Takedown, så det er ikke noe å vente med.
-    { label: 'Ta det du vil fra Three Plate Club', detail: 'Området til Kordell på Ajax Gym stenges når ranet starter. Bare én kilde.' },
+    { label: 'Gjør ferdig det du vil på Three Plate Club', detail: "Three Plate Club er Kordells private treningsområde (Trauma Floor) på Ajax Gym. Det er ingen ting, våpen eller penger å hente der, bare oppdragene og treningen (Blood, Sweat and Gear, Amateur Hour, Team Building). Flere lister sier at området stenges når VCIA Takedown starter, men det er ikke bekreftet. Har du gjort oppdragene der, går du ikke glipp av noe." },
   ],
   'coming-home': [
     {

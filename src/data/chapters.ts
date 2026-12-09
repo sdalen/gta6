@@ -1299,29 +1299,6 @@ export const chapters: Chapter[] = [
         summary: 'Rafa er kidnappet og må reddes.',
       },
       {
-        id: 'headliners',
-        name: 'Headliners',
-        character: 'Begge',
-        summary: 'Lanseringsfest med Real Dimez på VYB.',
-        choices: [
-          {
-            question: 'Hvilke tre grupper får VIP-bord?',
-            options: [
-              {
-                label: 'Donatello Lambrini, KD og spillutviklerne',
-                result: 'Donatello og KD gir flest følgere, og spillutviklerne betaler mest på forhånd. Det gir mest penger på slutten.',
-                best: true,
-              },
-              {
-                label: 'Andre grupper',
-                result: 'Mindre betaling. Utbetalingen avhenger av hvem du velger.',
-              },
-            ],
-            tip: 'Når du må frigjøre et bord, send bort spillutviklerne. Du beholder forhåndsbetalingen deres.',
-          },
-        ],
-      },
-      {
         id: 'close-surveillance',
         name: 'Close Surveillance',
         character: 'Jason',
@@ -1351,6 +1328,38 @@ export const chapters: Chapter[] = [
         summary: 'Stjel cateringbilen.',
         warning: 'Kjent feil før 1.003.001 (8. des.): oppdraget kunne stå to ganger i oppdragslisten og krasje spillet når du fullførte det. 1.003.000 ga bare en omvei via omstart, men 1.003.001 retter feilen. Sjekk at spillet er oppdatert og lagre manuelt før du starter.',
         tag: 'VCIA',
+      },
+      {
+        id: 'heist-plans-in-place',
+        name: 'Heist Plans in Place',
+        task: 'Wait for a call',
+        character: 'Begge',
+        summary: 'Ikke et oppdrag du spiller. Står som «Heist Planning» på kartet etter Fully Catered og endres til «Heist Plans in Place» når forberedelsene er ferdige. Du venter på en telefon.',
+        tip: "Er dette det eneste på kartet og Headliners mangler: bytt til Jason, se etter Dre'Quan på kartet og telefonen, og la tiden gå (sov eller vent til kveld). Nate ringer morgenen etter Headliners, og så kommer VCIA Takedown.",
+      },
+      {
+        id: 'headliners',
+        name: 'Headliners',
+        character: 'Begge',
+        summary: 'Lanseringsfest med Real Dimez på VYB i Washington Beach. Kan startes som Jason eller Lucia.',
+        warning: "Åpnes først når Watch It og Fresh Evidence (begge med Jason) og alle forberedelsene til VCIA Takedown er gjort. Dre'Quan tar kontakt, og markøren dukker opp ved VYB. Start ikke VCIA Takedown før du har spilt Headliners.",
+        choices: [
+          {
+            question: 'Hvilke tre grupper får VIP-bord?',
+            options: [
+              {
+                label: 'Donatello Lambrini, KD og spillutviklerne',
+                result: 'Donatello og KD gir flest følgere, og spillutviklerne betaler mest på forhånd. Det gir mest penger på slutten.',
+                best: true,
+              },
+              {
+                label: 'Andre grupper',
+                result: 'Mindre betaling. Utbetalingen avhenger av hvem du velger.',
+              },
+            ],
+            tip: 'Når du må frigjøre et bord, send bort spillutviklerne. Du beholder forhåndsbetalingen deres.',
+          },
+        ],
       },
       {
         id: 'vcia-takedown',
