@@ -403,6 +403,52 @@
   "id": "roof-repair-save-spam"
  },
  {
+  "name": "God Mode med drone (Top Fun Drones)",
+  "status": "usikkert",
+  "patchNote": "Funnet 8.–9. desember 2026, rundt oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox). PlayDay melder om motstridende rapporter om den virker etter oppdateringen, og ingen kilder har testet den på 1.003.001. Bare korte videoer og fansider, så regn den som ubekreftet.",
+  "platforms": "Ikke oppgitt.",
+  "unlock": "Ikke knyttet til kapittel eller person. Du trenger bare en Top Fun Drones-aktivitet.",
+  "payout": "Ingen penger direkte. Du tåler alt, så du kan rane butikker og andre steder uten å ta skade.",
+  "perHour": "Ikke relevant.",
+  "requirements": [
+   "En Top Fun Drones-aktivitet med varebil og en person som styrer dronene med nettbrett.",
+   "En manuell lagring i en egen plass før du prøver."
+  ],
+  "location": {
+   "place": "Top Fun Drones",
+   "area": "Washington Beach",
+   "detail": "Alle Top Fun Drones-steder skal virke, men Washington Beach blir nevnt som det beste."
+  },
+  "steps": [
+   "Lagre manuelt i en egen plass.",
+   "Gå til varebilen der du betaler for droneaktiviteten.",
+   "Finn personen i nærheten som holder et nettbrett og styrer dronene.",
+   "Slå ham én gang og løp straks tilbake til bilen. Han må bli sint.",
+   "Åpne døren på bilen og vent til han kommer mot deg.",
+   "Start droneaktiviteten akkurat når han skal slå tilbake. Slaget hans skal avbryte startanimasjonen. Det kan ta flere forsøk.",
+   "Det virket hvis en drone ligger på bakken og du ikke tar skade. Du overlever fall, eksplosjoner og skudd, og du kan gå inn i militærbaser.",
+   "Slik går du ut: kjør til en bensinstasjon og velg å fylle bensin eller reparere. Etter en kort mellomsekvens styrer du dronen igjen.",
+   "Fly dronen helt ned mot bakken, og hold Sirkel/B for å avslutte droneaktiviteten. Nå er alt som vanlig igjen."
+  ],
+  "risks": [
+   "Mens god mode er på, virker ikke våpenhjulet og telefonen, og du kan ikke bytte person eller starte oppdrag i historien.",
+   "Når du avslutter droneaktiviteten, havner du i samme høyde som dronen, og da er god mode borte. Flyr dronen høyt, kan du dø av fallet.",
+   "Ubekreftet etter 1.003.001. Rapportene om den virker motsier hverandre."
+  ],
+  "tips": [
+   "Virker ikke bensinstasjonen, kan du laste inn lagringen fra før glitchen. Ifølge PlayDay blir alt normalt igjen når du laster inn spillet på nytt.",
+   "Neon Map beskriver en egen god mode med personbytte på Key Lento. Den er ikke bekreftet og ble sist sjekket før 1.003.001."
+  ],
+  "sources": [
+   "https://playday.one/2026/12/09/gta-6-god-mode-invincibility-glitch/",
+   "https://playday.one/2026/12/09/gta-6-new-infinite-money-glitch-december-9/",
+   "https://www.youtube.com/shorts/xp51AUA1LOI",
+   "https://www.youtube.com/shorts/-Bao-sg0rVU",
+   "https://gta6neonmap.com/en/glitches/solo-god-mode-character-swap/"
+  ],
+  "id": "drone-god-mode"
+ },
+ {
   "name": "D-Pad \"Money Glitch\" ($250,000 cheat)",
   "status": "virker",
   "patchNote": "Ikke en glitch, men en juksekode. Ingen patch er relevant.",

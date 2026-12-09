@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-09',
+    title: 'God mode med drone',
+    summary: 'Ny glitch: med drone-trikset ved Top Fun Drones tåler du alt. Steg for steg både for å starte og avslutte den via en bensinstasjon. Ubekreftet etter 1.003.001.',
+    glitches: { ny: ['drone-god-mode'] },
+  },
+  {
+    date: '2026-12-09',
     title: 'Headliners flyttet til rett før VCIA Takedown',
     summary: "Headliners kommer etter Fully Catered, ikke etter Child's Play. Det åpnes når Watch It og Fresh Evidence og alle forberedelsene til ranet er gjort. Nytt steg: Heist Plans in Place, ventemarkøren «Heist Planning» på kartet.",
     missions: { ny: ['heist-plans-in-place'], oppdatert: ['headliners'] },
