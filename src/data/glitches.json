@@ -417,7 +417,7 @@
   "location": {
    "place": "Top Fun Drones",
    "area": "Washington Beach",
-   "detail": "Alle Top Fun Drones-steder skal virke, men Washington Beach blir nevnt som det beste."
+   "detail": "Alle de 14 Top Fun Drones-varebilene skal virke. Washington Beach blir nevnt som det beste stedet: varebilen står ved Vice Regal Hotel."
   },
   "steps": [
    "Lagre manuelt i en egen plass.",
@@ -446,7 +446,105 @@
    "https://www.youtube.com/shorts/-Bao-sg0rVU",
    "https://gta6neonmap.com/en/glitches/solo-god-mode-character-swap/"
   ],
-  "id": "drone-god-mode"
+  "id": "drone-god-mode",
+  "maps": [
+   {
+    "title": "Bensinstasjon for å gå ut av god mode",
+    "text": "RON Gas i Washington Beach er den nærmeste bensinstasjonen, litt sør for varebilen, ved RON Stop'N'Snack. Kjør inn og velg å fylle bensin eller reparere.",
+    "loc": {
+     "x": 1656,
+     "y": 1745,
+     "z": 5,
+     "precision": "landemerke",
+     "place": "RON Gas, Washington Beach",
+     "note": "Punktet er hentet fra GTABase-kartet."
+    }
+   },
+   {
+    "title": "Alle 14 Top Fun Drones-varebiler",
+    "text": "Glitchen skal virke ved alle varebilene. Nummer i kartet: 1. Abandoned Mining Pit / Adler Creek / MacAlister Gold Mine; 2. Tallaloko Lakeside Resort / Rushwood Logging / Millport; 3. Draper Refinery West / Draper Refinery East / Draper Island Terminal; 4. Port Gellhorn / Red Apple Orchard / Manifest Canyon; 5. Evergreen Mall / Thundergolf / Hot Skidz; 6. Waste Transfer Services / Allied Crystal / Captain O'Malley Marina; 7. St. Vitus Medical Center / Vice Regal Hotel / Leaf Links; 8. Camp Moonflower / Swampy Sal's Safari Park / Kowaachobee Village; 9. Tisha-Wocka Flea Market / Apollo Aggregates / Navitrak; 10. Capri Lake / Ravella Drive / Capri Train Station; 11. Wildland Zoo / Shoreline Market / Future Leonida Art Museum; 12. Ivory Tower / The Jamaica / Avarice Petroleum; 13. Marshland Animal Park / Watson Bay / Leonida RC Raceway; 14. Deep Roots / Power Station South / Power Station North. Navnene er de tre løpene som starter fra hver varebil.",
+    "loc": {
+     "x": -2800,
+     "y": 2100,
+     "z": 0,
+     "precision": "region",
+     "place": "Leonida",
+     "note": "Punktene er hentet fra GTABase-kartet. Hvert punkt er én varebil."
+    },
+    "points": [
+     {
+      "x": -3517,
+      "y": 7560,
+      "n": 1
+     },
+     {
+      "x": -732,
+      "y": 6166,
+      "n": 2
+     },
+     {
+      "x": -7412,
+      "y": 5073,
+      "n": 3
+     },
+     {
+      "x": -5610,
+      "y": 5045,
+      "n": 4
+     },
+     {
+      "x": -282,
+      "y": 3654,
+      "n": 5
+     },
+     {
+      "x": -2670,
+      "y": 3251,
+      "n": 6
+     },
+     {
+      "x": 1363,
+      "y": 2247,
+      "n": 7
+     },
+     {
+      "x": -4218,
+      "y": 922,
+      "n": 8
+     },
+     {
+      "x": -2857,
+      "y": 782,
+      "n": 9
+     },
+     {
+      "x": -6472,
+      "y": 489,
+      "n": 10
+     },
+     {
+      "x": 49,
+      "y": 140,
+      "n": 11
+     },
+     {
+      "x": 1783,
+      "y": -889,
+      "n": 12
+     },
+     {
+      "x": -4038,
+      "y": -2923,
+      "n": 13
+     },
+     {
+      "x": -2230,
+      "y": -3334,
+      "n": 14
+     }
+    ]
+   }
+  ]
  },
  {
   "name": "D-Pad \"Money Glitch\" ($250,000 cheat)",

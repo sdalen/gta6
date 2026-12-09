@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-09',
+    title: 'Kart for drone-glitchen',
+    summary: 'God mode med drone har fått kart: varebilen i Washington Beach, bensinstasjonen der du går ut, og alle de 14 Top Fun Drones-varebilene.',
+    glitches: { oppdatert: ['drone-god-mode'] },
+  },
+  {
+    date: '2026-12-09',
     title: 'God mode med drone',
     summary: 'Ny glitch: med drone-trikset ved Top Fun Drones tåler du alt. Steg for steg både for å starte og avslutte den via en bensinstasjon. Ubekreftet etter 1.003.001.',
     glitches: { ny: ['drone-god-mode'] },

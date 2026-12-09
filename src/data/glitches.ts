@@ -1,4 +1,6 @@
 import data from './glitches.json'
+import type { MapLocation } from './mapLocations'
+import type { MapPoint } from '../components/MapCrop'
 
 /**
  * Pengeglitcher og utnyttelser. Satt sammen fra flere guider og Reddit 24. nov. 2026, rett etter første oppdatering
@@ -15,6 +17,8 @@ export interface Glitch {
   perHour?: string
   requirements?: string[]
   location: { place: string; area: string; detail: string }
+  /** Flere kart under «Hvor», f.eks. hvor du går ut av glitchen eller alle stedene den virker. */
+  maps?: { title: string; text: string; loc: MapLocation; points?: MapPoint[] }[]
   steps: string[]
   risks?: string[]
   tips?: string[]
@@ -23,7 +27,7 @@ export interface Glitch {
   myth?: boolean
 }
 
-export const glitches = data as Glitch[]
+export const glitches = data as unknown as Glitch[]
 
 export const statusText: Record<Glitch['status'], string> = {
   virker: 'Virker',

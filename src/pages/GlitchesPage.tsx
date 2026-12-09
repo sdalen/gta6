@@ -131,6 +131,13 @@ export function GlitchPage({ id }: { id: string }) {
             </p>
             {loc?.photo && <LandmarkPhoto id={loc.photo} name={loc.photoOf ?? loc.place} />}
             {loc && <MapCrop loc={loc} />}
+            {g.maps?.map((m) => (
+              <div key={m.title} className="mt-8">
+                <h3 className="text-[17px] font-semibold text-ink">{m.title}</h3>
+                <p className="mb-4 mt-1 text-[15px] leading-relaxed text-ink-soft">{m.text}</p>
+                <MapCrop loc={m.loc} points={m.points} />
+              </div>
+            ))}
           </section>
 
           {g.requirements && g.requirements.length > 0 && (
