@@ -1343,7 +1343,7 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         summary: 'Lanseringsfest med Real Dimez på VYB i Washington Beach. Kan startes som Jason eller Lucia.',
         warning: "Åpnes først når Watch It og Fresh Evidence (begge med Jason) og alle forberedelsene til VCIA Takedown er gjort. Dre'Quan tar kontakt, og markøren dukker opp ved VYB. Start ikke VCIA Takedown før du har spilt Headliners.",
-        tip: 'Langt og seigt, omtrent som Adventures in Babysitting. Regn med minst 40 minutter med obligatoriske småjobber på klubben (13 mål, fra å teste lysene til å se showet) før det er over. Sett av tid og lagre manuelt før du starter.',
+        tip: 'Langt og seigt, omtrent som Adventures in Babysitting. Regn med minst 40 minutter med obligatoriske småjobber på klubben (13 mål, fra å teste lysene til å se showet) før det er over. Sett av tid og lagre manuelt før du starter. Du kan ikke skippe det, men du blir ferdig fortere hvis du velger å gå fra klubben på slutten.',
         choices: [
           {
             question: 'Hvilke tre grupper får VIP-bord?',
@@ -1359,6 +1359,22 @@ export const chapters: Chapter[] = [
               },
             ],
             tip: 'Når du må frigjøre et bord, send bort spillutviklerne. Du beholder forhåndsbetalingen deres.',
+          },
+          {
+            question: 'Bli på klubben eller gå?',
+            options: [
+              {
+                label: "Gå og finn Dre'Quan",
+                result: 'Lønner seg. Oppdraget er ferdig kort tid etter. Pengene avgjøres av VIP-valget, ikke her, så du taper ingenting på å gå. GameRant sier at du får poengene for forholdet uansett.',
+                best: true,
+              },
+              {
+                label: 'Bli på klubben',
+                result: 'Mer tid på klubben uten tidsfrist, ingen ekstra penger. Én guide mener du må bli for å få poengene for forholdet, men GameRant sier du får dem uansett.',
+              },
+            ],
+            tip: 'Velg å gå. Det sparer tid, og du går i verste fall glipp av noen poeng for forholdet, ikke penger.',
+            confidence: 'middels',
           },
         ],
       },
