@@ -113,6 +113,10 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
       label: 'Sett pengene i Family Savings',
       detail: 'Penger på brukskontoen forsvinner når finalen starter. Betal Abes honorar på $150 000 først, og sett resten i Family Savings. Der kan du ikke ta dem ut igjen.',
     },
+    {
+      label: 'Lagre ved døren til Abe',
+      detail: 'Lagre manuelt i en egen plass før du velger å fortsette. Etter rulleteksten kommer du tilbake hit med biler, garasjer og våpen. Brukskontoen skal trolig også være som den var her (ikke bekreftet). Bare én autolagring, så ikke stol på den.',
+    },
   ],
   'the-end-of-the-road': [
     {

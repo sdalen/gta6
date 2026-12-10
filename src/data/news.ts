@@ -34,6 +34,12 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-10',
+    title: 'Hva du beholder etter rulleteksten',
+    summary: 'Etter rulleteksten står du ved døren til Abe, rett før Protective Custody. Biler, garasjer, eiendom og våpen beholder du. Brukskontoen tømmes først i Protective Custody, så den skal trolig være som den var ved døren (ikke bekreftet). De $150 000 til Abe kommer ikke tilbake. Ny påminnelse: lagre manuelt ved døren.',
+    missions: { oppdatert: ['unfinished-business', 'protective-custody', 'the-end-of-the-road'] },
+  },
+  {
     date: '2026-12-09',
     title: 'Kart for drone-glitchen',
     summary: 'God mode med drone har fått kart: varebilen i Washington Beach, bensinstasjonen der du går ut, og alle de 14 Top Fun Drones-varebilene.',

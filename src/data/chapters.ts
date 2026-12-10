@@ -1495,6 +1495,7 @@ export const chapters: Chapter[] = [
         character: 'Begge',
         summary: 'Siste fri roaming før finalen. Betal Abe $150 000 i BuckMe og gå tilbake til kontoret hans.',
         warning: 'Guidene kaller dette point of no return. Gjør ferdig det du vil i fri modus, og lagre manuelt før du starter.',
+        tip: 'Lagre manuelt i en egen plass ved døren til Abe, før du velger å fortsette. Hit kommer du tilbake etter rulleteksten, og spillet har bare én autolagring, som kan bli overskrevet.',
       },
       {
         id: 'protective-custody',
@@ -1552,7 +1553,7 @@ export const chapters: Chapter[] = [
                 "result": "Begge dør. Med $2 000 000 spart får du en epilog der pengene går til Tomás."
               }
             ],
-            "tip": "Etter rulleteksten kommer du tilbake til før finalen, så du kan prøve alle sluttene. Penger i Family Savings kan ikke tas ut, og Irredeemable er permanent, så lagre før du setter inn. Guidene er uenige om hvor mange slutter det finnes (2, 8 eller 14)."
+            "tip": "Etter rulleteksten kommer du tilbake til før finalen, så du kan prøve alle sluttene. Penger i Family Savings kan ikke tas ut, og Irredeemable er permanent, så lagre før du setter inn. Guidene er uenige om hvor mange slutter det finnes (2, 8 eller 14). Etter rulleteksten står du ved døren til Abe, rett før Protective Custody. Biler, garasjer, eiendom og våpen du har kjøpt beholder du. Brukskontoen blir tømt først i Protective Custody, så den skal være som den var ved døren. Én guide melder at alt var tilbake etter rulleteksten, men det er ikke bekreftet. De $150 000 til Abe er betalt og kommer ikke tilbake."
           }
         ],
         name: 'The End of the Road',
