@@ -35,6 +35,18 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-10',
+    title: 'Ni nye biler, blant dem Jasons gamle Ganado',
+    summary: "Jasons '70 Vapid Ganado står i McClane Garage bak Big Shots i East Hamlet, men porten åpnes først etter historien. Nye unike biler: Class Act Comet, Valiant Tempesta, Teniente Mañana, Truth & Justice Caracara, Pink Gin Tulip, Vice Vinyl Coquette, Gold Rush Tempesta og Enforcer Coquette. Ny garasje: McClane Garage.",
+    cars: { ny: ['jasons-ganado', 'pfister-class-act-comet', 'pegassi-valiant-tempesta', 'albany-teniente-manana', 'vapid-truth-justice-caracara', 'declasse-pink-gin-tulip', 'invetero-vice-vinyl-coquette', 'pegassi-gold-rush-tempesta', 'invetero-enforcer-coquette'] },
+  },
+  {
+    date: '2026-12-10',
+    title: 'Ny bil: Granforma Tsunami Zorrusso',
+    summary: 'Skuddsikker superbil i en villagarasje sørligst i Peacock Estates. Krever Key Cloner (kapittel 3) og koster $87 400 å registrere. Guidene er uenige om nøyaktig villa.',
+    cars: { ny: ['granforma-tsunami-zorrusso'] },
+  },
+  {
+    date: '2026-12-10',
     title: 'Ny side: Forhold og profil',
     summary: 'Treet Old Goliath i Ambrosia der Jason og Lucia skjærer initialene sine, steg for steg og med kart. Pluss de raskeste måtene å få forholdet opp til Hot Together og profilen ned til Professional. Vanessas Growler har fått riktig sted (La Perle, ved Auntie\'s Place) og frist: hent den i kapittel 3.',
     cars: { oppdatert: ['vanessas-growler'] },
