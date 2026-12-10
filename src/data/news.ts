@@ -35,6 +35,13 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-10',
+    title: 'Ny side: Forhold og profil',
+    summary: 'Treet Old Goliath i Ambrosia der Jason og Lucia skjærer initialene sine, steg for steg og med kart. Pluss de raskeste måtene å få forholdet opp til Hot Together og profilen ned til Professional. Vanessas Growler har fått riktig sted (La Perle, ved Auntie\'s Place) og frist: hent den i kapittel 3.',
+    cars: { oppdatert: ['vanessas-growler'] },
+    other: [{ text: 'Forhold og profil: treet, Hot Together og Professional.', to: href('forhold') }],
+  },
+  {
+    date: '2026-12-10',
     title: 'Hva du beholder etter rulleteksten',
     summary: 'Etter rulleteksten står du ved døren til Abe, rett før Protective Custody. Biler, garasjer, eiendom og våpen beholder du. Brukskontoen tømmes først i Protective Custody, så den skal trolig være som den var ved døren (ikke bekreftet). De $150 000 til Abe kommer ikke tilbake. Ny påminnelse: lagre manuelt ved døren.',
     missions: { oppdatert: ['unfinished-business', 'protective-custody', 'the-end-of-the-road'] },

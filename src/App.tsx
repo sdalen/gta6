@@ -14,6 +14,7 @@ import { TipsSection } from './components/TipsSection'
 import { OptionalSection } from './components/OptionalSection'
 import { DataSection } from './components/DataSection'
 import { MoneySection } from './components/MoneySection'
+import { RelationshipSection } from './components/RelationshipSection'
 import { GlitchesPage, GlitchPage } from './pages/GlitchesPage'
 import { CarPage, CarsPage } from './pages/CarsPage'
 import { CarToolsPage } from './pages/CarToolsPage'
@@ -22,7 +23,7 @@ import { NewsPage } from './pages/NewsPage'
 
 const tabs: { section: string; label: string; icon: IconName; match: string[] }[] = [
   { section: '', label: 'Hjem', icon: 'home', match: [''] },
-  { section: 'oppdrag', label: 'Oppdrag', icon: 'book', match: ['oppdrag', 'kapittel', 'valgfritt'] },
+  { section: 'oppdrag', label: 'Oppdrag', icon: 'book', match: ['oppdrag', 'kapittel', 'valgfritt', 'forhold'] },
   { section: 'samle', label: 'Samle', icon: 'compass', match: ['samle', 'utfordringer', 'ran'] },
   { section: 'glitcher', label: 'Glitcher', icon: 'bug', match: ['glitcher'] },
   { section: 'biler', label: 'Biler', icon: 'car', match: ['biler', 'bilverktoy', 'wyman'] },
@@ -104,6 +105,9 @@ export default function App() {
       break
     case 'penger':
       page = <MoneySection />
+      break
+    case 'forhold':
+      page = <RelationshipSection />
       break
     case 'glitcher':
       page = a ? <GlitchPage id={a} /> : <GlitchesPage />
@@ -236,6 +240,9 @@ export default function App() {
             ))}
             <a href={href('tips')} className="hover:text-white">
               Tips
+            </a>
+            <a href={href('forhold')} className="hover:text-white">
+              Forhold
             </a>
           </nav>
         </div>

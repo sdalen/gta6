@@ -209,8 +209,8 @@
   {
    "name": "NE 15th Street Garage",
    "character": "Begge",
-   "unlock": "Gratis etter Operation Savage Glory i kapittel 5.",
-   "capacity": "2",
+   "unlock": "Gratis etter Operation Savage Glory i kapittel 5. Ligger i samme inngjerdede område som planleggingsrommet til Raul, der dere planla The Cartel Heist og VCIA-ranet, men ikke inne i bygningen. Garasjen er rett over.",
+   "capacity": "2 (bekreftet av flere guider)",
    "place": "Stockyard",
    "area": "Vice City"
   },
@@ -1424,22 +1424,28 @@
    "location": {
     "place": "Del Rio Boulevard Garage",
     "area": "La Perle, Vice City",
-    "detail": "Vanessas rosa Growler i Del Rio Boulevard Garage. Koden er 92665. Garasjen blir din."
+    "detail": "Lagergarasje i Del Rio Boulevard sør i La Perle, ved siden av Auntie's Place og rett over gaten for Twa Ponya Tattoo, vest for Bayside-leiligheten. Lys grå rulleport med en rosa sprayet sløyfe ved tastaturet. Koden er 92665. Garasjen blir din."
    },
    "spawn": "Bak en kodelås.",
-   "missable": false,
-   "deadline": null,
-   "when": "Når du har ledig garasjeplass.",
+   "missable": true,
+   "deadline": "Må hentes i kapittel 3. Laptopen og leiligheten i Bayside er borte når Ocean Beach starter, og flere guider sier at koden ikke virker i kapittel 4.",
+   "when": "Kapittel 3, når du bor i Bayside-leiligheten.",
    "steps": [
-    "Kjør til Del Rio Boulevard Garage i La Perle.",
+    "Lås opp laptopen på soverommet i Bayside-leiligheten med passordet MuffinsQueen15 og les meldingen om garasjen.",
+    "Kjør til Del Rio Boulevard Garage sør i La Perle, ved Auntie's Place. Se etter den grå rulleporten med rosa sløyfe.",
     "Tast koden 92665.",
-    "Bilen og garasjen er nå dine."
+    "Kjør ut den rosa Pfister Growler. Bilen og garasjen er nå dine, og garasjen har plass til bilen."
    ],
    "tips": [
-    "Står også under Safer og koder."
+    "Står også under Safer og koder.",
+    "Garasjen kommer i tillegg til de åtte du kan kjøpe i Vice City Real Estate-appen.",
+    "GTABase kaller stedet en lagergarasje i Rockridge, men punktet ligger i La Perle, vest for Bayside, der de andre guidene plasserer den."
    ],
    "sources": [
-    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+    "https://gtadojo.com/guides/where-is-the-pink-porsche",
+    "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list",
+    "https://rarethief.com/gta-vi-vanessas-pink-growler-and-laptop-password-guide/",
+    "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/"
    ],
    "id": "vanessas-growler",
    "respawn": "en",

@@ -1,3 +1,4 @@
+import { profile, relationship, tree } from './relationship'
 import { chapters } from './chapters'
 import { collectibles, itemId } from './collectibles'
 import { challengeCategories, challengeId, raceChallenges, raceId } from './challenges'
@@ -158,6 +159,24 @@ for (const p of moneyPlan)
       to: href('penger'),
       text: join(m.name, m.unlock, ...m.how),
     })
+
+entries.push({
+  key: 'forhold:treet',
+  group: 'Tips',
+  title: tree.name,
+  sub: `Forhold · ${tree.loc.place}`,
+  to: href('forhold'),
+  text: join(tree.name, tree.intro, tree.loc.place, ...tree.steps, 'tre initialer forhold carve'),
+})
+for (const [title, part] of [['Forholdet raskt opp', relationship], ['Kriminell profil: Professional', profile]] as const)
+  entries.push({
+    key: `forhold:${title}`,
+    group: 'Tips',
+    title,
+    sub: part.intro,
+    to: href('forhold'),
+    text: join(title, part.intro, ...part.blocks.flatMap((b) => [b.title, ...b.points]), ...part.rules),
+  })
 
 for (const t of tips)
   entries.push({
