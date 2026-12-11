@@ -32,7 +32,8 @@
   ],
   "tips": [
    "Med to bagger (Insider Gaming): slipp bag 2/2 først, så bag 1/1. Begge øker.",
-   "Ubekreftet variant (én Reddit-bruker, via LibertyCity): bær bagen inn i en stjålet varebil, kjør inn på Pay 'n' Spray og registrer bilen. Alle 10 lasteplassene skal da fylles med kopier av bagen. Ingen video."
+   "Ubekreftet variant (én Reddit-bruker, via LibertyCity): bær bagen inn i en stjålet varebil, kjør inn på Pay 'n' Spray og registrer bilen. Alle 10 lasteplassene skal da fylles med kopier av bagen. Ingen video.",
+   "Etter 1.003.001: prøv Stash Bag Duplication 2.0, der du gir bagen til partneren mens du tar dekning."
   ],
   "sources": [
    "https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/",
@@ -46,6 +47,53 @@
    "https://playday.one/2026/12/08/gta-6-money-glitch-patched-december-8-update/"
   ],
   "id": "stash-bag-duplication"
+ },
+ {
+  "name": "Stash Bag Duplication 2.0 (gi bagen til partneren)",
+  "status": "usikkert",
+  "patchNote": "Funnet 9. desember 2026, dagen etter at den gamle Stash Bag Duplication ble fjernet i 1.003.001 (PS5) / 1.0.3.1 (Xbox). Ingen melder at den er fjernet ennå, men flere spillere sier at den ikke virker hver gang. Rockstar fjerner den trolig snart.",
+  "platforms": "Ikke oppgitt. VICE skriver knappene for PS5, Power Up for både PS5 og Xbox.",
+  "unlock": "Når Jason og Lucia kan være sammen ute. Ingen kilde oppgir kapittel.",
+  "payout": "VICE: verdien dobles hver gang. Ingen kilde oppgir tak eller faktiske beløp for den nye metoden.",
+  "perHour": "Ikke bekreftet. VICE skriver «millioner på minutter», men har ikke testet tall.",
+  "requirements": [
+   "Jason og Lucia sammen ute.",
+   "En stash bag med marked bills, narkotika eller smykker. VICE råder deg til å fylle den helt først.",
+   "En bil å ta dekning bak. Power Up og VG Times sier en vegg.",
+   "En Fence å selge til."
+  ],
+  "location": {
+   "place": "Overalt",
+   "area": "Hele Leonida",
+   "detail": "Hvor som helst der du har en bil eller vegg å ta dekning bak, og står i fred."
+  },
+  "steps": [
+   "Lagre manuelt i en egen plass.",
+   "Gå med personen som har bagen helt inntil en bil, med partneren like ved.",
+   "Hold høyre på D-paden (pilknappen mot høyre) og velg «Hand Over Bag».",
+   "Slipp D-paden og trykk R1/RB med en gang for å ta dekning mot bilen.",
+   "Akkurat når personen begynner å ta bagen av skulderen: hold høyre på D-paden igjen og velg «Hand Over Bag» en gang til. Du har bare et par sekunder.",
+   "Bytt person. Power Up og VG Times har med dette, VICE ikke.",
+   "Sjekk verdien på bagen. Har den økt, gjenta fra steg 3.",
+   "Selg bagen hos en Fence."
+  ],
+  "risks": [
+   "Virker ikke for alle. Noen får ingen økning.",
+   "Noen får mindre hos Fence enn verdien bagen viser (VG Times).",
+   "Salg over BuckMe-grensen blir stående som ventende. Før kapittel 4: hold hvert salg under $100 000.",
+   "Blir trolig fjernet i en ny oppdatering."
+  ],
+  "tips": [
+   "Får du ikke valget andre gang, var du for sen. Endrer ikke verdien seg, prøv den andre overleveringen litt tidligere.",
+   "Klassisk kontroll: dekning er fortsatt R1, og D-paden er den samme. Bare huk flytter seg (L3 i stedet for Sirkel). Prøver du vegg-varianten med huk, bruk L3.",
+   "Står det L1 for dekning, har du venstrehendt oppsett. Sjekk Options → Settings → Control Scheme."
+  ],
+  "sources": [
+   "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/",
+   "https://powerupgaming.co.uk/2026/12/09/gta-6-players-are-exploiting-a-stash-bag-glitch-to-make-easy-money/",
+   "https://vgtimes.com/gaming-news/177369-gta-6s-easy-money-exploit-is-gone-after-19-days.html"
+  ],
+  "id": "stash-bag-handover"
  },
  {
   "name": "Fence Bag Glitch (bagene blir liggende ute)",

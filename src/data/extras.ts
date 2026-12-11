@@ -49,6 +49,11 @@ export const tips: Tip[] = [
   },
   {
     category: 'Penger',
+    title: 'Stash bags hos andre',
+    body: 'Stash bags kommer ikke bare fra dine egne ran. NPC-er kan også ha bytte, for eksempel i krasjede biler på motorveien. Sjekk bagasjerom og ulykkessteder, og ta med bagen til en Fence.',
+  },
+  {
+    category: 'Penger',
     title: 'Større bankran',
     body: 'Oppdraget «That\'s Where The Money Is...» i kapittel 4 åpner for ran av større bankhvelv.',
   },

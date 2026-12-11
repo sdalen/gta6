@@ -34,6 +34,19 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-11',
+    title: 'Cotton Candy Devanity og stash bags hos NPC-er',
+    summary: "Ny bil: den rosa '59 Devanity i flamingohuset nord for Flamingo Island. Nytt tips: stash bags kan også finnes hos NPC-er, for eksempel i krasjede biler. Vice Vinyl Coquette har fått et ubekreftet tips om bager i bagasjerommet.",
+    cars: { ny: ['albany-cotton-candy-devanity'], oppdatert: ['invetero-vice-vinyl-coquette'] },
+    other: [{ text: 'Nytt tips: stash bags hos andre.', to: href('tips') }],
+  },
+  {
+    date: '2026-12-11',
+    title: 'Ny bag-glitch etter 1.003.001',
+    summary: 'Stash Bag Duplication 2.0: gi bagen til partneren, ta dekning mot en bil og gi den igjen før den er av skulderen. Steg for steg, også for klassisk kontroll. Virker ikke for alle, så den står som usikker.',
+    glitches: { ny: ['stash-bag-handover'], oppdatert: ['stash-bag-duplication'] },
+  },
+  {
     date: '2026-12-10',
     title: 'Ni nye biler, blant dem Jasons gamle Ganado',
     summary: "Jasons '70 Vapid Ganado står i McClane Garage bak Big Shots i East Hamlet, men porten åpnes først etter historien. Nye unike biler: Class Act Comet, Valiant Tempesta, Teniente Mañana, Truth & Justice Caracara, Pink Gin Tulip, Vice Vinyl Coquette, Gold Rush Tempesta og Enforcer Coquette. Ny garasje: McClane Garage.",

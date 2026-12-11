@@ -1767,7 +1767,8 @@
    ],
    "tips": [
     "Unik Vice Vinyl-lakk. Mye raskere enn en vanlig Coquette (fart 8,2 mot 6,1).",
-    "Ikke bytt de unike delene hos et verksted. De forsvinner for godt, bare lakken kan settes tilbake hos Vice Vinyl."
+    "Ikke bytt de unike delene hos et verksted. De forsvinner for godt, bare lakken kan settes tilbake hos Vice Vinyl.",
+    "Ubekreftet: én spiller fant to stash bags på ca. $150 000 hver i bagasjerommet. Ingen guide nevner det, men sjekk bagasjerommet når du først er der."
    ],
    "sources": [
     "https://insider-gaming.com/invetero-vice-vinyl-coquette-gta-6/",
@@ -1844,6 +1845,43 @@
     "https://meowdb.com/gta6/vehicles/enforcer-coquette"
    ],
    "id": "invetero-enforcer-coquette",
+   "respawn": "ukjent",
+   "respawnNote": "Ingen guide sier om den kommer tilbake."
+  },
+  {
+   "name": "Albany Cotton Candy '59 Devanity",
+   "class": "Klassisk bil",
+   "rarity": "unik",
+   "value": "Koster ca. $21 750 å registrere hos Pay 'n' Spray (andre sier ca. $20 000).",
+   "location": {
+    "place": "Flamingohuset",
+    "area": "Waning Sands, Vice City",
+    "detail": "Garasjen i det rosa huset fullt av flamingoer på en liten øy rett nord for Flamingo Island. Gå til sørenden av gaten på øya. Det er det andre huset på nordsiden."
+   },
+   "spawn": "Inne i garasjen. Låst, med alarm og vanlig sporingssender. Vakter foran huset, og eieren er i hagen.",
+   "missable": false,
+   "deadline": null,
+   "when": "Ingen kilde oppgir kapittel. Ha ledig garasjeplass.",
+   "steps": [
+    "Kjør til den lille øya rett nord for Flamingo Island og følg gaten til sørenden.",
+    "Finn det rosa huset med flamingoer, det andre huset på nordsiden.",
+    "Gå inn sidedøren til garasjen. Du kan gå rett til bilen og unngå vaktene, eller ta deg av dem først.",
+    "Sett deg i bilen og se mot venstre side av garasjeporten for å åpne den.",
+    "Kjør ut og registrer den hos Pay 'n' Spray for ca. $21 750."
+   ],
+   "tips": [
+    "Rosa '59 med lilla flammer på panseret.",
+    "Ta Harold Toye-samlekortet på veggen ved hettegenseren og flamingoene. Det er verdt $20 000 hos en pantelåner.",
+    "Knus flamingopyntene i Focus, så finner du en halv blokk kokain.",
+    "Kartsidene kaller stedet en stor eiendom i Waning Sands. Det er samme område."
+   ],
+   "sources": [
+    "https://readdork.com/features/where-players-find-pink-59-devanity-gta",
+    "https://www.gfinityesports.com/article/gta-6-how-to-find-the-barbie-house-all-loot-rewards",
+    "https://libertycity.net/map/gta6/3442-cotton-candy-devanity.html",
+    "https://meowdb.com/gta6/vehicles/albany-cotton-candy-devanity"
+   ],
+   "id": "albany-cotton-candy-devanity",
    "respawn": "ukjent",
    "respawnNote": "Ingen guide sier om den kommer tilbake."
   }
