@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-11',
+    title: 'Fire nye Vice City-referanser',
+    summary: 'Nye påskeegg: Domestobot fra Vice City Stories i Salton (gi ham fingeren, så får du ca. $3 000 og Crowex-klokka), Ocean View Hotel, det første safehouset til Tommy, Love Fist-klistremerket på Starlet Motel og radiokanalen Flash FM.',
+    newItems: { paaskeegg: [65, 68] },
+  },
+  {
+    date: '2026-12-11',
     title: 'Vice City-portalen steg for steg og Big Cat Furia',
     summary: "Vice City-portalen har fått hele oppskriften: spaken og TV-en i Badger-tårnet, alle 12 transformatorstasjoner med knapp og sted, meldingen «U-235 REACTOR2 19-06», Malibu Club og Kent Paul, og hva som nullstiller kjeden. Belønningen er skjorta og motorsykkelen til Tommy. Ny bil: Big Cat Furia i innkjørselen til Vercetti Estate på Starfish Island.",
     cars: { ny: ['big-cat-furia'] },
