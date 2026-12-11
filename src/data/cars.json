@@ -2026,6 +2026,39 @@
    "id": "cellerica-shamal",
    "respawn": "respawner",
    "respawnNote": "Kommer tilbake ved hangaren hvis du krasjer eller mister det."
+  },
+  {
+   "name": "Big Cat Furia",
+   "class": "Superbil",
+   "rarity": "unik",
+   "value": "Ukjent. Ingen guide oppgir pris for registrering eller salg.",
+   "location": {
+    "place": "Vercetti Estate, Starfish Island",
+    "area": "Rialto Islands, Vice City",
+    "detail": "I innkjørselen til Vercetti Estate, den kremfargede villaen med hvite søyler ved snuplassen i nordøstenden av Starfish Island."
+   },
+   "spawn": "Står parkert i innkjørselen. Ifølge GTA BOOM får du ikke kjørt den tidlig i historien.",
+   "missable": false,
+   "deadline": null,
+   "when": "Når du har Key Cloner (fra Clonin' Keys, Makin' GS). Bilen har avansert tracker, så du må ha låst opp registrering av slike biler før du kan beholde den. Guiden sier ikke hvilket oppdrag som låser opp det.",
+   "steps": [
+    "Kjør over broen til Starfish Island, forbi vaktbua og jernporten.",
+    "Følg veien til snuplassen i nordøst. Bilen står i innkjørselen til Vercetti Estate.",
+    "Bruk Key Cloner på bilen.",
+    "Kjør den til en garasje eller Pay 'n' Spray og registrer den. Hold farten oppe, for den har tracker."
+   ],
+   "tips": [
+    "En leopardmønstret Furia. Produsenten er ikke oppgitt.",
+    "Bare én kilde (GTA BOOM). Kravet om Key Cloner og registrering er ikke bekreftet andre steder.",
+    "Det å gå rundt på eiendommen gir ikke etterlysning.",
+    "Kartpunktet er anslått."
+   ],
+   "sources": [
+    "https://www.gtaboom.com/how-to-find-the-vercetti-estate-in-gta-6-a2d6"
+   ],
+   "id": "big-cat-furia",
+   "respawn": "ukjent",
+   "respawnNote": "Guiden sier ikke om den kommer tilbake."
   }
  ]
 }
