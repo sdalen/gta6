@@ -1884,6 +1884,148 @@
    "id": "albany-cotton-candy-devanity",
    "respawn": "ukjent",
    "respawnNote": "Ingen guide sier om den kommer tilbake."
+  },
+  {
+   "name": "Pegassi Lustrous Toros",
+   "class": "SUV",
+   "rarity": "unik",
+   "value": "Ikke oppgitt.",
+   "location": {
+    "place": "Casanova Island",
+    "area": "Rialto Islands, Vice City",
+    "detail": "Garasjen til en villa midt på veien langs sørsiden av Casanova Island. Én guide kaller det en stor gul villa."
+   },
+   "spawn": "Inne i garasjen. Avansert sporingssender, og én kilde nevner alarm.",
+   "missable": false,
+   "deadline": null,
+   "when": "Kapittel 3 eller senere, når du har Key Cloner.",
+   "steps": [
+    "Få Key Cloner fra Randy i kapittel 3 (Clonin' Keys, Makin' Gs).",
+    "Kjør til sørveien på Casanova Island og finn villaen midt på.",
+    "Løft garasjeporten for hånd. Én guide sier at du må hoppe over porten i stedet.",
+    "Klon nøkkelen og kjør fort ut fra øya.",
+    "Fjern sporingssenderen og registrer bilen."
+   ],
+   "tips": [
+    "Helt gullbelagt Toros. Ikke det samme som Charred Toros eller Gold Rush Tempesta.",
+    "Kartpunktet er anslått."
+   ],
+   "sources": [
+    "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6/",
+    "https://game8.co/games/GTA-6/archives/639798",
+    "https://www.keengamer.com/articles/guides/gta-6-gold-lamborghini-urus-and-huracan-locations/"
+   ],
+   "id": "pegassi-lustrous-toros",
+   "respawn": "ukjent",
+   "respawnNote": "Ingen guide sier om den kommer tilbake."
+  },
+  {
+   "name": "Declasse Akane (anime-lakk)",
+   "class": "Sportsbil",
+   "rarity": "unik",
+   "value": "Koster ca. $5 250 å registrere.",
+   "location": {
+    "place": "Gambit Bay",
+    "area": "Key Lento",
+    "detail": "Et enetasjes hus med garasje ved Dolphin Dr i Gambit Bay på Key Lento. Én guide sier at det henger en sverdfisk over døren."
+   },
+   "spawn": "Ulåst og uten sporingssender. Dukker ikke alltid opp.",
+   "missable": false,
+   "deadline": null,
+   "when": "Fra start, når du er på Key Lento.",
+   "steps": [
+    "Kjør til Dolphin Dr i Gambit Bay på Key Lento.",
+    "Finn enetasjeshuset med garasje (sverdfisk over døren).",
+    "Ta safen i huset, ca. $1 000.",
+    "Kjør ut bilen og registrer den for ca. $5 250."
+   ],
+   "tips": [
+    "Ikke velg striper hos Joey's Coastal Auto Care. Da forsvinner anime-lakken.",
+    "Står den ikke der, kom tilbake senere.",
+    "Kartpunktet er anslått."
+   ],
+   "sources": [
+    "https://www.gtaboom.com/how-to-get-the-free-anime-car-in-gta-6-6d7f",
+    "https://gta6.house/guides/gta-6-anime-wraps-cars"
+   ],
+   "id": "declasse-akane",
+   "respawn": "ukjent",
+   "respawnNote": "Ingen guide sier om den kommer tilbake."
+  },
+  {
+   "name": "Marthas '74 Declasse Vamos (Bonnie og Clyde)",
+   "class": "Muskelbil",
+   "rarity": "unik",
+   "value": "Koster $1 800 å registrere hos Pay 'n' Spray.",
+   "location": {
+    "place": "Outlaw's Cabin",
+    "area": "Moreau, Lummox County",
+    "detail": "Garasjen ved to forlatte bygninger nord for brannfeltet forbi MacAlister Gold Mine. Følg veien vest rundt brannfeltet nordover og ta grusveien til venstre."
+   },
+   "spawn": "Inne i garasjen. Lyles H&L .38-revolver ligger i bagasjerommet.",
+   "missable": false,
+   "deadline": null,
+   "when": "Ingen kilde oppgir kapittel.",
+   "steps": [
+    "Kjør forbi MacAlister Gold Mine og vest rundt brannfeltet, så nordover.",
+    "Ta grusveien til venstre til de to forlatte bygningene.",
+    "Gå inn i garasjen gjennom sidedøren.",
+    "Ta Lyles .38-revolver fra bagasjerommet før du registrerer eller selger bilen. Ellers kan du miste den for godt.",
+    "Hytta like øst: gå inn gjennom kjellerluka bak, slå på lommelykten, klatre opp stigen og sjekk peisen. Der ligger Marthas 1922-pistol og $500.",
+    "Registrer Vamosen hos Pay 'n' Spray for $1 800."
+   ],
+   "tips": [
+    "Når du bruker Vamosen, låser du opp juksekoden Cataclysm (et skjermfilter).",
+    "Samlekortet Brianna Blue (Pink) ligger i samme rom som pistolen.",
+    "Guidene er uenige om hvor pistolen ligger.",
+    "Ikke det samme som Doms Vamos ('74) i påskeeggene."
+   ],
+   "sources": [
+    "https://gta6.house/guides/gta-6-bonnie-and-clyde-car-weapons-location",
+    "https://www.noobfeed.com/articles/gta-6-bonnie-&-clyde-hideout-easter-egg",
+    "https://gameboost.com/blog/gta-6-bonnie-and-clyde-easter-egg"
+   ],
+   "id": "marthas-vamos",
+   "respawn": "en",
+   "respawnNote": "Belønning på et fast sted. Kommer ikke tilbake."
+  },
+  {
+   "name": "Buckingham Cellerica Shamal (privatfly)",
+   "class": "Fly",
+   "rarity": "unik",
+   "value": "Gratis.",
+   "location": {
+    "place": "Privat flystripe",
+    "area": "Nord for Belville, Leonard County",
+    "detail": "På plattingen ved hangaren i nordøstre hjørne av den private flystripa nord for Belville. Én kilde sier ved Chateau Cellerica nordvest for Belville."
+   },
+   "spawn": "Står ved hangaren når Cellerica-oppdragene er ferdige. Du blir ikke etterlyst når du tar det.",
+   "missable": false,
+   "deadline": null,
+   "when": "Kapittel 3 eller senere, bare som Lucia.",
+   "steps": [
+    "Gjør de tre leveransene i Climbing the Cellerichain.",
+    "Betal Andy $5 000 i BuckMe (Pay the Cellerica Fee). Hopper du over det, stopper kjeden.",
+    "Gjør ferdig Peach!, Read the Label og Retrieve the Cellerica Van.",
+    "Gjør ferdig Puff Puff Pass.",
+    "Kjør til flystripa nord for Belville og gå om bord gjennom døren bak cockpiten.",
+    "Trekk inn understellet med L3."
+   ],
+   "tips": [
+    "Kommer tilbake ved hangaren hvis du krasjer eller mister det.",
+    "Guidene er uenige om fargen (grønn eller gull).",
+    "Noen spillere melder at flyet ikke dukker opp.",
+    "Kartpunktet er anslått."
+   ],
+   "sources": [
+    "https://gta6.house/guides/gta-6-cellerica-shamal-jet-location",
+    "https://www.gtaboom.com/gta-6-cellerica-shamal-location-37d5",
+    "https://alcasthq.com/gta-6-private-jet/",
+    "https://www.iggm.com/news/gta-6-cellerica-shamal-private-jet-unlock-guide"
+   ],
+   "id": "cellerica-shamal",
+   "respawn": "respawner",
+   "respawnNote": "Kommer tilbake ved hangaren hvis du krasjer eller mister det."
   }
  ]
 }

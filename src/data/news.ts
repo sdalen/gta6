@@ -35,6 +35,14 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-11',
+    title: 'Nye glitch-statuser, bilduplisering, privatfly og sju nye påskeegg',
+    summary: "Stash Bag-glitchen er bekreftet fjernet også på PS5, og Apollo Aggregates-glitchene regnes som fjernet siden 30. november. Bag-glitch 2.0 og drone-god mode virker fortsatt etter 1.003.001. Drone-glitchen har fått oppdaterte steg og tips om å rane banker uten politi. Ny glitch: bilduplisering med to garasjer og Scooter Bros (usikker). Nye kjøretøy: Cellerica Shamal-privatflyet, gull-Toros, Akane med anime-lakk og Marthas Vamos fra Bonnie og Clyde. Sju nye påskeegg, blant dem Liberty City-postkortet, lasteskipet Platypus IV og Gliding Man.",
+    glitches: { ny: ['car-duplication-scooter-bros'], oppdatert: ['stash-bag-duplication', 'stash-bag-handover', 'apollo-aggregates-save-and-reload-glitch', 'apollo-aggregates-character-swap-glitch', 'drone-god-mode'] },
+    cars: { ny: ['cellerica-shamal', 'pegassi-lustrous-toros', 'declasse-akane', 'marthas-vamos'] },
+    newItems: { paaskeegg: [57, 63] },
+  },
+  {
+    date: '2026-12-11',
     title: 'Cotton Candy Devanity og stash bags hos NPC-er',
     summary: "Ny bil: den rosa '59 Devanity i flamingohuset nord for Flamingo Island. Nytt tips: stash bags kan også finnes hos NPC-er, for eksempel i krasjede biler. Vice Vinyl Coquette har fått et ubekreftet tips om bager i bagasjerommet.",
     cars: { ny: ['albany-cotton-candy-devanity'], oppdatert: ['invetero-vice-vinyl-coquette'] },

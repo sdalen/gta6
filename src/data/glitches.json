@@ -2,8 +2,8 @@
  {
   "name": "Stash Bag Duplication (huk, slipp, plukk opp)",
   "status": "patchet",
-  "patchNote": "Fjernet i oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox), 8. desember 2026. Patch-notatene nevner det ikke, men Insider Gaming testet selv på Xbox Series X etter oppdateringen, og glitchen virket ikke lenger. VICE, PlayDay og EnosTech melder det samme fra spillere: du kan fortsatt slippe og plukke opp bagen, men innholdet dobles ikke. Ingen har bekreftet PS5 ennå, så den kan virke der til du oppdaterer. Spiller du uten nett og uten oppdateringen, virker den trolig fortsatt. Før dette overlevde den oppdatering 01.003.000 (30. november), testet av GamesRadar, Insider Gaming og The Nerd Stash.",
-  "platforms": "PS5 og Xbox Series X|S. Vist på video på begge.",
+  "patchNote": "Fjernet i oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox), 8. desember 2026, på begge plattformer. Insider Gaming testet på Xbox Series X og GamesRadar på PS5 etter oppdateringen: du kan fortsatt slippe og plukke opp bagen, men innholdet dobles ikke. VICE melder det samme. Patch-notatene nevner det ikke. Spiller du uten nett og uten oppdateringen, virker den trolig fortsatt.",
+  "platforms": "PS5 og Xbox Series X|S. Fjernet på begge etter 1.003.001.",
   "unlock": "Ikke knyttet til kapittel eller person. Du trenger bare en stash bag med bytte.",
   "payout": "Kildene er uenige. GameRant og Insider Gaming: hver gang du plukker opp bagen, øker verdien med bagens opprinnelige verdi ($10 000 → $20 000 → $30 000), opptil ca. 8–12 ganger. PC Gamer: verdien dobles hver gang, og marked bills stopper på ca. $320 000. Én video: $3 320 → $6 640 → $13 280 → $26 560 → $53 120, stoppet på $82 170 og solgt for $85 490. gta6info solgte én bag for $396 000.",
   "perHour": "Ikke bekreftet. PC Gamer skriver «$1 million på 5 minutter», Sportskeeda «$600 000 på tre minutter». Påstander om $10 millioner i timen er clickbait.",
@@ -51,8 +51,8 @@
  {
   "name": "Stash Bag Duplication 2.0 (gi bagen til partneren)",
   "status": "usikkert",
-  "patchNote": "Funnet 9. desember 2026, dagen etter at den gamle Stash Bag Duplication ble fjernet i 1.003.001 (PS5) / 1.0.3.1 (Xbox). Ingen melder at den er fjernet ennå, men flere spillere sier at den ikke virker hver gang. Rockstar fjerner den trolig snart.",
-  "platforms": "Ikke oppgitt. VICE skriver knappene for PS5, Power Up for både PS5 og Xbox.",
+  "patchNote": "Funnet 9. desember 2026, dagen etter at den gamle Stash Bag Duplication ble fjernet i 1.003.001. VICE og GamesRadar melder at den virker på 1.003.001, men at den er vanskeligere å få til. Bare testet på PS5, Xbox er ikke bekreftet. Rockstar fjerner den trolig snart.",
+  "platforms": "Testet på PS5. Xbox er ikke bekreftet.",
   "unlock": "Når Jason og Lucia kan være sammen ute. Ingen kilde oppgir kapittel.",
   "payout": "VICE: verdien dobles hver gang. Ingen kilde oppgir tak eller faktiske beløp for den nye metoden.",
   "perHour": "Ikke bekreftet. VICE skriver «millioner på minutter», men har ikke testet tall.",
@@ -79,6 +79,7 @@
   ],
   "risks": [
    "Virker ikke for alle. Noen får ingen økning.",
+   "Bagen har et tak, og verdien kan gå ned hvis du gjentar for mange ganger med samme bag (GamesRadar). Selg mens verdien er høy.",
    "Noen får mindre hos Fence enn verdien bagen viser (VG Times).",
    "Salg over BuckMe-grensen blir stående som ventende. Før kapittel 4: hold hvert salg under $100 000.",
    "Blir trolig fjernet i en ny oppdatering."
@@ -130,8 +131,8 @@
  },
  {
   "name": "Apollo Aggregates Save-and-Reload Glitch (Red Barn Glitch / Warehouse Loot Loop)",
-  "status": "usikkert",
-  "patchNote": "Oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox) kom 8. desember 2026. Patch-notatene nevner ingen glitch, stash bag eller duplisering, men ingen har testet glitchen etter den ennå. Oppdatering 01.003.000 (PS5) / 1.0.3.0 (Xbox) kom 30. november 2026. Patch-notatene nevner ingen glitch eller duplisering. Ingen kilde har testet denne etter 30. november, og vi har fått melding om at den ikke virker lenger. Den kan være fjernet uten at det står i notatene. Før oppdateringen sluttet varebilene også å fylles for noen. Det som oftest hjalp da, var å dra hjem, sove og ta et oppdrag. Tidligere status: Ikke patchet per 30. november 2026. Første oppdatering, 01.002.002 (PS5) / 1.0.2.2 (Xbox Series X|S), kom 23. november 2026. Patch-notatene nevner ikke glitchen, og flere nettsteder melder at den fortsatt virker etterpå. Rockstar har ikke kommentert den. meowdb skriver at ingen oppdatering er sluppet ennå, men det er utdatert. 26. november skrev én kommentator hos Insider Gaming at bare litt kokain dukket opp igjen. Det er ubekreftet og kan være tilfeldig, men følg med. Games.gg, Rankedboost og LeoniHub skriver at ingen money glitch er bekreftet av uavhengige kilder. Games.gg, IBTimes og Notebookcheck meldte 26.–28. november at den fortsatt virker etter 01.002.002. Ingen nyere oppdatering er sluppet. 01.002.003 er omtalt, men har ingen dato.",
+  "status": "patchet",
+  "patchNote": "Fjernet i oppdatering 01.003.000 (30. november 2026), selv om patch-notatene ikke nevner det. GTA BOOM testet på nytt 1. desember, og den virket ikke. En spiller på PS5 meldte 9. desember at verken ny innlasting eller personbytte henter tilbake byttet. Noen guider sier fortsatt at den virker, så player.one regner den som uavklart, men regn med at den er borte.",
   "platforms": "PS5 og Xbox Series X|S (spillet finnes bare på disse).",
   "unlock": "Virker fra kapittel 1, men bare Jason beholder BuckMe-saldoen inn i kapittel 2, og bare opp til $10 000. Lucia starter på $0. Vent derfor til kapittel 2.",
   "payout": "Første runde: ca. $11 280 i byttets verdi. Hver ny runde: ca. $8 640 (to fulle stash bags). Kildene sier $7 000–$11 000 per runde. LibertyCity fikk $14 400 hos Donnie for en last Brian vurderte til $12 720.",
@@ -205,8 +206,8 @@
  },
  {
   "name": "Apollo Aggregates Character Swap Glitch (Jason/Lucia-bytte)",
-  "status": "usikkert",
-  "patchNote": "Oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox) kom 8. desember 2026. Patch-notatene nevner ingen glitch, stash bag eller duplisering, men ingen har testet glitchen etter den ennå. Oppdatering 01.003.000 (PS5) / 1.0.3.0 (Xbox) kom 30. november 2026. Patch-notatene nevner ingen glitch eller duplisering. Ingen kilde har testet denne etter 30. november, og vi har fått melding om at den ikke virker lenger. Den kan være fjernet uten at det står i notatene. Før oppdateringen sluttet varebilene også å fylles for noen. Det som oftest hjalp da, var å dra hjem, sove og ta et oppdrag. Tidligere status: Ikke nevnt i oppdatering 01.002.002 (23. november 2026). Ingen kilde melder at den er patchet. Kildene er uenige: RetroBroker sier at byttet fyller varebilene igjen, mens Gamingpromax sier at byttet fjerner bytte i nærheten og flytter lagrede biler. RetroBroker beskriver også en variant med to varebiler: fyll to registrerte 10-baggers varebiler, send partneren til Tyrone med den ene og bytt person. Det skal gi ca. $88 000–100 000 på under 10 minutter, men det kommer fra én affiliate-side uten bevis.",
+  "status": "patchet",
+  "patchNote": "Fjernet i oppdatering 01.003.000 (30. november 2026), selv om patch-notatene ikke nevner det. GTA BOOM testet på nytt 1. desember, og den virket ikke. En spiller på PS5 meldte 9. desember at verken ny innlasting eller personbytte henter tilbake byttet. Noen guider sier fortsatt at den virker, så player.one regner den som uavklart, men regn med at den er borte.",
   "platforms": "PS5 og Xbox Series X|S.",
   "unlock": "Kapittel 2 eller senere. Du må kunne bytte mellom Jason og Lucia. For 10-baggers varebil må du ha registrert kjøretøy (hos Moses eller Pay 'n' Spray, låses opp i kapittel 2).",
   "payout": "Ca. $7 200 per full bag (én kildes tall). Vice skriver at første runde kan gi «rundt $40 000» i bytte. MMOExp anslår ca. $165 600 for 22 bagger, men det er en butikk som selger GTA-penger, så tallet er usikkert.",
@@ -453,13 +454,16 @@
  {
   "name": "God Mode med drone (Top Fun Drones)",
   "status": "usikkert",
-  "patchNote": "Funnet 8.–9. desember 2026, rundt oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox). PlayDay melder om motstridende rapporter om den virker etter oppdateringen, og ingen kilder har testet den på 1.003.001. Bare korte videoer og fansider, så regn den som ubekreftet.",
+  "patchNote": "Funnet 8.–9. desember 2026, rundt oppdatering 1.003.001 (PS5) / 1.0.3.1 (Xbox). GameRant (9. des.) og KeenGamer (10. des.) melder at den fortsatt virker etter oppdateringen, men den kommer fra én YouTuber (Musty Sky) og er ikke bekreftet av Rockstar. Regn den som usikker.",
   "platforms": "Ikke oppgitt.",
   "unlock": "Ikke knyttet til kapittel eller person. Du trenger bare en Top Fun Drones-aktivitet.",
-  "payout": "Ingen penger direkte. Du tåler alt, så du kan rane butikker og andre steder uten å ta skade.",
+  "payout": "Ingen penger direkte, men du blir ikke etterlyst og tåler alt. Bruk den til å rane bankhvelv og smykkebutikker uten politi. «Tusenvis» per ran, ingen eksakte tall.",
   "perHour": "Ikke relevant.",
   "requirements": [
-   "En Top Fun Drones-aktivitet med varebil og en person som styrer dronene med nettbrett.",
+   "Top Fun Drones er låst opp via oppdraget Gone Fishing.",
+   "$250 for å være med på droneaktiviteten (bare én kilde).",
+   "Helst Jason. Med Lucia skal den være mindre stabil.",
+   "Sticky bombs hvis du vil sprenge hvelvdører og safer.",
    "En manuell lagring i en egen plass før du prøver."
   ],
   "location": {
@@ -469,21 +473,22 @@
   },
   "steps": [
    "Lagre manuelt i en egen plass.",
-   "Gå til varebilen der du betaler for droneaktiviteten.",
+   "Gå til varebilen, betal $250 for droneaktiviteten og gå ut av menyen igjen.",
    "Finn personen i nærheten som holder et nettbrett og styrer dronene.",
-   "Slå ham én gang og løp straks tilbake til bilen. Han må bli sint.",
-   "Åpne døren på bilen og vent til han kommer mot deg.",
-   "Start droneaktiviteten akkurat når han skal slå tilbake. Slaget hans skal avbryte startanimasjonen. Det kan ta flere forsøk.",
+   "Trykk Firkant én gang på ham for å irritere ham, og gå straks tilbake til bilen.",
+   "Åpne bildøren og vent til han kommer mot deg.",
+   "Åpne dronemenyen ved bilen, velg et løp og trykk Kryss akkurat før han dytter deg. Slaget hans skal avbryte startanimasjonen. Det kan ta flere forsøk.",
    "Det virket hvis en drone ligger på bakken og du ikke tar skade. Du overlever fall, eksplosjoner og skudd, og du kan gå inn i militærbaser.",
    "Slik går du ut: kjør til en bensinstasjon og velg å fylle bensin eller reparere. Etter en kort mellomsekvens styrer du dronen igjen.",
    "Fly dronen helt ned mot bakken, og hold Sirkel/B for å avslutte droneaktiviteten. Nå er alt som vanlig igjen."
   ],
   "risks": [
-   "Mens god mode er på, virker ikke våpenhjulet og telefonen, og du kan ikke bytte person eller starte oppdrag i historien.",
+   "Mens god mode er på, virker ikke våpenhjulet, telefonen eller manuell lagring. Du kan ikke bytte person, starte oppdrag i historien eller selge til en Fence. Markørene på kartet forsvinner (høyre på D-paden skal få dem tilbake).",
    "Når du avslutter droneaktiviteten, havner du i samme høyde som dronen, og da er god mode borte. Flyr dronen høyt, kan du dø av fallet.",
    "Ubekreftet etter 1.003.001. Rapportene om den virker motsier hverandre."
   ],
   "tips": [
+   "Rane banker i god mode: kjør til et bankhvelv eller en smykkebutikk med diamantikon og ran den. Politiet bryr seg ikke. Selg byttet først når du har gått ut av god mode.",
    "Virker ikke bensinstasjonen, kan du laste inn lagringen fra før glitchen. Ifølge PlayDay blir alt normalt igjen når du laster inn spillet på nytt.",
    "Neon Map beskriver en egen god mode med personbytte på Key Lento. Den er ikke bekreftet og ble sist sjekket før 1.003.001."
   ],
@@ -492,7 +497,9 @@
    "https://playday.one/2026/12/09/gta-6-new-infinite-money-glitch-december-9/",
    "https://www.youtube.com/shorts/xp51AUA1LOI",
    "https://www.youtube.com/shorts/-Bao-sg0rVU",
-   "https://gta6neonmap.com/en/glitches/solo-god-mode-character-swap/"
+   "https://gta6neonmap.com/en/glitches/solo-god-mode-character-swap/",
+   "https://gamerant.com/gta-6-money-glitch-god-mode/",
+   "https://www.keengamer.com/articles/guides/gta-6-how-to-do-the-god-mode-glitch/"
   ],
   "id": "drone-god-mode",
   "maps": [
@@ -593,6 +600,90 @@
     ]
    }
   ]
+ },
+ {
+  "name": "Bilduplisering med to garasjer (Scooter Bros)",
+  "status": "usikkert",
+  "patchNote": "Rapportert å virke på 1.003.001 (TechWiser, og én guide testet tre ganger på rad etter oppdateringen). Vicecityloot kaller den en myte, og én av kildene er en butikk som selger penger. Ikke bekreftet av store nettsteder, så regn den som usikker.",
+  "platforms": "Ikke oppgitt.",
+  "unlock": "Kapittel 2 eller senere. Du trenger både Jason og Lucia, to garasjer og appen Scooter Bros.",
+  "payout": "Ca. $7 000–13 800 per bil, avhengig av bilen.",
+  "perHour": "Ikke oppgitt.",
+  "requirements": [
+   "To garasjer med en registrert bil i hver. Port Gellhorn Station Garage er gratis etter Daily Driver i kapittel 2. Mitchel Auto Center koster $5 000 og Persistence Road Garage $9 500.",
+   "Jason og Lucia sammen.",
+   "Ca. $100–127 per levering i Scooter Bros, eller Premium ($12 500) med tre gratis leveringer om dagen.",
+   "En kjøper: Moses (bare biler uten sporingssender), Randy fra kapittel 3 eller Pay 'n' Spray."
+  ],
+  "location": {
+   "place": "Port Gellhorn Station Garage",
+   "area": "Port Gellhorn, Kelly County",
+   "detail": "Gratisgarasjen i Port Gellhorn er den enkleste å bruke som garasje 1. Garasje 2 kan være hvilken som helst annen garasje du eier."
+  },
+  "maps": [
+   {
+    "title": "Mitchel Auto Center",
+    "text": "Garasje til $5 000 i Kelly County.",
+    "loc": {
+     "x": -5487,
+     "y": 3684,
+     "z": 5,
+     "precision": "landemerke",
+     "place": "Mitchel Auto Center",
+     "note": "Punktet er hentet fra GTABase-kartet."
+    }
+   },
+   {
+    "title": "Persistence Road Garage",
+    "text": "Garasje til $9 500 i Belville.",
+    "loc": {
+     "x": -1653,
+     "y": 2757,
+     "z": 5,
+     "precision": "landemerke",
+     "place": "Persistence Road Garage",
+     "note": "Punktet er hentet fra GTABase-kartet."
+    }
+   },
+   {
+    "title": "Moses",
+    "text": "Selg kopiene her hvis de ikke har sporingssender.",
+    "loc": {
+     "x": -6444,
+     "y": 3284,
+     "z": 5,
+     "precision": "landemerke",
+     "place": "Moses' verksted i Port Gellhorn",
+     "note": "Punktet er hentet fra GTABase-kartet."
+    }
+   }
+  ],
+  "steps": [
+   "Lagre manuelt i en egen plass.",
+   "Sett bilen du vil kopiere i garasje 1, og en annen registrert bil i garasje 2.",
+   "Sett både Jason og Lucia i bilen i garasje 1.",
+   "Kjør ut til garasjeporten har lukket seg bak deg. Bli sittende i førersetet.",
+   "Åpne Scooter Bros og bestill bilen fra garasje 2.",
+   "Kameraet går opp mot himmelen. Når det kommer tilbake, står det en kopi i garasje 1.",
+   "Selg kopien, og gjenta. Du kan også gjenta fra bilen som ble levert."
+  ],
+  "risks": [
+   "Du kan miste originalbilen.",
+   "Kopiene er ifølge rapportene ikke registrert.",
+   "Kjøperne kan gå tomme for penger, og Pay 'n' Spray har en daglig grense.",
+   "Ubekreftet. Kan være fjernet."
+  ],
+  "tips": [
+   "Bruk en bil uten sporingssender, så kan du selge kopiene til Moses.",
+   "Prøv først med en billig bil."
+  ],
+  "sources": [
+   "https://gamerant.com/gta-6-car-duplication-glitch/",
+   "https://techwiser.com/gta-6-new-infinite-money-car-glitch/",
+   "https://www.mmoexp.com/News/gta-6-money-glitch-after-patch-story-mode-car-duplication-and-selling-guide.html",
+   "https://vicecityloot.com/myths/car-duplication-glitch"
+  ],
+  "id": "car-duplication-scooter-bros"
  },
  {
   "name": "D-Pad \"Money Glitch\" ($250,000 cheat)",
