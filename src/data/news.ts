@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-11',
+    title: 'Villaen til Tommy Vercetti',
+    summary: 'Nytt påskeegg: Vercetti Estate, villaen til Tommy Vercetti fra Vice City, står i nordøstenden av Starfish Island. Du kan gå rundt på eiendommen, men dørene er låst, så interiøret kan bare ses gjennom vinduene. Med kartpunkt.',
+    newItems: { paaskeegg: [64, 64] },
+  },
+  {
+    date: '2026-12-11',
     title: 'Nye glitch-statuser, bilduplisering, privatfly og sju nye påskeegg',
     summary: "Stash Bag-glitchen er bekreftet fjernet også på PS5, og Apollo Aggregates-glitchene regnes som fjernet siden 30. november. Bag-glitch 2.0 og drone-god mode virker fortsatt etter 1.003.001. Drone-glitchen har fått oppdaterte steg og tips om å rane banker uten politi. Ny glitch: bilduplisering med to garasjer og Scooter Bros (usikker). Nye kjøretøy: Cellerica Shamal-privatflyet, gull-Toros, Akane med anime-lakk og Marthas Vamos fra Bonnie og Clyde. Sju nye påskeegg, blant dem Liberty City-postkortet, lasteskipet Platypus IV og Gliding Man.",
     glitches: { ny: ['car-duplication-scooter-bros'], oppdatert: ['stash-bag-duplication', 'stash-bag-handover', 'apollo-aggregates-save-and-reload-glitch', 'apollo-aggregates-character-swap-glitch', 'drone-god-mode'] },
