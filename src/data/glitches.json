@@ -686,6 +686,40 @@
   "id": "car-duplication-scooter-bros"
  },
  {
+  "name": "Kokain i bilvraket i sumpen (løp unna, så kommer den tilbake)",
+  "status": "virker",
+  "patchNote": "Ny glitch, vist i en video fra Next Level Games etter oppdatering 1.003.001 og testet selv i desember 2026. Ingen store nettsteder har skrevet om den ennå.",
+  "platforms": "Ikke oppgitt.",
+  "unlock": "Ikke knyttet til et bestemt kapittel, så langt vi vet.",
+  "payout": "Ikke målt ennå. Avhenger av hvor mye kokain som ligger i vraket.",
+  "perHour": "Ikke målt ennå.",
+  "requirements": [
+   "En stash bag med ledig plass.",
+   "En Fence som kjøper kokain, for eksempel Tyrone fra kapittel 3."
+  ],
+  "location": {
+   "place": "Bilvrak i sumpen",
+   "area": "Sumpen mellom Hamlet og Key Lento",
+   "detail": "Vest for broen og flystripa ved Southpoint Airfield, rett nordøst for Cottonmouth Lake. Kokainen ligger i et bilvrak ute i sumpen. Ta med båt, eller vass dit."
+  },
+  "steps": [
+   "Gå til bilvraket i sumpen og ta kokainen.",
+   "Løp et kort stykke unna, under 100 meter.",
+   "Snu og gå tilbake til vraket. Kokainen er tilbake.",
+   "Ta den igjen, og gjenta til bagen er full.",
+   "Selg hos en Fence."
+  ],
+  "risks": [
+   "Rockstar kan fjerne den i neste oppdatering, slik de gjorde med Apollo Aggregates.",
+   "Se opp for alligatorer i sumpen."
+  ],
+  "tips": [
+   "Lag en ekstra lagring før du begynner.",
+   "Hold hvert salg under $100 000 før kapittel 4."
+  ],
+  "id": "swamp-wreck-cocaine-respawn"
+ },
+ {
   "name": "D-Pad \"Money Glitch\" ($250,000 cheat)",
   "status": "virker",
   "patchNote": "Ikke en glitch, men en juksekode. Ingen patch er relevant.",

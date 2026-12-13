@@ -34,6 +34,12 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-13',
+    title: 'Ny pengeglitch: kokain i bilvraket i sumpen',
+    summary: 'Ny glitch som virker: kokainen i et bilvrak i sumpen kommer tilbake når du løper et kort stykke unna. Med kartpunkt i sumpen mellom Hamlet og Key Lento, nordøst for Cottonmouth Lake.',
+    glitches: { ny: ['swamp-wreck-cocaine-respawn'] },
+  },
+  {
     date: '2026-12-11',
     title: 'Fire nye Vice City-referanser',
     summary: 'Nye påskeegg: Domestobot fra Vice City Stories i Salton (gi ham fingeren, så får du ca. $3 000 og Crowex-klokka), Ocean View Hotel, det første safehouset til Tommy, Love Fist-klistremerket på Starlet Motel og radiokanalen Flash FM.',
