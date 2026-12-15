@@ -100,6 +100,10 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
   ],
   sunset: [
     {
+      label: "Pool Day og Eddie Acosta's Party",
+      detail: 'Pool Day har ingen markør og er lett å overse. Har du ikke truffet Eddie i bassengbaren eller fått SMS-en hans om fest i Heathcliff Heights, ordne det før du henter beskjeden.',
+    },
+    {
       label: 'Point of no return',
       detail: 'Når du henter beskjeden i resepsjonen på Y Hotel, mister du fri roaming til etter Operation Savage Glory. Gjør ferdig sideaktiviteter og lagre manuelt først.',
     },

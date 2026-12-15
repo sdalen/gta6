@@ -430,7 +430,8 @@ export const sideMissions: OptionalMission[] = [
     name: "Attend Eddie Acosta's Party",
     chapter: '4',
     appearsAfter: 'pool-day',
-    note: 'Eddie Acosta snakker med deg i baren under Pool Day. Noen dager senere sender han en invitasjon til fest i Heathcliff Heights. Gå alene. Det er en svindel, og oppdraget teller ikke for Strangers & Freaks.',
+    note: 'Eddie Acosta snakker med deg i baren under Pool Day. Noen dager senere sender han en SMS med invitasjon til fest i Heathcliff Heights. Gå alene. Det er en svindel, og de fleste guidene sier at oppdraget ikke teller for Strangers & Freaks. GTABase sier derimot at det trengs for 100 %. Har du ikke fått SMS-en: sjekk at Pool Day er ferdig, la det gå noen spilldager og se etter EA-ikonet på kartet. Gjør det før du henter beskjeden i resepsjonen på Y Hotel, for da mister du fri roaming lenge.',
+    location: { x: -450, y: -250, z: 3, precision: 'område', place: 'Heathcliff Heights, Downtown Vice City', note: 'anslått. Heathcliff Heights finnes ikke i kartdataene, og guidene sier bare midt i Vice City' },
     steps: [
       'Gå alene til Heathcliff Heights midt i Vice City. Eddie ringer når du går inn i lobbyen.',
       'Møt Eddie ved heisen og bli med opp på taket.',

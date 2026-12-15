@@ -34,6 +34,19 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-15',
+    title: 'Kartpunkt for flamingoene på Belpoint',
+    summary: 'De seks kokainflamingoene på Belpoint har fått kartpunkt ved festscenen sørøst på øya. Nytt tips: kom dit med helikopter. Ifølge et spillertips kan både Jason og Lucia hente kokain fra de samme flamingoene, men det er ikke bekreftet.',
+    updatedItems: { flamingoer: [12, 13, 14, 15, 16, 17] },
+  },
+  {
+    date: '2026-12-15',
+    title: 'Pool Day og Eddie Acosta forklart',
+    summary: "Pool Day har ingen markør. Tipset forklarer nå steg for steg hvordan oppdraget starter (balkongen etter Another Life) og at du treffer Eddie Acosta i bassengbaren. Attend Eddie Acosta's Party har fått kartpunkt i Heathcliff Heights og råd om hva du gjør hvis SMS-en ikke kommer. Ny påminnelse før Sunset.",
+    missions: { oppdatert: ['pool-day', 'sunset'] },
+    optional: { oppdatert: ["Attend Eddie Acosta's Party"] },
+  },
+  {
     date: '2026-12-13',
     title: 'Ny pengeglitch: kokain i bilvraket i sumpen',
     summary: 'Ny glitch som virker: kokainen i et bilvrak i sumpen kommer tilbake når du løper et kort stykke unna. Ca. $3 600 per runde på 30–40 sekunder, altså rundt $320 000–430 000 i timen før salgsturene. Med kartpunkt i sumpen mellom Hamlet og Key Lento, nordøst for Cottonmouth Lake.',

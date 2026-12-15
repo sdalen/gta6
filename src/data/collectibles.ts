@@ -449,7 +449,10 @@ const baseCollectibles: CollectibleCategory[] = [
       'Finn den rosa plastflamingoen i hagen eller på stranden.',
       'Ødelegg eller plukk den opp, så teller den.',
     ],
-    tips: ['Bare flamingoer med svart-hvitt nebb teller. De med gult nebb teller ikke.'],
+    tips: [
+      'Bare flamingoer med svart-hvitt nebb teller. De med gult nebb teller ikke.',
+      'Belpoint har seks flamingoer samlet rundt festscenen. Øya har ingen bro, så ta helikopter, båt eller sjøfly. Et spillertips sier at både Jason og Lucia kan hente kokain fra de samme flamingoene, slik at du får dobbelt så mye per tur. Det er ikke bekreftet av noen guide.',
+    ],
     items: [
       i('Key Lento', 'Hagen til det sære huset midt på Key Lento.'),
       i('Capri, Halloween-huset', 'Hagen til Halloween-huset sør for Tortoise Lake.'),

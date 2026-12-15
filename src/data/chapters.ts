@@ -1142,7 +1142,7 @@ export const chapters: Chapter[] = [
         name: 'Pool Day',
         character: 'Begge',
         summary: 'En dag ved bassenget med Jason og Lucia.',
-        tip: "Oppdraget har ingen markør. Gå ut på balkongen til Lucia. Eddie Acosta inviterer dere på fest her, og det åpner Attend Eddie Acosta's Party.",
+        tip: "Oppdraget har ingen markør og er lett å overse. Det starter når du får styre Jason i suiten etter Another Life: Lucia roper ham ut på balkongen, og prøver du å gå ut av suiten, kaller hun deg tilbake. Snakk med henne på balkongen, gå til baren til høyre for bassenget og bestill en Tequila Sunrise. Der treffer du Eddie Acosta, og det åpner Attend Eddie Acosta's Party noen spilldager senere. Se så på tre grupper med gjester og følg Lucia til stranden. Oppdraget er ferdig når Valentina ringer.",
       },
       {
         id: 'company-cars',
