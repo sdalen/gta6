@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-16',
+    title: 'Bankhvelv og Squalo før Sunset',
+    summary: 'To nye påminnelser før Sunset: lås opp de 8 bankhvelvene (opptil ca. $205 000 hver) og sjekk Squalo-båten ved Y Hotel (Ultimate Edition).',
+    missions: { oppdatert: ['sunset'] },
+  },
+  {
+    date: '2026-12-16',
     title: 'Suite 701 og sykkelen til KD før Sunset',
     summary: "Ny påminnelse før Sunset: suite 701 på Y Hotel og concierge-tjenesten er borte når du henter beskjeden i resepsjonen. Dre'Quan's Gift: registrer SFB 1000 hos Pay 'n' Spray (ca. $3 150) så du beholder den.",
     missions: { oppdatert: ['sunset'] },

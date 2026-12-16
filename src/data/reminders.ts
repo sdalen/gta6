@@ -108,6 +108,14 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
       detail: 'Når du henter beskjeden i resepsjonen på Y Hotel, mister du fri roaming til etter Operation Savage Glory. Gjør ferdig sideaktiviteter og lagre manuelt først.',
     },
     {
+      label: 'Lås opp bankhvelvene',
+      detail: "Etter VCIA Takedown kommer That's Where the Money Is... Vent ved Café Orquídea i Ocean Beach, så åpner du for ran av alle de 8 bankhvelvene. De gir opptil ca. $205 000 hver. Ingen kilde sier at de forsvinner, men du kommer ikke til dem igjen før etter Operation Savage Glory.",
+    },
+    {
+      label: 'Sjekk Squalo-båten',
+      detail: 'Bare Ultimate Edition: speedbåten Shitzu Squalo ligger ved brygga ved Washington Beach-kanalen, ved Y Hotel. Ingen kilde sier at den forsvinner, men sjekk at du har den før du henter beskjeden.',
+    },
+    {
       label: 'Nyt suite 701 og concierge',
       detail: 'Suite 701 på Y Hotel og concierge-tjenesten forsvinner når du henter beskjeden i resepsjonen. Bruk dem før du henter den.',
     },
