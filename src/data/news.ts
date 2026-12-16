@@ -35,6 +35,12 @@ export const NEW_DAYS = 21
 export const updates: Update[] = [
   {
     date: '2026-12-16',
+    title: 'Giorgios Zorrusso',
+    summary: "Ny bil: Giorgios Granforma Zorrusso står i Sky Garage i penthouse-leiligheten i Pegassi Residences, Tequesta Retreat. Kapittel 5. Hopp i fallskjerm fra helikopter ned på racerbanen og gå inn utenfra. Med kartpunkt.",
+    cars: { ny: ['giorgio-granforma-zorrusso'] },
+  },
+  {
+    date: '2026-12-16',
     title: 'Bankhvelv og Squalo før Sunset',
     summary: 'To nye påminnelser før Sunset: lås opp de 8 bankhvelvene (opptil ca. $205 000 hver) og sjekk Squalo-båten ved Y Hotel (Ultimate Edition).',
     missions: { oppdatert: ['sunset'] },

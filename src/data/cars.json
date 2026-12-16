@@ -2059,6 +2059,43 @@
    "id": "big-cat-furia",
    "respawn": "ukjent",
    "respawnNote": "Guiden sier ikke om den kommer tilbake."
+  },
+  {
+   "name": "Giorgios Granforma Zorrusso",
+   "class": "Superbil",
+   "rarity": "unik",
+   "value": "Koster $87 400 å registrere, ifølge en omskrevet versjon av GameSpot-guiden.",
+   "location": {
+    "place": "Sky Garage i penthouse-leiligheten til Giorgio, Pegassi Residences",
+    "area": "Tequesta Retreat, Vice City",
+    "detail": "Øverste etasje i Sky Garage, ved heisen. Penthouse-etasjen er den med en rød og hvit racerbane rundt."
+   },
+   "spawn": "Står i Sky Garage. Går du inn via heisen, får du ikke satt deg i bilen. Du må komme utenfra.",
+   "missable": false,
+   "deadline": null,
+   "when": "Kapittel 5. I praksis etter Operation Savage Glory, for før det har du ikke fri roaming.",
+   "steps": [
+    "Ta med fallskjerm.",
+    "Skaff et helikopter eller fly. Giorgios Buckingham Maverick står alltid på helikopterplassen på toppen av Pegassi Residences. Ta heisen til «Helipad» og gå opp trappa siste etasje.",
+    "Fly like over penthouse-etasjen med den røde og hvite racerbanen rundt, hopp ut og løs ut fallskjermen med en gang.",
+    "Land på racerbanen og gå inn i øverste etasje av Sky Garage gjennom en av dørene utenfra.",
+    "Zorrusso står ved heisen. Åpne den med Key Cloner og sett deg inn.",
+    "Registrer den hos Pay 'n' Spray (ca. $87 400) for å beholde den."
+   ],
+   "tips": [
+    "Ikke den samme som Granforma Tsunami Zorrusso i Peacock Estates.",
+    "Et KI-merket innlegg i sosiale medier lover nitro, ingen sporingssender og «full tuning». Ingen guide bekrefter det.",
+    "GameSpot og Sportskeeda har guider, men vi har bare fått lest en omskrevet versjon av GameSpot-guiden. Detaljene kan avvike.",
+    "Kartpunktet viser Pegassi Residences."
+   ],
+   "sources": [
+    "https://www.gamespot.com/articles/how-to-drive-giorgios-granforma-zorrusso-in-gta-6-chapter-5/",
+    "https://www.sportskeeda.com/gta/how-get-giorgio-s-zorrusso-gta-6",
+    "https://allthings.how/gta-6-giorgios-penthouse-safehouse/"
+   ],
+   "id": "giorgio-granforma-zorrusso",
+   "respawn": "ukjent",
+   "respawnNote": "Ingen guide sier om den kommer tilbake."
   }
  ]
 }
