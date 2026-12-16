@@ -781,7 +781,7 @@ const handwritten: OptionalMission[] = [
     appearsAfter: 'photo-shoot',
     before: 'sunset',
     missable: true,
-    note: "Noen spilldager etter Photo Shoot markerer Dre'Quan motorsykkelen SFB 1000 til KD i smuget bak Pay 'n' Spray i La Perle. Fristen er usikker. Én guide sier før kapittel 4 er over, så hent den før Sunset.",
+    note: "Noen spilldager etter Photo Shoot markerer Dre'Quan motorsykkelen SFB 1000 til KD i smuget bak Pay 'n' Spray i La Perle. Fristen er usikker. Én guide sier før kapittel 4 er over, så hent den før Sunset. Registrer den hos Pay 'n' Spray (ca. $3 150), så blir den din og kan hentes senere. Ingen guide sier at registrering er påkrevd, men en uregistrert sykkel kan forsvinne.",
   },
 ]
 

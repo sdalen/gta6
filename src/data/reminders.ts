@@ -108,6 +108,10 @@ const prep: Record<string, ({ label: string; detail: string } | null)[]> = {
       detail: 'Når du henter beskjeden i resepsjonen på Y Hotel, mister du fri roaming til etter Operation Savage Glory. Gjør ferdig sideaktiviteter og lagre manuelt først.',
     },
     {
+      label: 'Nyt suite 701 og concierge',
+      detail: 'Suite 701 på Y Hotel og concierge-tjenesten forsvinner når du henter beskjeden i resepsjonen. Bruk dem før du henter den.',
+    },
+    {
       label: 'Fyll ammo og rustning',
       detail: 'Fyll opp rustning og ammo før du henter beskjeden. Det er lenge til du kan handle igjen.',
     },

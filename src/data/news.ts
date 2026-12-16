@@ -34,6 +34,13 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-16',
+    title: 'Suite 701 og sykkelen til KD før Sunset',
+    summary: "Ny påminnelse før Sunset: suite 701 på Y Hotel og concierge-tjenesten er borte når du henter beskjeden i resepsjonen. Dre'Quan's Gift: registrer SFB 1000 hos Pay 'n' Spray (ca. $3 150) så du beholder den.",
+    missions: { oppdatert: ['sunset'] },
+    optional: { oppdatert: ["Dre'Quan's Gift"] },
+  },
+  {
     date: '2026-12-15',
     title: 'Kartpunkt for flamingoene på Belpoint',
     summary: 'De seks kokainflamingoene på Belpoint har fått kartpunkt ved festscenen sørøst på øya. Nytt tips: kom dit med helikopter. Ifølge et spillertips kan både Jason og Lucia hente kokain fra de samme flamingoene, men det er ikke bekreftet.',
