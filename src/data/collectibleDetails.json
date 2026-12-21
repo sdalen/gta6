@@ -9494,5 +9494,35 @@
 "sources": [
 "https://gta6.wiki.fextralife.com/All+Collectible+Cards+Set+Locations"
 ]
+},
+"samle:paaskeegg:13": {
+"name": "Nancys garasje (mysteriet i mobilmasten)",
+"where": "Mysterium i to deler: mobilmasten i Manifest Canyon gir koden 6156 til garasjen til Nancy, ved stranden nordøst for Grayson mot Moreau. Inne står Nancys Crawler, og i huset ved siden av ligger Nancy død.",
+"area": "Manifest Canyon og Lummox County",
+"landmark": "Garasjen til Nancy Buchanan, Moreau",
+"route": [
+"Kjør til mobilmasten i Manifest Canyon, nord for Port Gellhorn. Det er et inngjerdet anlegg med en rød og hvit mast og et lite bygg ved siden av. Følg den svingete grusveien opp.",
+"Gå bort til bygget. En stemme i porttelefonen sier at området bare er for autorisert personell. Ignorer den og prøv døren.",
+"Du får en telefon fra et ukjent nummer. Den som ringer, vet ting om figuren din (Jasons militærfortid eller Lucias forbindelse til Tomás) og ber deg holde deg unna. Døren er låst, og du kan ikke gjøre noe mer nå. Dra derfra.",
+"Vent fire døgn i spillet. Sov hjemme eller spill videre. Noen guider sier at to døgn holder, men fire er trygt. Er døren fortsatt låst, sov et døgn til.",
+"Dra tilbake til masten. Nå er døren åpen. Gå inn på kontoret og bruk datamaskinen. Gå gjennom alle fanene. Notatet «Garage Lock Up» og bildene av garasjen gir deg koden 6156. Det ligger også medisin og en hagle på kontoret, og et samlekort utenfor bygget. Klatrer du opp i masten, får du en fallskjerm.",
+"Kjør til garasjen ved stranden nordøst for Grayson, på vei mot Moreau, like ved MacAlister Gold Mine. Det er et hus med en egen grønn tregarasje. GTA Dojo beskriver det som et grønt hus på en klippe i Lummox County. Se kartet.",
+"Tast 6156 på tastaturet ved siden av garasjeporten. Åpner porten seg ikke, eller er lyset av, bruk bryteren ved siden av.",
+"Inne står Nancys Crawler, en hvit '82 Canis Crawler. Den er gratis, men registrer den hos et verksted (ca. $2 350) for å beholde den. Én kilde sier at det også kan ligge kontanter der (ca. $6 000), men det er ikke bekreftet.",
+"Gå inn i huset ved siden av. Nancy ligger død, og telefonen hennes ligger ved siden av. Spill av opptaket. Ifølge GTA Dojo spionerte hun på Jason og Lucia, solgte opplysninger til kinesiske etterretningsfolk og ble drept da de ikke trengte henne mer. Masten var avlyttet.",
+"På skapet til venstre for liket står koden 7522. Ingen har funnet hva den åpner ennå. Den åpner ingenting i huset. Teoriene er en hemmelig dør, en annen garasje eller en safe et annet sted. Ikke bland den med 7304, som hører til Evergreen Cabin."
+],
+"spot": "Tastaturet sitter ved siden av porten på den grønne garasjen. Nancy ligger i huset ved siden av, med koden 7522 på skapet.",
+"access": "Er garasjen tom, har du sannsynligvis åpnet den før du leste notatet på datamaskinen i masten. Gå tilbake, les «Garage Lock Up»-notatet og tast koden på nytt (én kilde).",
+"code": "6156",
+"codeHint": "På datamaskinen inne i bygget ved mobilmasten i Manifest Canyon. Bygget åpner seg først noen døgn etter at du har fått telefonen fra det ukjente nummeret.",
+"loot": "Nancys Crawler (hvit '82 Canis Crawler), kanskje litt kontanter, og koden 7522 i huset.",
+"confidence": "middels",
+"sources": [
+"https://gtadojo.com/guides/who-killed-nancy",
+"https://gamerpillar.com/gta-6-cell-tower-unknown-caller-mystery-nancys-garage-walkthrough/",
+"https://gamerant.com/gta-6-nancy-garage-lock-up-location-manifest-canyon-cell-tower-code/",
+"https://www.ezg.com/blog/gta-6-nancy-mystery-code-6156-7522"
+]
 }
 }

@@ -34,6 +34,19 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-21',
+    title: 'Nancy-mysteriet og WAiNK-kart',
+    summary: "Nancys garasje har fått hele mysteriet steg for steg: telefonen fra det ukjente nummeret ved mobilmasten i Manifest Canyon, fire døgns venting, koden 6156 på datamaskinen, Nancys Crawler i garasjen, liket og opptaket i huset, og den uløste koden 7522. WAiNK-skanningene har fått et oversiktskart med alle 101 punktene med kjent posisjon. Huker du av en, får den grønn hake på kartet.",
+    updatedItems: { paaskeegg: [13] },
+    other: [{ text: 'Oversiktskart over alle WAiNK-skanningene.', to: href('samle', 'waink') }],
+  },
+  {
+    date: '2026-12-19',
+    title: 'Beste slutt og finalen steg for steg',
+    summary: 'Unfinished Business forklarer steg for steg hva du må gjøre for den beste slutten: forholdet, profilene, $2 000 000 i Family Savings, Abes honorar og når du skal velge Postpone. Protective Custody og The End of the Road har fått alle stegene fram til valget på broen.',
+    missions: { oppdatert: ['unfinished-business', 'protective-custody', 'the-end-of-the-road'] },
+  },
+  {
     date: '2026-12-16',
     title: 'Giorgios Zorrusso',
     summary: "Ny bil: Giorgios Granforma Zorrusso står i Sky Garage i penthouse-leiligheten i Pegassi Residences, Tequesta Retreat. Kapittel 5. Hopp i fallskjerm fra helikopter ned på racerbanen og gå inn utenfra. Med kartpunkt.",
