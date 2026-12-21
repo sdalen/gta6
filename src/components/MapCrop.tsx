@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect } from 'react'
+import { FULL_Z, HEIGHT, MAP_W, MAX_Z, MIN_Z, TILE, toPx, usePanZoom } from './mapView'
 import type { MapLocation } from '../data/mapLocations'
 import { Icon } from './Icon'
 
@@ -8,34 +9,20 @@ import { Icon } from './Icon'
  * Posisjonen er omtrentlig: et landemerke, et område eller et fylke.
  */
 
-const MAP_W = 32768
-const ZERO = 16384
-const TILE = 256
-const HEIGHT = 340
-const MIN_Z = 0
-const MAX_Z = 6
-const FULL_Z = 4
-
 const precisionText: Record<MapLocation['precision'], string> = {
   landemerke: 'Nær',
   område: 'Omtrent i området',
   region: 'Et sted i',
 }
 
-/** Spillkoordinat -> piksel på nivå z (flytende). */
-const toPx = (gx: number, gy: number, z: number) => {
-  const s = (1024 * 2 ** z) / MAP_W
-  return { x: (gx + ZERO) * s, y: (ZERO - gy) * s }
-}
-
-function TileLayer({ level, z, cx, cy, w }: { level: number; z: number; cx: number; cy: number; w: number }) {
+export function TileLayer({ level, z, cx, cy, w, h = HEIGHT }: { level: number; z: number; cx: number; cy: number; w: number; h?: number }) {
   const scale = 2 ** (z - level)
   const size = TILE * scale
   const c = toPx(cx, cy, z)
   const left = c.x - w / 2
-  const top = c.y - HEIGHT / 2
+  const top = c.y - h / 2
   const imgs = []
-  for (let ty = Math.floor(top / size); ty <= Math.floor((top + HEIGHT) / size); ty++)
+  for (let ty = Math.floor(top / size); ty <= Math.floor((top + h) / size); ty++)
     for (let tx = Math.floor(left / size); tx <= Math.floor((left + w) / size); tx++) {
       if (tx < 0 || ty < 0) continue
       imgs.push(
@@ -61,58 +48,11 @@ export interface MapPoint {
 }
 
 export function MapCrop({ loc, points }: { loc: MapLocation; points?: MapPoint[] }) {
-  const ref = useRef<HTMLDivElement>(null)
-  const [w, setW] = useState(0)
-  const [view, setView] = useState({ z: loc.z, cx: loc.x, cy: loc.y })
-  const pointers = useRef(new Map<number, { x: number; y: number }>())
-  const pinch = useRef<{ dist: number; z: number } | null>(null)
+  const { ref, w, view, setView, zoomTo, handlers } = usePanZoom({ z: loc.z, cx: loc.x, cy: loc.y })
 
-  useEffect(() => setView({ z: loc.z, cx: loc.x, cy: loc.y }), [loc])
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const ro = new ResizeObserver(([e]) => setW(Math.round(e.contentRect.width)))
-    ro.observe(el)
-    return () => ro.disconnect()
-  }, [])
+  useEffect(() => setView({ z: loc.z, cx: loc.x, cy: loc.y }), [loc, setView])
 
   const unitsPerPx = (z: number) => MAP_W / (1024 * 2 ** z)
-  const zoomTo = (z: number) => setView((v) => ({ ...v, z: Math.max(MIN_Z, Math.min(MAX_Z, z)) }))
-
-  const onPointerDown = (e: React.PointerEvent) => {
-    e.currentTarget.setPointerCapture(e.pointerId)
-    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
-    if (pointers.current.size === 2) {
-      const [a, b] = [...pointers.current.values()]
-      pinch.current = { dist: Math.hypot(a.x - b.x, a.y - b.y), z: view.z }
-    }
-  }
-  const onPointerMove = (e: React.PointerEvent) => {
-    const prev = pointers.current.get(e.pointerId)
-    if (!prev) return
-    const cur = { x: e.clientX, y: e.clientY }
-    pointers.current.set(e.pointerId, cur)
-    if (pointers.current.size === 2 && pinch.current) {
-      const [a, b] = [...pointers.current.values()]
-      const ratio = Math.hypot(a.x - b.x, a.y - b.y) / pinch.current.dist
-      zoomTo(Math.round((pinch.current.z + Math.log2(ratio)) * 4) / 4)
-      return
-    }
-    if (pointers.current.size === 1) {
-      setView((v) => {
-        const u = unitsPerPx(v.z)
-        return { ...v, cx: v.cx - (cur.x - prev.x) * u, cy: v.cy + (cur.y - prev.y) * u }
-      })
-    }
-  }
-  const onPointerUp = (e: React.PointerEvent) => {
-    pointers.current.delete(e.pointerId)
-    if (pointers.current.size < 2) {
-      pinch.current = null
-      setView((v) => ({ ...v, z: Math.round(v.z) }))
-    }
-  }
   const stop = (e: React.PointerEvent) => e.stopPropagation()
 
   const width = Math.max(w, 1)
@@ -131,11 +71,7 @@ export function MapCrop({ loc, points }: { loc: MapLocation; points?: MapPoint[]
         ref={ref}
         className="relative cursor-grab touch-none select-none overflow-hidden rounded-lg bg-[#3d8fb8] ring-1 ring-line active:cursor-grabbing"
         style={{ height: HEIGHT }}
-        onPointerDown={onPointerDown}
-        onPointerMove={onPointerMove}
-        onPointerUp={onPointerUp}
-        onPointerCancel={onPointerUp}
-        onDoubleClick={() => zoomTo(Math.round(view.z) + 1)}
+        {...handlers}
       >
         {w > 0 && (
           <>

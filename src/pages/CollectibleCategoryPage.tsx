@@ -7,6 +7,11 @@ import { newsMark } from '../data/news'
 import { SafeGuide } from '../components/SafeGuide'
 import { getDetail } from '../data/collectibleDetails'
 import { NotFound } from './NotFound'
+import { OverviewMap, type OverviewPoint } from '../components/OverviewMap'
+import { getLocation } from '../data/mapLocations'
+
+/** Kategorier som får oversiktskart med alle tingene. */
+const OVERVIEW_MAP = new Set(['waink'])
 
 interface Props {
   id: string
@@ -29,6 +34,13 @@ export function CollectibleCategoryPage({ id, done, onToggle }: Props) {
       return !q || `${item.name} ${item.where} ${getDetail(key)?.code ?? ''}`.toLowerCase().includes(q)
     })
   const found = cat.items.filter((_, i) => done.has(itemId(cat.id, i))).length
+  const mapPoints: OverviewPoint[] = OVERVIEW_MAP.has(cat.id)
+    ? cat.items.flatMap((item, i) => {
+        const key = itemId(cat.id, i)
+        const loc = getLocation(key)
+        return loc ? [{ key, x: loc.x, y: loc.y, name: item.name, href: href('samle', cat.id, String(i)) }] : []
+      })
+    : []
 
   return (
     <div>
@@ -55,6 +67,18 @@ export function CollectibleCategoryPage({ id, done, onToggle }: Props) {
       </div>
 
       {(cat.id === 'safer' || cat.kind === 'ran') && <SafeGuide />}
+
+      {mapPoints.length > 0 && (
+        <div className="mb-10">
+          <SectionLabel>Kart</SectionLabel>
+          <OverviewMap points={mapPoints} done={done} onToggle={onToggle} />
+          {mapPoints.length < cat.items.length && (
+            <p className="mt-2 text-sm text-muted">
+              {cat.items.length - mapPoints.length} av {cat.items.length} har ikke kjent posisjon og vises bare i listen.
+            </p>
+          )}
+        </div>
+      )}
 
       {cat.id === 'safer' && (
         <div className="mb-10">
