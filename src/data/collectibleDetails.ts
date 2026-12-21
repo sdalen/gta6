@@ -1,4 +1,5 @@
 import details from './collectibleDetails.json' with { type: 'json' }
+import type { Stop } from './types'
 
 /** Detaljert veibeskrivelse for et samleobjekt. Satt sammen fra flere guider (se kilder på siden). */
 export interface CollectibleDetail {
@@ -20,8 +21,10 @@ export interface CollectibleDetail {
   code?: string
   /** Forventet utbytte: hva som ligger i safen. */
   loot?: string
+  /** Flere steder for samme ting, f.eks. et mysterium i flere deler. Vises som nummererte punkter på kartet. */
+  stops?: Stop[]
 }
 
 export function getDetail(key: string): CollectibleDetail | undefined {
-  return (details as Record<string, CollectibleDetail>)[key]
+  return (details as unknown as Record<string, CollectibleDetail>)[key]
 }

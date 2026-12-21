@@ -4,6 +4,7 @@ import { getDetail } from '../data/collectibleDetails'
 import { href } from '../hooks/useRoute'
 import { Icon } from '../components/Icon'
 import { MapCrop } from '../components/MapCrop'
+import { StopsGuide } from '../components/StopsGuide'
 import { LandmarkPhoto } from '../components/LandmarkPhoto'
 import { getLocation } from '../data/mapLocations'
 import { Article, Callout, Checkbox, H2, MoreLinks, NewsBadge, PageHeader } from '../components/ui'
@@ -113,13 +114,19 @@ export function CollectibleItemPage({ catId, idx, done, onToggle }: Props) {
                 </div>
               )}
             </dl>
-            {loc?.photo && <LandmarkPhoto id={loc.photo} name={loc.photoOf ?? loc.place} />}
-            {loc ? (
-              <MapCrop loc={loc} />
+            {detail?.stops ? (
+              <StopsGuide stops={detail.stops} />
             ) : (
-              <p className="rounded-lg border border-dashed border-line px-4 py-6 text-center text-sm text-muted">
-                Fant ikke stedet i kartdataene ennå.
-              </p>
+              <>
+                {loc?.photo && <LandmarkPhoto id={loc.photo} name={loc.photoOf ?? loc.place} />}
+                {loc ? (
+                  <MapCrop loc={loc} />
+                ) : (
+                  <p className="rounded-lg border border-dashed border-line px-4 py-6 text-center text-sm text-muted">
+                    Fant ikke stedet i kartdataene ennå.
+                  </p>
+                )}
+              </>
             )}
           </section>
 

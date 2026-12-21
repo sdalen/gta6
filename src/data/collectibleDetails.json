@@ -9523,6 +9523,32 @@
 "https://gamerpillar.com/gta-6-cell-tower-unknown-caller-mystery-nancys-garage-walkthrough/",
 "https://gamerant.com/gta-6-nancy-garage-lock-up-location-manifest-canyon-cell-tower-code/",
 "https://www.ezg.com/blog/gta-6-nancy-mystery-code-6156-7522"
+],
+"stops": [
+{
+"title": "Mobilmasten i Manifest Canyon",
+"text": "Inngjerdet anlegg med rød og hvit mast og et lite bygg. Første gang: ta telefonen fra det ukjente nummeret. Etter fire døgn: koden 6156 på datamaskinen inne.",
+"loc": {
+"x": -4990,
+"y": 5127,
+"z": 4,
+"precision": "område",
+"place": "Manifest Canyon, nord for Port Gellhorn",
+"note": "masten er ikke kartlagt. Punktet er midten av Manifest Canyon, så se etter den rød-hvite masten og grusveien opp"
+}
+},
+{
+"title": "Garasjen og huset til Nancy",
+"text": "Grønn garasje ved stranden nordøst for Grayson, mot Moreau. Tast 6156. Nancy ligger i huset ved siden av.",
+"loc": {
+"x": -4543,
+"y": 7530,
+"z": 5,
+"precision": "landemerke",
+"place": "garasjen til Nancy Buchanan, Moreau",
+"note": "punktet er hentet fra GTABase-kartet"
+}
+}
 ]
 }
 }
