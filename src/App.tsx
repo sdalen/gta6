@@ -20,10 +20,12 @@ import { CarPage, CarsPage } from './pages/CarsPage'
 import { CarToolsPage } from './pages/CarToolsPage'
 import { WymanPage } from './pages/WymanPage'
 import { NewsPage } from './pages/NewsPage'
+import { MapPage } from './pages/MapPage'
 
 const tabs: { section: string; label: string; icon: IconName; match: string[] }[] = [
   { section: '', label: 'Hjem', icon: 'home', match: [''] },
   { section: 'oppdrag', label: 'Oppdrag', icon: 'book', match: ['oppdrag', 'kapittel', 'valgfritt', 'forhold'] },
+  { section: 'kart', label: 'Kart', icon: 'map', match: ['kart'] },
   { section: 'samle', label: 'Samle', icon: 'compass', match: ['samle', 'utfordringer', 'ran'] },
   { section: 'glitcher', label: 'Glitcher', icon: 'bug', match: ['glitcher'] },
   { section: 'biler', label: 'Biler', icon: 'car', match: ['biler', 'bilverktoy', 'wyman'] },
@@ -82,6 +84,9 @@ export default function App() {
           <CollectiblesPage done={done} />
         )
       break
+    case 'kart':
+      page = <MapPage key={a ?? ''} only={a} done={done} onToggle={toggle} />
+      break
     case 'ran':
       page = <RobberiesPage done={done} />
       break
@@ -131,7 +136,7 @@ export default function App() {
       page = <NotFound />
   }
 
-  const wide = (section === 'samle' && !!b) || section === 'glitcher' || section === 'biler'
+  const wide = (section === 'samle' && !!b) || section === 'glitcher' || section === 'biler' || section === 'kart'
   const showSpoilerToggle = section === 'oppdrag' || section === 'kapittel'
 
   return (
@@ -249,7 +254,7 @@ export default function App() {
       </footer>
 
       <nav className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-header/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:hidden">
-        <div className="grid grid-cols-6">
+        <div className="grid grid-cols-7">
           {tabs.map((t) => {
             const active = t.match.includes(section)
             return (

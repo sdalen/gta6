@@ -9,6 +9,7 @@ import { getDetail } from '../data/collectibleDetails'
 import { NotFound } from './NotFound'
 import { OverviewMap, type OverviewPoint } from '../components/OverviewMap'
 import { getLocation } from '../data/mapLocations'
+import { layerById } from '../data/mapLayers'
 
 /** Kategorier som får oversiktskart med alle tingene. */
 const OVERVIEW_MAP = new Set(['waink'])
@@ -65,6 +66,12 @@ export function CollectibleCategoryPage({ id, done, onToggle }: Props) {
           </ul>
         )}
       </div>
+
+      {layerById.has(cat.id) && !OVERVIEW_MAP.has(cat.id) && (
+        <a href={href('kart', cat.id)} className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-accent hover:underline">
+          <Icon name="map" className="size-4" /> Vis på kartet ({layerById.get(cat.id)!.points.length} av {cat.items.length})
+        </a>
+      )}
 
       {(cat.id === 'safer' || cat.kind === 'ran') && <SafeGuide />}
 

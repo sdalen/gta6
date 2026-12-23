@@ -34,6 +34,12 @@ export const NEW_DAYS = 21
 
 export const updates: Update[] = [
   {
+    date: '2026-12-23',
+    title: 'Kart over alt',
+    summary: 'Alle samleobjekter, ran, biler og glitcher med kjent posisjon ligger nå på ett kart. Du kan også slå på butikker, mat, bensin, verksteder, transport og andre faste steder. Slå kategorier av og på, søk etter navn eller sted, skjul det du har funnet, og huk av rett på kartet.',
+    other: [{ text: 'Åpne kartet.', to: href('kart') }],
+  },
+  {
     date: '2026-12-21',
     title: 'Nancy-mysteriet og WAiNK-kart',
     summary: "Nancys garasje har fått hele mysteriet steg for steg: telefonen fra det ukjente nummeret ved mobilmasten i Manifest Canyon, fire døgns venting, koden 6156 på datamaskinen, Nancys Crawler i garasjen, liket og opptaket i huset, og den uløste koden 7522. WAiNK-skanningene har fått et oversiktskart med alle 101 punktene med kjent posisjon. Huker du av en, får den grønn hake på kartet.",
